@@ -1,4 +1,3 @@
 {
-  "validation": {"status": "passed", "checked_demonstrations": 2},
-  "comparison": {"cases": 12, "mismatches": []}
+  "validation": {"status": "passed", "checked_demonstrations": 2}
 }

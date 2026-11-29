@@ -1,11 +1,12 @@
-import { anyArgSmaller } from "../external/escher-ts/dist/components/component.js";
+import { ComponentImpl, recursiveImpl } from "../external/escher-ts/dist/components/component.js";
 import {
   parseJsonSynthesisSpec,
   prepareJsonSynthesisJob,
 } from "../external/escher-ts/dist/components/user-friendly-json.js";
 import { AscendRecSynthesizer } from "../external/escher-ts/dist/synthesis/ascendrec/synthesizer.js";
-import { showTerm } from "../external/escher-ts/dist/types/term.js";
+import { componentTerm, ifTerm, showTerm, varTerm } from "../external/escher-ts/dist/types/term.js";
 import { showType } from "../external/escher-ts/dist/types/type.js";
+import { equalTermValue, greaterThan, valueError } from "../external/escher-ts/dist/types/value.js";
 
 const defaultMaxCost = 20;
 const defaultTimeoutMs = 2000;
@@ -65,13 +66,17 @@ const sanitizeJsIdentifier = (raw) => {
   return /^[0-9]/.test(out) ? `_${out}` : out;
 };
 
+// Global names the emitted code reads; a parameter with one of these names would hide it, so such a
+// parameter is renamed like `this`. Keep in sync with the code templates below.
+const emittedGlobalNames = new Set(["Math", "Set", "RangeError", "undefined"]);
+
 const resolveParamName = (raw, index) => {
   const sanitized = sanitizeJsIdentifier(raw);
   if (sanitized === "_" || /^_+$/.test(sanitized)) {
     return index === 0 ? "arg" : `arg${index}`;
   }
-  if (sanitized === "this") {
-    return index === 0 ? "arg_this" : `arg${index}_this`;
+  if (sanitized === "this" || emittedGlobalNames.has(sanitized)) {
+    return index === 0 ? `arg_${sanitized}` : `arg${index}_${sanitized}`;
   }
   return sanitized;
 };
@@ -88,9 +93,110 @@ const fieldAccess = (baseExpr, field) =>
 const visit = (what) =>
   `if (__refsynSeen.has(__refsynCur)) { throw new RangeError("refsyn: ${what} met a cycle"); } __refsynSeen.add(__refsynCur);`;
 
-const memberCall = (baseExpr, methodName, args) => {
-  const receiver = baseExpr === "this" ? "this" : `(${baseExpr})`;
-  return `${receiver}.${methodName}(${args.join(", ")})`;
+// Recursion measure: the number of objects reachable from the receiver along the chosen pointer
+// fields. A recursive call must strictly lower it with every heap argument unchanged, so the order
+// does not depend on reference ids. null reaches nothing.
+const reachableCountCompare = (receiverIndex, classHeapIndex, invariantArgIndices, fields) => {
+  const count = (ref, heap) => {
+    if (ref?.tag !== "ref" || heap?.tag !== "list") {
+      return null;
+    }
+    const seen = new Set();
+    const stack = [ref.value];
+    while (stack.length > 0) {
+      const id = stack.pop();
+      if (id === -1 || seen.has(id)) {
+        continue;
+      }
+      const object = heap.elems[id];
+      if (id < 0 || object?.tag !== "object") {
+        return null;
+      }
+      seen.add(id);
+      for (const field of fields) {
+        const next = object.fields[field];
+        if (next?.tag === "ref") {
+          stack.push(next.value);
+        }
+      }
+    }
+    return seen.size;
+  };
+  return (callee, caller) => {
+    if (!invariantArgIndices.every((index) => equalTermValue(callee[index], caller[index]))) {
+      return false;
+    }
+    const after = count(callee[receiverIndex], callee[classHeapIndex]);
+    const before = count(caller[receiverIndex], caller[classHeapIndex]);
+    return after !== null && before !== null && after < before;
+  };
+};
+
+// Recursion measure for calls that keep or freely move the receiver: no integer or boolean explicit
+// argument grows (integers by absolute value, false below true) and at least one shrinks, with every
+// heap argument unchanged. Reference arguments are not compared, so ids play no part.
+const scalarArgsCompare = (scalarArgIndices, invariantArgIndices) => (callee, caller) => {
+  if (!invariantArgIndices.every((index) => equalTermValue(callee[index], caller[index]))) {
+    return false;
+  }
+  let shrinks = false;
+  for (const index of scalarArgIndices) {
+    if (greaterThan(callee[index], caller[index])) {
+      return false;
+    }
+    shrinks ||= greaterThan(caller[index], callee[index]);
+  }
+  return shrinks;
+};
+
+// Arguments held fixed by the measure equal the caller's on every example, so a recursive call may
+// name them by the parameter itself; escher-ts may have picked another variable with equal values.
+const renameInvariantRecursiveArgs = (term, name, inputNames, invariantArgIndices) => {
+  switch (term.kind) {
+    case "component": {
+      const args = term.args.map((arg) => renameInvariantRecursiveArgs(arg, name, inputNames, invariantArgIndices));
+      return componentTerm(
+        term.name,
+        term.name === name ? args.map((arg, index) => (invariantArgIndices.includes(index) ? varTerm(inputNames[index]) : arg)) : args,
+      );
+    }
+    case "if":
+      return ifTerm(
+        ...[term.condition, term.thenBranch, term.elseBranch].map((sub) =>
+          renameInvariantRecursiveArgs(sub, name, inputNames, invariantArgIndices),
+        ),
+      );
+    default:
+      return term;
+  }
+};
+
+const nonEmptySubsets = (items) => {
+  const subsets = [];
+  for (let mask = 1; mask < 1 << items.length; mask += 1) {
+    subsets.push(items.filter((_, index) => mask & (1 << index)));
+  }
+  return subsets;
+};
+
+// The same measure in the emitted JS, so a recursive helper fails where escher-ts gives the error
+// value instead of running forever.
+const reachableCountJs = (fields) =>
+  `(__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; ` +
+  `while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); ` +
+  `if (__refsynCur === null || typeof __refsynCur !== "object" || __refsynSeen.has(__refsynCur)) { continue; } ` +
+  `__refsynSeen.add(__refsynCur); ${fields.map((field) => `__refsynStack.push(${fieldAccess("__refsynCur", field)});`).join(" ")} } ` +
+  `return __refsynSeen.size; }`;
+
+const containsCallTo = (term, name) => {
+  switch (term.kind) {
+    case "component":
+      return term.name === name || term.args.some((arg) => containsCallTo(arg, name));
+    case "if":
+      return [term.condition, term.thenBranch, term.elseBranch].some((sub) => containsCallTo(sub, name));
+    default:
+      return false;
+  }
 };
 
 const capitalize = (text) => (text.length === 0 ? text : text[0].toUpperCase() + text.slice(1));
@@ -175,6 +281,8 @@ const createCompileContext = (rawTask, job) => {
     taskName: rawTask.name ?? "synthesized",
     jsMethodName: meta.jsMethodName,
     thisRefName: meta.thisRefName,
+    selfCode: "this",
+    inputNames: job.inputNames,
     receiverIndex,
     explicitArgs,
     heapNames,
@@ -217,7 +325,7 @@ const valueFieldFromHeapArg = (term, ctx) => {
 
 const compileVar = (name, ctx) => {
   if (name === ctx.thisRefName) {
-    return { code: "this", kind: "object" };
+    return { code: ctx.selfCode, kind: "object" };
   }
 
   const explicit = ctx.explicitArgs.find((arg) => arg.rawName === name);
@@ -320,6 +428,16 @@ const compileRecursiveCall = (args, ctx) => {
   if (receiver.kind !== "object") {
     throw new Error("recursive receiver must compile to an object expression");
   }
+  // The JS drops heap arguments and reads the one live heap, which matches escher-ts only if the
+  // call passes each heap variable on unchanged; equal values on the examples are not enough.
+  args.forEach((term, index) => {
+    if (index === ctx.receiverIndex || ctx.explicitArgs.some((arg) => arg.inputIndex === index)) {
+      return;
+    }
+    if (variableNameFromTerm(term) !== ctx.inputNames[index]) {
+      throw new Error(`recursive call must pass heap '${ctx.inputNames[index]}' unchanged`);
+    }
+  });
   const callArgs = ctx.explicitArgs.map((arg) => {
     const term = args[arg.inputIndex];
     if (term === undefined) {
@@ -327,10 +445,39 @@ const compileRecursiveCall = (args, ctx) => {
     }
     return compileExpr(term, ctx).code;
   });
+  // A local function rather than a method call: the receiver may be null, and inner calls do not go
+  // through the method that callers (and the whole-method validator) see. The new receiver and
+  // arguments are evaluated outside, so the internal names never hide a parameter they mention.
+  const { names } = ctx.recursion;
+  const newArgs = ctx.explicitArgs.map((_, index) => names.args[index]);
   return {
-    code: memberCall(receiver.code, ctx.jsMethodName, callArgs),
+    code:
+      `((${[names.next, ...newArgs].join(", ")}) => { if (!(${recursionCheckJs(ctx, newArgs)})) ` +
+      `{ throw new RangeError("refsyn: ${ctx.jsMethodName} recursion does not shrink its ${
+        ctx.recursion.measure === SCALAR_ARGS ? "arguments" : "receiver"
+      }"); } ` +
+      `return ${names.rec}(${[names.next, ...newArgs].join(", ")}); })(${[receiver.code, ...callArgs].join(", ")})`,
     kind: ctx.returnKind,
   };
+};
+
+// The JS form of the measure the helper was synthesized with, comparing the new call against the
+// current one (whose arguments are the local function's parameters).
+const recursionCheckJs = (ctx, newArgs) => {
+  const { names, measure } = ctx.recursion;
+  if (measure !== SCALAR_ARGS) {
+    return `${names.count}(${names.next}) < ${names.count}(${names.self})`;
+  }
+  const pairs = ctx.explicitArgs
+    .map((arg, index) => ({ arg, now: arg.paramName, next: newArgs[index] }))
+    .filter(({ arg }) => arg.taskType === "Int" || arg.taskType === "Bool");
+  const notGreater = pairs.map(({ arg, now, next }) =>
+    arg.taskType === "Int" ? `Math.abs(${next}) <= Math.abs(${now})` : `!(${next} && !${now})`,
+  );
+  const smaller = pairs.map(({ arg, now, next }) =>
+    arg.taskType === "Int" ? `Math.abs(${next}) < Math.abs(${now})` : `(!${next} && ${now})`,
+  );
+  return `${[...notGreater, `(${smaller.join(" || ") || "false"})`].join(" && ")}`;
 };
 
 const compileComponent = (name, args, ctx) => {
@@ -546,17 +693,132 @@ const compileExpr = (term, ctx) => {
   }
 };
 
-const compileRefsynMethod = (rawTask, job, term) => {
+// `measure` is the recursion measure the term was synthesized with: a list of pointer fields, or
+// SCALAR_ARGS. A recursive term is refused without one.
+const compileRefsynMethod = (rawTask, job, term, measure = null) => {
   const ctx = createCompileContext(rawTask, job);
+  const params = ctx.explicitArgs.map((arg) => arg.paramName);
+  if (!containsCallTo(term, ctx.taskName)) {
+    const expr = compileExpr(term, ctx);
+    return `${ctx.jsMethodName}(${params.join(", ")}) { return ${expr.code}; }`;
+  }
+  if (measure === null) {
+    throw new Error("a recursive helper needs a recursion measure");
+  }
+  // Internal names are numbered until no parameter uses them.
+  const taken = new Set(params);
+  const fresh = (base) => {
+    let name = base;
+    for (let suffix = 1; taken.has(name); suffix += 1) {
+      name = `${base}_${suffix}`;
+    }
+    taken.add(name);
+    return name;
+  };
+  const names = {
+    self: fresh("__refsynSelf"),
+    next: fresh("__refsynNext"),
+    count: fresh("__refsynCount"),
+    rec: fresh("__refsynRec"),
+    args: params.map((_, index) => fresh(`__refsynArg${index}`)),
+  };
+  ctx.recursion = { names, measure };
+  ctx.selfCode = names.self;
   const expr = compileExpr(term, ctx);
-  const params = ctx.explicitArgs.map((arg) => arg.paramName).join(", ");
-  return `${ctx.jsMethodName}(${params}) { return ${expr.code}; }`;
+  const count = measure === SCALAR_ARGS ? "" : `const ${names.count} = ${reachableCountJs(measure)}; `;
+  return (
+    `${ctx.jsMethodName}(${params.join(", ")}) { ${count}` +
+    `const ${names.rec} = (${[names.self, ...params].join(", ")}) => ${expr.code}; ` +
+    `return ${names.rec}(${["this", ...params].join(", ")}); }`
+  );
+};
+
+const SCALAR_ARGS = "scalar-args";
+
+// Tries each recursion measure — every non-empty set of pointer fields, then the integer and boolean
+// explicit arguments — and keeps the cheapest result (then the lowest level, then the first measure).
+// Each measure gets the full time budget.
+const synthesizeWithMeasures = (rawTask, job, options) => {
+  const meta = rawTask.refsynMeta ?? {};
+  const receiverIndex = job.inputNames.indexOf(meta.thisRefName);
+  const classHeapIndex = job.inputNames.indexOf(meta.classHeapName);
+  const invariant = job.recursiveInvariantArgIndices;
+  const scalarArgIndices = (meta.explicitArgs ?? [])
+    .filter((arg) => arg.taskType === "Int" || arg.taskType === "Bool")
+    .map((arg) => job.inputNames.indexOf(arg.name))
+    .filter((index) => index >= 0);
+  const measures = [];
+  if (receiverIndex >= 0 && classHeapIndex >= 0) {
+    for (const fields of nonEmptySubsets(meta.pointerFields ?? [])) {
+      measures.push({ measure: fields, compare: reachableCountCompare(receiverIndex, classHeapIndex, invariant, fields) });
+    }
+  }
+  if (scalarArgIndices.length > 0) {
+    measures.push({ measure: SCALAR_ARGS, compare: scalarArgsCompare(scalarArgIndices, invariant) });
+  }
+  if (measures.length === 0) {
+    // Nothing can shrink, so no recursive call is admitted.
+    measures.push({ measure: null, compare: () => false });
+  }
+  const signature = { name: job.functionName, argNames: job.inputNames, inputTypes: job.inputTypes, returnType: job.returnType };
+  let best = null;
+  for (const { measure, compare } of measures) {
+    let result;
+    try {
+      result = new AscendRecSynthesizer({
+        ...options,
+        useReductionRules: true,
+        onlyForwardSearch: false,
+        argListCompare: compare,
+        recursiveInvariantArgIndices: invariant,
+      }).synthesize(job.functionName, job.inputTypes, job.inputNames, job.returnType, job.env, job.examples);
+    } catch (error) {
+      // A measure can admit recursions as deep as an argument's value (lowering an integer by one),
+      // whose evaluation overflows the stack; that measure gives no result, the others still count.
+      if (error instanceof RangeError) {
+        continue;
+      }
+      throw error;
+    }
+    if (result === null) {
+      continue;
+    }
+    const body = renameInvariantRecursiveArgs(result.program.body, job.functionName, job.inputNames, invariant);
+    const impl = recursiveImpl(signature, job.env, compare, body, { enforceDecreasingMeasure: true, invariantArgIndices: invariant });
+    if (!job.examples.every(([args, expected]) => equalTermValue(impl.executeEfficient(args), expected))) {
+      continue;
+    }
+    const { cost, depth } = result.program;
+    if (best === null || cost < best.cost || (cost === best.cost && depth < best.depth)) {
+      best = { body, cost, depth, measure };
+    }
+  }
+  return best;
 };
 
 const renderOutcome = (taskName, inputNames, inputTypes, returnType, body) =>
   `${taskName}(${inputNames
     .map((name, index) => `@${name}: ${showType(inputTypes[index])}`)
     .join(", ")}): ${showType(returnType)} =\n  ${showTerm(body)}`;
+
+// escher-ts' `equal` is polymorphic, so it also compares whole heaps (the arrays of objects or of a
+// field's values), which have no counterpart in JS. Comparing heaps gives the error value, so no
+// term uses it; integers, booleans and references are compared as before.
+const withoutHeapEquality = (job) => {
+  const equal = job.env.get("equal");
+  if (equal === undefined) {
+    return job;
+  }
+  const restricted = new ComponentImpl(
+    equal.name,
+    equal.inputTypes,
+    equal.returnType,
+    (args) => (args.some((arg) => arg?.tag === "list") ? valueError : equal.impl(args)),
+    equal.callByValue,
+    equal.isReducible,
+  );
+  return { ...job, env: new Map([...job.env].map(([name, impl]) => [name, name === "equal" ? restricted : impl])) };
+};
 
 export const runRefsynTasks = (rawTasks, options = {}) => {
   const maxCost = options.maxCost ?? parseEnvInt("ESCHER_TS_MAX_COST", defaultMaxCost);
@@ -568,26 +830,17 @@ export const runRefsynTasks = (rawTasks, options = {}) => {
 
   return rawTasks.map((rawTask) => {
     const taskName = rawTask.name ?? "synthesized";
+    // Kept when translation fails, so that the term the search chose can be inspected.
+    let rendered = null;
     try {
       assertDistinctFieldComponents(rawTask);
       const spec = parseJsonSynthesisSpec(JSON.stringify(rawTask));
-      const job = prepareJsonSynthesisJob(spec);
-      const synth = new AscendRecSynthesizer({
+      const job = withoutHeapEquality(prepareJsonSynthesisJob(spec));
+      const result = synthesizeWithMeasures(rawTask, job, {
         maxCost,
         timeoutMs,
         searchSizeFactor,
-        useReductionRules: true,
-        onlyForwardSearch: false,
-        argListCompare: anyArgSmaller,
       });
-      const result = synth.synthesize(
-        job.functionName,
-        job.inputTypes,
-        job.inputNames,
-        job.returnType,
-        job.env,
-        job.examples,
-      );
 
       if (result === null) {
         return {
@@ -599,15 +852,15 @@ export const runRefsynTasks = (rawTasks, options = {}) => {
         };
       }
 
-      const rendered = renderOutcome(
+      rendered = renderOutcome(
         taskName,
         job.inputNames,
         job.inputTypes,
         job.returnType,
-        result.program.body,
+        result.body,
       );
 
-      const compiledJs = compileRefsynMethod(rawTask, job, result.program.body);
+      const compiledJs = compileRefsynMethod(rawTask, job, result.body, result.measure);
 
       return {
         name: taskName,
@@ -621,7 +874,7 @@ export const runRefsynTasks = (rawTasks, options = {}) => {
       return {
         name: taskName,
         success: false,
-        rendered: null,
+        rendered,
         error: message,
         compiled_js: null,
       };
@@ -673,4 +926,4 @@ export const applyRefsynTaskOutcomes = (response, outcomes) => {
   response.escher_results = merged;
 };
 
-export { compileRefsynMethod };
+export { compileRefsynMethod, SCALAR_ARGS };
