@@ -1,6 +1,6 @@
 import type { SynthesisRequest } from "../lib/browser-runner";
 
-// The paper's insert(i, arg) demonstrations, as Kanon records them (json/refsyn-insert-request.json).
+// The paper's insert(i, arg) demonstrations, as Kanon records them (Kanon's scripts/fixtures/refsyn-insert-request.json).
 export const insertSample: SynthesisRequest = {
   "method_calls": [
     {
