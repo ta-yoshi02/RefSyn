@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import { initSync, synthesize_browser } from "../../pkg/refsyn.js";
 import { compileRefsynMethod, runRefsynTasks, type RefsynTaskMeta } from "../../../runtime/refsyn-escher-adapter.mjs";
+import { recursiveImpl } from "../../../external/escher-ts/dist/components/component.js";
 import { parseJsonSynthesisSpec, prepareJsonSynthesisJob } from "../../../external/escher-ts/dist/components/user-friendly-json.js";
 import { executeTerm, showTerm, type Term } from "../../../external/escher-ts/dist/types/term.js";
 import type { TermValue } from "../../../external/escher-ts/dist/types/value.js";
@@ -258,41 +259,59 @@ describe("C5: translated helpers leave the state the later holes read unchanged"
     });
   }
 
-  it("translations of the traversal and field components give their outcome and write only their own locals", () => {
+  it("translations of field components and recursive traversals give their outcome and write only their own locals", () => {
     const task = tasksOf("paper_insert")[2]!;
     const job = jobOf(task);
     const v = (name: string): Term => ({ kind: "var", name });
     const c = (name: string, ...args: Term[]): Term => ({ kind: "component", name, args });
     const [T, N, X, V] = [v("thisRef"), v("nodeHeap"), v("nextHeap"), v("valHeap")];
-    // On the ring, the traversals that detect a revisit fail; every other term reads only the
-    // first nodes and keeps its outcome on the list.
-    const failsOnRing = new Set(["last_ptr", "penultimateRef", "findByValueRef"]);
-    const terms = [
-      c("nextOf", T, N, X), c("nthNextRef", T, N, X, v("i")), c("last_ptr", T, X), c("penultimateRef", T, X),
-      c("findByValueRef", T, N, X, V, v("arg")), c("hasNext", T, N, X), c("hasVal", T, N, V),
-      c("loadInt", V, c("valOf", T, N, V)), c("equal", T, c("nextOf", T, N, X)), c("isNull", c("nextOf", v("hole1"), N, X)),
-      { kind: "if", condition: c("hasNext", T, N, X), thenBranch: c("nextOf", T, N, X), elseBranch: T } as Term,
+    const recTail: Term = {
+      kind: "if",
+      condition: c("isNull", c("nextOf", T, N, X)),
+      thenBranch: T,
+      elseBranch: c(
+        task.name,
+        ...job.inputNames.map((name) => (name === task.refsynMeta.thisRefName ? c("nextOf", T, N, X) : v(name))),
+      ),
+    };
+    const cases: { term: Term; measure?: readonly string[]; failsOnRing?: boolean }[] = [
+      { term: c("nextOf", T, N, X) },
+      { term: c("hasNext", T, N, X) },
+      { term: c("hasVal", T, N, V) },
+      { term: c("loadInt", V, c("valOf", T, N, V)) },
+      { term: c("equal", T, c("nextOf", T, N, X)) },
+      { term: c("isNull", c("nextOf", v("hole1"), N, X)) },
+      { term: { kind: "if", condition: c("hasNext", T, N, X), thenBranch: c("nextOf", T, N, X), elseBranch: T } },
+      // On the ring, recursive traversals whose measure does not shrink fail; every other term
+      // reads only the first nodes and keeps its outcome on the list.
+      { term: recTail, measure: ["next"], failsOnRing: true },
     ];
+    const signature = { name: job.functionName, argNames: job.inputNames, inputTypes: job.inputTypes, returnType: job.returnType };
     const outcomeOf = (objects: object[], result: unknown, failed: boolean) =>
       failed ? "failure" : result === null ? "ref -1" : typeof result === "object" ? `ref ${objects.indexOf(result)}` : `${typeof result} ${result}`;
-    const escherOutcome = (term: Term, example: number) => {
-      const env = new Map(job.inputNames.map((name, i) => [name, job.examples[example]![0][i]!]));
-      const value = executeTerm((name) => env.get(name)!, job.env, term);
+    const escherOutcome = (term: Term, example: number, recursive: boolean) => {
+      const value = recursive
+        ? recursiveImpl(signature, job.env, () => true, term, { enforceDecreasingMeasure: false }).executeEfficient(
+            job.examples[example]![0],
+          )
+        : (() => {
+            const env = new Map(job.inputNames.map((name, i) => [name, job.examples[example]![0][i]!]));
+            return executeTerm((name) => env.get(name)!, job.env, term);
+          })();
       return value.tag === "error" ? "failure" : value.tag === "int" ? `number ${value.value}` : value.tag === "bool" ? `boolean ${value.value}` : value.tag === "ref" ? `ref ${value.value}` : `unexpected ${value.tag}`;
     };
     const seen = { failure: 0, value: 0 };
     let traversed = 0;
-    for (const term of terms) {
-      const code = compileRefsynMethod(task, job, term);
-      const head = term.kind === "component" ? term.name : "if";
+    for (const { term, measure, failsOnRing } of cases) {
+      const code = compileRefsynMethod(task, job, term, measure ?? null);
       for (let example = 0; example < task.examples.length; example += 1) {
-        const expected = escherOutcome(term, example);
+        const expected = escherOutcome(term, example, measure !== undefined);
         for (const cycle of [false, true]) {
           countSetAdds();
           const { objects, result, failed, writes } = runHelper(task, code, example, cycle);
           Set.prototype.add = realAdd;
           const label = `${showTerm(term)} #${example}${cycle ? " (ring)" : ""}`;
-          expect(outcomeOf(objects, result, failed), label).toBe(cycle && failsOnRing.has(head) ? "failure" : expected);
+          expect(outcomeOf(objects, result, failed), label).toBe(cycle && failsOnRing ? "failure" : expected);
           expect(writes, label).toEqual([]);
           seen[failed ? "failure" : "value"] += 1;
           traversed += setAdds;

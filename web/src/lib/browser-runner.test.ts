@@ -225,21 +225,6 @@ const selfLoopTask = {
       "name": "not",
       "kind": "libraryRef",
       "ref": "not"
-    },
-    {
-      "name": "last_ptr",
-      "kind": "libraryRef",
-      "ref": "last_ptr"
-    },
-    {
-      "name": "penultimateRef",
-      "kind": "libraryRef",
-      "ref": "penultimateRef"
-    },
-    {
-      "name": "nthNextRef",
-      "kind": "libraryRef",
-      "ref": "nthNextRef"
     }
   ],
   "examples": [
