@@ -307,13 +307,10 @@ pub(crate) fn library_components(ints: bool, pointers: bool) -> Vec<EscherTaskCo
             push_library_component(&mut components, &mut seen, name);
         }
     }
+    // The only traversal given is a fixed number of steps; traversals that stop at a condition
+    // (the end, the node before it, a value) are left for the synthesizer to find as recursion.
     if pointers {
-        for name in ["last_ptr", "penultimateRef", "nthNextRef"] {
-            push_library_component(&mut components, &mut seen, name);
-        }
-    }
-    if ints && pointers {
-        push_library_component(&mut components, &mut seen, "findByValueRef");
+        push_library_component(&mut components, &mut seen, "nthNextRef");
     }
     components
 }

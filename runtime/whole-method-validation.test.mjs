@@ -241,6 +241,20 @@ test('a helper must return its output example, not just lead to the right final 
   assert.equal(validateWholeMethod(payload).status, 'unavailable');
 });
 
+test('a self-recursive helper is checked by its outermost result only', () => {
+  const payload = fixture('cut() { const target = this.pick(2); this.link = null; return this; }');
+  payload.response.code = ['pick(n) { return n === 0 ? this : this.link.pick(n - 1); }'];
+  payload.response.escher_results = [{ name: 'h', success: true }];
+  payload.taskNames = ['h'];
+  payload.response.hole_checks = [{ helper: 'pick', expected: [{ ref: 'a' }] }];
+  assert.equal(validateWholeMethod(payload).status, 'passed');
+  payload.response.hole_checks = [{ helper: 'pick', expected: [{ ref: 'b' }] }];
+  assert.equal(validateWholeMethod(payload).status, 'failed');
+  payload.response.hole_checks = [{ helper: 'pick', expected: [{ ref: 'a' }] }];
+  payload.response.composed_method_code = 'cut() { this.pick(0); this.pick(2); this.link = null; return this; }';
+  assert.equal(validateWholeMethod(payload).status, 'failed');
+});
+
 // set(b) demonstrations whose literal for `on` is typed boolean, number or string.
 const flagRequest = (name) => JSON.parse(readFileSync(new URL(`../tests/data/booleans/${name}.json`, import.meta.url), 'utf8'));
 const flagPayload = (name, code) => ({ request: flagRequest(name), response: { composed_method_code: code, code: [], escher_results: [], hole_checks: [] }, taskNames: [] });

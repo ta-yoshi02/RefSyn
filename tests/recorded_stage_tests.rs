@@ -325,15 +325,22 @@ async fn every_recording_gives_the_expected_results_at_each_stage() {
     let dirs = recording_dirs(Path::new(&format!("{ROOT}/tests/recordings")))
         .unwrap_or_else(|missing| panic!("incomplete recordings: {missing:#?}"));
     assert!(dirs.len() >= 6, "{dirs:?}");
+    // Recordings followed by generated demonstrations; see `tests/generated/README.md`.
+    let generated = recording_dirs(Path::new(&format!("{ROOT}/tests/generated/recordings")))
+        .unwrap_or_else(|missing| panic!("incomplete generated requests: {missing:#?}"));
+    assert_eq!(generated.len(), 2, "{generated:?}");
     let mut failures = Vec::new();
-    for dir in &dirs {
+    for dir in dirs.iter().chain(&generated) {
         let expected: Json =
             serde_json::from_str(&std::fs::read_to_string(dir.join("expected.json")).unwrap())
                 .unwrap();
         let actual = results(dir, &expected).await;
         let mut differences = Vec::new();
         unmet(&expected, &actual, "", &mut differences);
-        let name = dir.file_name().unwrap().to_string_lossy();
+        let name = dir
+            .strip_prefix(format!("{ROOT}/tests"))
+            .unwrap()
+            .to_string_lossy();
         println!("recording {name}: {} unmet", differences.len());
         failures.extend(differences.into_iter().map(|d| format!("{name}{d}")));
     }
@@ -594,24 +601,27 @@ async fn every_order_of_the_insert_demonstrations_adopts_a_method_that_matches_t
     assert!(failures.is_empty(), "{failures:#?}");
 }
 
-/// The recorded append, whose second demonstration writes `next` before `val`, in every order of
-/// its three demonstrations: synthesized, validated on all three and compared with
-/// `reference.mjs`. Hole meanings are checked for insert above, not here.
+/// The recorded append, whose second demonstration writes `next` before `val`, followed by a
+/// generated demonstration on a one-node list (`tests/generated/`), in every order of its four
+/// demonstrations: synthesized, validated on all four and compared with `reference.mjs`. Hole
+/// meanings are checked for insert above, not here. The three recorded demonstrations alone do
+/// not give a method that appends to a one-node list (`tests/recordings/README.md`).
 #[tokio::test]
 async fn every_order_of_the_append_demonstrations_adopts_a_method_that_matches_the_reference() {
-    let dir = Path::new(ROOT).join("tests/recordings/append");
+    let dir = Path::new(ROOT).join("tests/generated/recordings/append");
     let original: Json =
         serde_json::from_slice(&std::fs::read(dir.join("request.json")).unwrap()).unwrap();
     let mut first_write_orders = std::collections::BTreeSet::new();
     let mut failures = Vec::new();
-    for order in [
-        [0, 1, 2],
-        [0, 2, 1],
-        [1, 0, 2],
-        [1, 2, 0],
-        [2, 0, 1],
-        [2, 1, 0],
-    ] {
+    let mut orders = Vec::new();
+    for a in 0..4 {
+        for b in (0..4).filter(|&b| b != a) {
+            for c in (0..4).filter(|&c| c != a && c != b) {
+                orders.push([a, b, c, 6 - a - b - c]);
+            }
+        }
+    }
+    for order in orders {
         let mut request = original.clone();
         for pointer in ["/method_calls", "/validation/cases"] {
             let items = original.pointer(pointer).unwrap().as_array().unwrap();
@@ -624,7 +634,7 @@ async fn every_order_of_the_append_demonstrations_adopts_a_method_that_matches_t
         first_write_orders.insert(stages["graphs"][0]["writes"].to_string());
         let response = synthesize(&body).await;
         let validation = json!(response.validation);
-        if validation["status"] != "passed" || validation["checked_demonstrations"] != 3 {
+        if validation["status"] != "passed" || validation["checked_demonstrations"] != 4 {
             failures.push(format!("{order:?} validation: {validation}"));
             continue;
         }

@@ -260,13 +260,18 @@ async fn saved_evaluation_cases_are_adopted_after_validation() {
     }
 }
 
+/// The paper's evaluation payload, except for append and popBack: their recorded demonstrations
+/// followed by one generated on a shorter list (`tests/generated/`), because the recorded ones
+/// alone no longer give a general method with `nthNextRef` as the only traversal component.
+/// `saved_evaluation_cases_are_adopted_after_validation` still checks that the recorded ones alone
+/// give a method that replays them and is adopted, not that it is right on unseen inputs.
 async fn adopted(case: &str) -> SynthesisResponse {
+    let path = match case {
+        "append" | "popBack" => format!("tests/generated/payloads/{case}.json"),
+        _ => format!("docs/evaluation_cases/{case}/mold_payload.json"),
+    };
     let payload: Value = serde_json::from_str(
-        &std::fs::read_to_string(format!(
-            "{}/docs/evaluation_cases/{case}/mold_payload.json",
-            env!("CARGO_MANIFEST_DIR")
-        ))
-        .unwrap(),
+        &std::fs::read_to_string(format!("{}/{path}", env!("CARGO_MANIFEST_DIR"))).unwrap(),
     )
     .unwrap();
     let response = run(with_typed_pre_state(
