@@ -175,10 +175,18 @@ export function validateWholeMethod({ request, response, taskNames = [] }) {
       for (const check of holeChecks) {
         const helper = prototype[check.helper];
         if (typeof helper !== "function") throw new Error(`Hole helper ${check.helper} is missing`);
+        // A self-recursive helper re-enters this wrapper; only the outermost call is the hole's result.
+        let depth = 0;
         Object.defineProperty(prototype, check.helper, {
           value: function (...args) {
-            const result = helper.apply(this, args);
-            holeResults.get(check.helper).push(result);
+            depth++;
+            let result;
+            try {
+              result = helper.apply(this, args);
+            } finally {
+              depth--;
+            }
+            if (depth === 0) holeResults.get(check.helper).push(result);
             return result;
           },
           writable: true,
