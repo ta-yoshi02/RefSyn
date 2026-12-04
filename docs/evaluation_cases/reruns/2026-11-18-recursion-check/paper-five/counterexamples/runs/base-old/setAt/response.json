@@ -1,0 +1,76 @@
+{
+ "validation": {
+  "status": "failed",
+  "checked_demonstrations": 0,
+  "error": "A hole failed synthesis or translation"
+ },
+ "hole_checks": [
+  {
+   "helper": "setAt_h0",
+   "expected": [
+    {
+     "ref": "main-new1"
+    },
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new4"
+    },
+    {
+     "ref": "added1-node1"
+    },
+    {
+     "ref": "added2-node6"
+    }
+   ]
+  },
+  {
+   "helper": "setAt_h1",
+   "expected": [
+    46,
+    60,
+    18,
+    11,
+    -3
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new1\"), Object(\"main-new3\"), Object(\"main-new4\"), Object(\"added1-node1\"), Object(\"added2-node6\")] })\nBindHole(1, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(46))), Constant(Number(Number(60))), Constant(Number(Number(18))), Constant(Number(Number(11))), Constant(Number(Number(-3)))] })\nWrite(Write { from: 0, field: \"val\", to: 1 })",
+ "hole_information": {
+  "setAt_h0": [
+   "object main-new1",
+   "object main-new3",
+   "object main-new4",
+   "object added1-node1",
+   "object added2-node6"
+  ],
+  "setAt_h1": [
+   "Number(Number(46))",
+   "Number(Number(60))",
+   "Number(Number(18))",
+   "Number(Number(11))",
+   "Number(Number(-3))"
+  ]
+ },
+ "code": [],
+ "individual_codes": [
+  "setAt_h0: ERROR escher-ts could not synthesize 'setAt_h0' within the configured budget",
+  "setAt_h1: setAt_h1(a, b, hole0) { return b; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/setAt_1794994020_044766000_p27713_0.json",
+ "escher_results": [
+  {
+   "name": "setAt_h0",
+   "success": false,
+   "rendered": null,
+   "error": "escher-ts could not synthesize 'setAt_h0' within the configured budget"
+  },
+  {
+   "name": "setAt_h1",
+   "success": true,
+   "rendered": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b",
+   "error": null
+  }
+ ]
+}

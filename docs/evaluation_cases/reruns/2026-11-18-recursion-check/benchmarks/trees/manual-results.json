@@ -1,0 +1,223 @@
+{
+  "note": "dev: hand-built intended programs evaluated with recursiveImpl, no search",
+  "budget": {
+    "maxCost": 30,
+    "searchSizeFactor": 3,
+    "deleteAllErr": true,
+    "timeoutMs": 1000,
+    "useReductionRules": true,
+    "onlyForwardSearch": false
+  },
+  "rows": [
+    {
+      "task": "rootRef",
+      "term": "if isNull(parentOf(@thisRef, @nodeHeap, @parentHeap)) then @thisRef else rootRef(parentOf(@thisRef, @nodeHeap, @parentHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap)",
+      "totalCost": 17,
+      "leafCosts": [
+        5,
+        1,
+        10
+      ],
+      "maxLeafCost": 10,
+      "maxCost": 30,
+      "demos": 11,
+      "recCallsOnDemos": 11,
+      "notInDemos": 2,
+      "missingSamples": [
+        "this={\"tag\":\"ref\",\"value\":0} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":0} -> call this={\"tag\":\"ref\",\"value\":-1}"
+      ],
+      "{left}": "5/11 demos, 101/300 eval",
+      "{right}": "4/11 demos, 99/300 eval",
+      "{left,right}": "4/11 demos, 96/300 eval",
+      "{parent}": "11/11 demos, 300/300 eval",
+      "{left,parent}": "7/11 demos, 175/300 eval",
+      "{right,parent}": "6/11 demos, 190/300 eval",
+      "{left,right,parent}": "4/11 demos, 96/300 eval",
+      "id": "11/11 demos, 141/300 eval",
+      "path": "11/11 demos, 300/300 eval",
+      "control:unchecked": "11/11 demos, 300/300 eval"
+    },
+    {
+      "task": "depth",
+      "term": "if isNull(parentOf(@thisRef, @nodeHeap, @parentHeap)) then zero() else inc(depth(parentOf(@thisRef, @nodeHeap, @parentHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap))",
+      "totalCost": 18,
+      "leafCosts": [
+        5,
+        1,
+        11
+      ],
+      "maxLeafCost": 11,
+      "maxCost": 30,
+      "demos": 11,
+      "recCallsOnDemos": 11,
+      "notInDemos": 2,
+      "missingSamples": [
+        "this={\"tag\":\"ref\",\"value\":0} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":0} -> call this={\"tag\":\"ref\",\"value\":-1}"
+      ],
+      "{left}": "5/11 demos, 101/300 eval",
+      "{right}": "4/11 demos, 99/300 eval",
+      "{left,right}": "4/11 demos, 96/300 eval",
+      "{parent}": "11/11 demos, 300/300 eval",
+      "{left,parent}": "7/11 demos, 175/300 eval",
+      "{right,parent}": "6/11 demos, 190/300 eval",
+      "{left,right,parent}": "4/11 demos, 96/300 eval",
+      "id": "11/11 demos, 141/300 eval",
+      "path": "11/11 demos, 300/300 eval",
+      "control:unchecked": "11/11 demos, 300/300 eval"
+    },
+    {
+      "task": "leftmostRef",
+      "term": "if isNull(leftOf(@thisRef, @nodeHeap, @leftHeap)) then @thisRef else leftmostRef(leftOf(@thisRef, @nodeHeap, @leftHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap)",
+      "totalCost": 17,
+      "leafCosts": [
+        5,
+        1,
+        10
+      ],
+      "maxLeafCost": 10,
+      "maxCost": 30,
+      "demos": 11,
+      "recCallsOnDemos": 11,
+      "notInDemos": 6,
+      "missingSamples": [
+        "this={\"tag\":\"ref\",\"value\":2} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":3} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":4} -> call this={\"tag\":\"ref\",\"value\":-1}"
+      ],
+      "{left}": "11/11 demos, 300/300 eval",
+      "{right}": "8/11 demos, 197/300 eval",
+      "{left,right}": "11/11 demos, 300/300 eval",
+      "{parent}": "8/11 demos, 189/300 eval",
+      "{left,parent}": "8/11 demos, 189/300 eval",
+      "{right,parent}": "8/11 demos, 189/300 eval",
+      "{left,right,parent}": "8/11 demos, 189/300 eval",
+      "id": "8/11 demos, 217/300 eval",
+      "path": "11/11 demos, 300/300 eval",
+      "control:unchecked": "11/11 demos, 300/300 eval"
+    },
+    {
+      "task": "rightmostRef",
+      "term": "if isNull(rightOf(@thisRef, @nodeHeap, @rightHeap)) then @thisRef else rightmostRef(rightOf(@thisRef, @nodeHeap, @rightHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap)",
+      "totalCost": 17,
+      "leafCosts": [
+        5,
+        1,
+        10
+      ],
+      "maxLeafCost": 10,
+      "maxCost": 30,
+      "demos": 11,
+      "recCallsOnDemos": 11,
+      "notInDemos": 5,
+      "missingSamples": [
+        "this={\"tag\":\"ref\",\"value\":1} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":3} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":4} -> call this={\"tag\":\"ref\",\"value\":-1}"
+      ],
+      "{left}": "7/11 demos, 209/300 eval",
+      "{right}": "11/11 demos, 300/300 eval",
+      "{left,right}": "11/11 demos, 300/300 eval",
+      "{parent}": "7/11 demos, 202/300 eval",
+      "{left,parent}": "7/11 demos, 202/300 eval",
+      "{right,parent}": "7/11 demos, 202/300 eval",
+      "{left,right,parent}": "7/11 demos, 202/300 eval",
+      "id": "7/11 demos, 229/300 eval",
+      "path": "11/11 demos, 300/300 eval",
+      "control:unchecked": "11/11 demos, 300/300 eval"
+    },
+    {
+      "task": "treeSize",
+      "term": "if isNull(@thisRef) then zero() else inc(add(treeSize(leftOf(@thisRef, @nodeHeap, @leftHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap), treeSize(rightOf(@thisRef, @nodeHeap, @rightHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap)))",
+      "totalCost": 26,
+      "leafCosts": [
+        2,
+        1,
+        22
+      ],
+      "maxLeafCost": 22,
+      "maxCost": 30,
+      "demos": 11,
+      "recCallsOnDemos": 22,
+      "notInDemos": 11,
+      "missingSamples": [
+        "this={\"tag\":\"ref\",\"value\":1} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":2} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":3} -> call this={\"tag\":\"ref\",\"value\":-1}"
+      ],
+      "{left}": "6/11 demos, 204/300 eval",
+      "{right}": "7/11 demos, 187/300 eval",
+      "{left,right}": "11/11 demos, 300/300 eval",
+      "{parent}": "5/11 demos, 107/300 eval",
+      "{left,parent}": "5/11 demos, 107/300 eval",
+      "{right,parent}": "5/11 demos, 107/300 eval",
+      "{left,right,parent}": "5/11 demos, 107/300 eval",
+      "id": "4/11 demos, 69/300 eval",
+      "path": "11/11 demos, 300/300 eval",
+      "control:unchecked": "11/11 demos, 300/300 eval"
+    },
+    {
+      "task": "treeSum",
+      "term": "if isNull(@thisRef) then zero() else add(loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap)), add(treeSum(leftOf(@thisRef, @nodeHeap, @leftHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap), treeSum(rightOf(@thisRef, @nodeHeap, @rightHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap)))",
+      "totalCost": 32,
+      "leafCosts": [
+        2,
+        1,
+        28
+      ],
+      "maxLeafCost": 28,
+      "maxCost": 30,
+      "demos": 11,
+      "recCallsOnDemos": 22,
+      "notInDemos": 11,
+      "missingSamples": [
+        "this={\"tag\":\"ref\",\"value\":1} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":2} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":3} -> call this={\"tag\":\"ref\",\"value\":-1}"
+      ],
+      "{left}": "6/11 demos, 204/300 eval",
+      "{right}": "7/11 demos, 187/300 eval",
+      "{left,right}": "11/11 demos, 300/300 eval",
+      "{parent}": "5/11 demos, 107/300 eval",
+      "{left,parent}": "5/11 demos, 107/300 eval",
+      "{right,parent}": "5/11 demos, 107/300 eval",
+      "{left,right,parent}": "5/11 demos, 107/300 eval",
+      "id": "4/11 demos, 69/300 eval",
+      "path": "11/11 demos, 300/300 eval",
+      "control:unchecked": "11/11 demos, 300/300 eval"
+    },
+    {
+      "task": "containsValue",
+      "term": "if isNull(@thisRef) then falseConst() else if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then trueConst() else or(containsValue(leftOf(@thisRef, @nodeHeap, @leftHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap, @target), containsValue(rightOf(@thisRef, @nodeHeap, @rightHeap), @nodeHeap, @valueHeap, @leftHeap, @rightHeap, @parentHeap, @target))",
+      "totalCost": 34,
+      "leafCosts": [
+        2,
+        1,
+        5,
+        1,
+        23
+      ],
+      "maxLeafCost": 23,
+      "maxCost": 30,
+      "demos": 20,
+      "recCallsOnDemos": 40,
+      "notInDemos": 22,
+      "missingSamples": [
+        "this={\"tag\":\"ref\",\"value\":1} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":2} -> call this={\"tag\":\"ref\",\"value\":-1}",
+        "this={\"tag\":\"ref\",\"value\":3} -> call this={\"tag\":\"ref\",\"value\":-1}"
+      ],
+      "{left}": "14/20 demos, 209/300 eval",
+      "{right}": "12/20 demos, 226/300 eval",
+      "{left,right}": "20/20 demos, 300/300 eval",
+      "{parent}": "10/20 demos, 140/300 eval",
+      "{left,parent}": "10/20 demos, 140/300 eval",
+      "{right,parent}": "10/20 demos, 140/300 eval",
+      "{left,right,parent}": "10/20 demos, 140/300 eval",
+      "id": "10/20 demos, 135/300 eval",
+      "path": "20/20 demos, 300/300 eval",
+      "control:unchecked": "20/20 demos, 300/300 eval"
+    }
+  ]
+}

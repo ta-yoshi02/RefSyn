@@ -1,0 +1,9 @@
+{
+ "note": "all own properties of every node and the return value, against a reference implementation; dropBack: length 2..60, k 1..length-1; popBack: length 2..200 with alt equal to next",
+ "results": {
+  "dropBack(Set)": "1770/1770",
+  "dropBack(k)": "1770/1770",
+  "dropBack(__refsynNext)": "1770/1770",
+  "popBack(next=alt)": "199/199"
+ }
+}

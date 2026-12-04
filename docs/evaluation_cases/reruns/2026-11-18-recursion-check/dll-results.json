@@ -1,0 +1,74 @@
+[
+  {
+    "file": "original.json",
+    "mechanism": "id",
+    "ms": 9,
+    "status": "success",
+    "level": 9,
+    "cost": 24,
+    "term": "if hasNext(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then penultimateRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap) else prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "file": "original.json",
+    "mechanism": "structural(all ptr fields)",
+    "ms": 21,
+    "status": "success",
+    "level": 11,
+    "cost": 32,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "file": "original.json",
+    "mechanism": "structural(next only)",
+    "ms": 5,
+    "status": "success",
+    "level": 9,
+    "cost": 24,
+    "term": "if hasNext(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then penultimateRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap) else prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "file": "original.json",
+    "mechanism": "path",
+    "ms": 5,
+    "status": "success",
+    "level": 9,
+    "cost": 24,
+    "term": "if hasNext(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then penultimateRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap) else prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "file": "renumbered.json",
+    "mechanism": "id",
+    "ms": 7,
+    "status": "success",
+    "level": 11,
+    "cost": 32,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "file": "renumbered.json",
+    "mechanism": "structural(all ptr fields)",
+    "ms": 8,
+    "status": "success",
+    "level": 11,
+    "cost": 32,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "file": "renumbered.json",
+    "mechanism": "structural(next only)",
+    "ms": 3,
+    "status": "success",
+    "level": 9,
+    "cost": 24,
+    "term": "if hasNext(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then penultimateRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap) else prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "file": "renumbered.json",
+    "mechanism": "path",
+    "ms": 5,
+    "status": "success",
+    "level": 9,
+    "cost": 24,
+    "term": "if hasNext(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then penultimateRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap) else prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  }
+]

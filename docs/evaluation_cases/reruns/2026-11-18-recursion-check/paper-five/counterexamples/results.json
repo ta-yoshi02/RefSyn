@@ -1,0 +1,470 @@
+[
+ {
+  "method": "setAt",
+  "demos": "recorded",
+  "adapter": "new",
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "if isZero(@a) then @thisRef else if isZero(dec(dec(@a))) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b"
+   }
+  ],
+  "heldout": {
+   "score": "57/132",
+   "mismatches": [
+    "head, length 2, args [1,-103]",
+    "interior, length 2, args [1,-105]",
+    "shared, length 2, args [1,-107]",
+    "head, length 3, args [1,-109]",
+    "interior, length 3, args [1,-112]",
+    "shared, length 3, args [1,-115]",
+    "head, length 4, args [1,-118]",
+    "interior, length 4, args [1,-122]",
+    "shared, length 4, args [1,-126]",
+    "head, length 6, args [1,-130]",
+    "head, length 6, args [4,-130]",
+    "head, length 6, args [5,-130]",
+    "interior, length 6, args [1,-136]",
+    "interior, length 6, args [4,-136]",
+    "interior, length 6, args [5,-136]",
+    "shared, length 6, args [1,-142]",
+    "shared, length 6, args [4,-142]",
+    "shared, length 6, args [5,-142]",
+    "head, length 7, args [1,-148]",
+    "head, length 7, args [4,-148]",
+    "head, length 7, args [5,-148]",
+    "head, length 7, args [6,-148]",
+    "interior, length 7, args [1,-155]",
+    "interior, length 7, args [4,-155]",
+    "interior, length 7, args [5,-155]",
+    "interior, length 7, args [6,-155]",
+    "shared, length 7, args [1,-162]",
+    "shared, length 7, args [4,-162]",
+    "shared, length 7, args [5,-162]",
+    "shared, length 7, args [6,-162]",
+    "head, length 9, args [1,-169]",
+    "head, length 9, args [4,-169]",
+    "head, length 9, args [5,-169]",
+    "head, length 9, args [6,-169]",
+    "head, length 9, args [7,-169]",
+    "head, length 9, args [8,-169]",
+    "interior, length 9, args [1,-178]",
+    "interior, length 9, args [4,-178]",
+    "interior, length 9, args [5,-178]",
+    "interior, length 9, args [6,-178]",
+    "interior, length 9, args [7,-178]",
+    "interior, length 9, args [8,-178]",
+    "shared, length 9, args [1,-187]",
+    "shared, length 9, args [4,-187]",
+    "shared, length 9, args [5,-187]",
+    "shared, length 9, args [6,-187]",
+    "shared, length 9, args [7,-187]",
+    "shared, length 9, args [8,-187]",
+    "head, length 12, args [1,-196]",
+    "head, length 12, args [4,-196]",
+    "head, length 12, args [5,-196]",
+    "head, length 12, args [6,-196]",
+    "head, length 12, args [7,-196]",
+    "head, length 12, args [8,-196]",
+    "head, length 12, args [9,-196]",
+    "head, length 12, args [10,-196]",
+    "head, length 12, args [11,-196]",
+    "interior, length 12, args [1,-208]",
+    "interior, length 12, args [4,-208]",
+    "interior, length 12, args [5,-208]",
+    "interior, length 12, args [6,-208]",
+    "interior, length 12, args [7,-208]",
+    "interior, length 12, args [8,-208]",
+    "interior, length 12, args [9,-208]",
+    "interior, length 12, args [10,-208]",
+    "interior, length 12, args [11,-208]",
+    "shared, length 12, args [1,-220]",
+    "shared, length 12, args [4,-220]",
+    "shared, length 12, args [5,-220]",
+    "shared, length 12, args [6,-220]",
+    "shared, length 12, args [7,-220]",
+    "shared, length 12, args [8,-220]",
+    "shared, length 12, args [9,-220]",
+    "shared, length 12, args [10,-220]",
+    "shared, length 12, args [11,-220]"
+   ]
+  },
+  "recorded15": "13/15"
+ },
+ {
+  "method": "setAt",
+  "demos": "added",
+  "adapter": "old",
+  "seconds": 2.13,
+  "demonstrations": 0,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": false,
+    "term": "escher-ts could not synthesize 'setAt_h0' within the configured budget"
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b"
+   }
+  ]
+ },
+ {
+  "method": "setAt",
+  "demos": "added",
+  "adapter": "new",
+  "seconds": 0.95,
+  "demonstrations": 5,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "if isZero(@a) then @thisRef else setAt_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, dec(@a), @a)"
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "method": "insert",
+  "demos": "recorded",
+  "adapter": "new",
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg"
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isZero(dec(@i)) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "if isZero(@i) then @thisRef else if isZero(dec(@i)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": {
+   "score": "63/132",
+   "mismatches": [
+    "head, length 4, args [3,218]",
+    "interior, length 4, args [3,222]",
+    "shared, length 4, args [3,226]",
+    "head, length 6, args [3,230]",
+    "head, length 6, args [4,230]",
+    "head, length 6, args [5,230]",
+    "interior, length 6, args [3,236]",
+    "interior, length 6, args [4,236]",
+    "interior, length 6, args [5,236]",
+    "shared, length 6, args [3,242]",
+    "shared, length 6, args [4,242]",
+    "shared, length 6, args [5,242]",
+    "head, length 7, args [3,248]",
+    "head, length 7, args [4,248]",
+    "head, length 7, args [5,248]",
+    "head, length 7, args [6,248]",
+    "interior, length 7, args [3,255]",
+    "interior, length 7, args [4,255]",
+    "interior, length 7, args [5,255]",
+    "interior, length 7, args [6,255]",
+    "shared, length 7, args [3,262]",
+    "shared, length 7, args [4,262]",
+    "shared, length 7, args [5,262]",
+    "shared, length 7, args [6,262]",
+    "head, length 9, args [3,269]",
+    "head, length 9, args [4,269]",
+    "head, length 9, args [5,269]",
+    "head, length 9, args [6,269]",
+    "head, length 9, args [7,269]",
+    "head, length 9, args [8,269]",
+    "interior, length 9, args [3,278]",
+    "interior, length 9, args [4,278]",
+    "interior, length 9, args [5,278]",
+    "interior, length 9, args [6,278]",
+    "interior, length 9, args [7,278]",
+    "interior, length 9, args [8,278]",
+    "shared, length 9, args [3,287]",
+    "shared, length 9, args [4,287]",
+    "shared, length 9, args [5,287]",
+    "shared, length 9, args [6,287]",
+    "shared, length 9, args [7,287]",
+    "shared, length 9, args [8,287]",
+    "head, length 12, args [3,296]",
+    "head, length 12, args [4,296]",
+    "head, length 12, args [5,296]",
+    "head, length 12, args [6,296]",
+    "head, length 12, args [7,296]",
+    "head, length 12, args [8,296]",
+    "head, length 12, args [9,296]",
+    "head, length 12, args [10,296]",
+    "head, length 12, args [11,296]",
+    "interior, length 12, args [3,308]",
+    "interior, length 12, args [4,308]",
+    "interior, length 12, args [5,308]",
+    "interior, length 12, args [6,308]",
+    "interior, length 12, args [7,308]",
+    "interior, length 12, args [8,308]",
+    "interior, length 12, args [9,308]",
+    "interior, length 12, args [10,308]",
+    "interior, length 12, args [11,308]",
+    "shared, length 12, args [3,320]",
+    "shared, length 12, args [4,320]",
+    "shared, length 12, args [5,320]",
+    "shared, length 12, args [6,320]",
+    "shared, length 12, args [7,320]",
+    "shared, length 12, args [8,320]",
+    "shared, length 12, args [9,320]",
+    "shared, length 12, args [10,320]",
+    "shared, length 12, args [11,320]"
+   ]
+  },
+  "recorded15": "13/15"
+ },
+ {
+  "method": "insert",
+  "demos": "added",
+  "adapter": "old",
+  "seconds": 4.12,
+  "demonstrations": 0,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg"
+   },
+   {
+    "name": "insert_h1",
+    "success": false,
+    "term": "escher-ts could not synthesize 'insert_h1' within the configured budget"
+   },
+   {
+    "name": "insert_h2",
+    "success": false,
+    "term": "escher-ts could not synthesize 'insert_h2' within the configured budget"
+   }
+  ]
+ },
+ {
+  "method": "insert",
+  "demos": "added",
+  "adapter": "new",
+  "seconds": 8.13,
+  "demonstrations": 0,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg"
+   },
+   {
+    "name": "insert_h1",
+    "success": false,
+    "term": "escher-ts could not synthesize 'insert_h1' within the configured budget"
+   },
+   {
+    "name": "insert_h2",
+    "success": false,
+    "term": "escher-ts could not synthesize 'insert_h2' within the configured budget"
+   }
+  ]
+ },
+ {
+  "method": "append",
+  "demos": "recorded",
+  "adapter": "new",
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   }
+  ],
+  "heldout": {
+   "score": "21/24",
+   "mismatches": [
+    "head, length 1, args [0]",
+    "interior, length 1, args [301]",
+    "shared, length 1, args [302]"
+   ]
+  },
+  "recorded15": "12/15"
+ },
+ {
+  "method": "append",
+  "demos": "added",
+  "adapter": "old",
+  "seconds": 2.13,
+  "demonstrations": 0,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "append_h1",
+    "success": false,
+    "term": "escher-ts could not synthesize 'append_h1' within the configured budget"
+   }
+  ]
+ },
+ {
+  "method": "append",
+  "demos": "added",
+  "adapter": "new",
+  "seconds": 0.33,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   }
+  ],
+  "heldout": {
+   "score": "24/24",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "method": "popBack",
+  "demos": "recorded",
+  "adapter": "new",
+  "demonstrations": 2,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": {
+   "score": "6/21",
+   "mismatches": [
+    "head, length 2, args []",
+    "interior, length 2, args []",
+    "shared, length 2, args []",
+    "head, length 6, args []",
+    "interior, length 6, args []",
+    "shared, length 6, args []",
+    "head, length 7, args []",
+    "interior, length 7, args []",
+    "shared, length 7, args []",
+    "head, length 9, args []",
+    "interior, length 9, args []",
+    "shared, length 9, args []",
+    "head, length 12, args []",
+    "interior, length 12, args []",
+    "shared, length 12, args []"
+   ]
+  },
+  "recorded15": "3/12"
+ },
+ {
+  "method": "popBack",
+  "demos": "added",
+  "adapter": "old",
+  "seconds": 0.18,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else if isNull(nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isNonNeg(loadInt(@valHeap, valOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": {
+   "score": "8/21",
+   "mismatches": [
+    "head, length 4, args []",
+    "head, length 6, args []",
+    "interior, length 6, args []",
+    "shared, length 6, args []",
+    "head, length 7, args []",
+    "interior, length 7, args []",
+    "shared, length 7, args []",
+    "head, length 9, args []",
+    "interior, length 9, args []",
+    "shared, length 9, args []",
+    "head, length 12, args []",
+    "interior, length 12, args []",
+    "shared, length 12, args []"
+   ]
+  },
+  "recorded15": "7/12"
+ },
+ {
+  "method": "popBack",
+  "demos": "added",
+  "adapter": "new",
+  "seconds": 0.12,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   }
+  ],
+  "heldout": {
+   "score": "21/21",
+   "mismatches": []
+  },
+  "recorded15": "12/12"
+ }
+]

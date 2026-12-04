@@ -1,0 +1,1 @@
+[{"name":"prepend_h0","components":["isNull","equal","and","or","not","isZero","isNonNeg","zero","inc","dec","last_ptr","penultimateRef","nthNextRef","findByValueRef"]},{"name":"prepend_h1","components":["isNull","equal","and","or","not","isZero","isNonNeg","zero","inc","dec","last_ptr","penultimateRef","nthNextRef","findByValueRef"]}]

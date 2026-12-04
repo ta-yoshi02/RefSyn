@@ -1,0 +1,181 @@
+[
+ {
+  "hole": "setAt_h0",
+  "demos": 5,
+  "args": [
+   "thisRef",
+   "nodeHeap",
+   "nextHeap",
+   "valHeap",
+   "a",
+   "b"
+  ],
+  "invariant": [
+   1,
+   2,
+   3
+  ],
+  "term": "if isZero(@a) then @thisRef else setAt_h0(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap, @valHeap, dec(@a), @b)",
+  "totalCost": 15,
+  "leafCosts": [
+   2,
+   1,
+   11
+  ],
+  "{next}": {
+   "demosReproduced": "5/5",
+   "searches": {
+    "2000ms": {
+     "status": "success",
+     "levelsReached": 11,
+     "ms": 117,
+     "found": "if isZero(@a) then @thisRef else setAt_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, dec(@a), @a)"
+    },
+    "30000ms": {
+     "status": "success",
+     "levelsReached": 11,
+     "ms": 75,
+     "found": "if isZero(@a) then @thisRef else setAt_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, dec(@a), @a)"
+    }
+   }
+  },
+  "scalar-args": {
+   "demosReproduced": "5/5",
+   "searches": {
+    "2000ms": {
+     "status": "success",
+     "levelsReached": 11,
+     "ms": 686,
+     "found": "if isZero(@a) then @thisRef else nextOf(setAt_h0(@thisRef, @nodeHeap, @nextHeap, @valHeap, dec(@a), @b), @nodeHeap, @nodeHeap)"
+    },
+    "30000ms": {
+     "status": "success",
+     "levelsReached": 11,
+     "ms": 709,
+     "found": "if isZero(@a) then @thisRef else nextOf(setAt_h0(@thisRef, @nodeHeap, @nextHeap, @valHeap, dec(@a), @b), @nodeHeap, @nodeHeap)"
+    }
+   }
+  }
+ },
+ {
+  "hole": "insert_h1",
+  "demos": 4,
+  "args": [
+   "thisRef",
+   "nodeHeap",
+   "nextHeap",
+   "valHeap",
+   "i",
+   "arg",
+   "created0",
+   "hole0"
+  ],
+  "invariant": [
+   1,
+   2,
+   3
+  ],
+  "term": "if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nextHeap) else insert_h1(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap, @valHeap, dec(@i), @arg, @created0, @hole0)",
+  "totalCost": 20,
+  "leafCosts": [
+   2,
+   4,
+   13
+  ],
+  "{next}": {
+   "demosReproduced": "4/4",
+   "searches": {
+    "2000ms": {
+     "status": "timeout",
+     "levelsReached": 12,
+     "ms": 2000,
+     "found": null
+    },
+    "30000ms": {
+     "status": "success",
+     "levelsReached": 13,
+     "ms": 6770,
+     "found": "if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else insert_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, dec(@i), @i, @thisRef, @i)"
+    }
+   }
+  },
+  "scalar-args": {
+   "demosReproduced": "4/4",
+   "searches": {
+    "2000ms": {
+     "status": "timeout",
+     "levelsReached": 11,
+     "ms": 2001,
+     "found": null
+    },
+    "30000ms": {
+     "status": "success",
+     "levelsReached": 13,
+     "ms": 12408,
+     "found": "if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(insert_h1(@thisRef, @nodeHeap, @nextHeap, @valHeap, dec(@i), @i, @thisRef, @i), @nodeHeap, @nodeHeap)"
+    }
+   }
+  }
+ },
+ {
+  "hole": "insert_h2",
+  "demos": 4,
+  "args": [
+   "thisRef",
+   "nodeHeap",
+   "nextHeap",
+   "valHeap",
+   "i",
+   "arg",
+   "created0",
+   "hole0",
+   "hole1"
+  ],
+  "invariant": [
+   1,
+   2,
+   3
+  ],
+  "term": "if isZero(@i) then @thisRef else insert_h2(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap, @valHeap, dec(@i), @arg, @created0, @hole0, @hole1)",
+  "totalCost": 18,
+  "leafCosts": [
+   2,
+   1,
+   14
+  ],
+  "{next}": {
+   "demosReproduced": "4/4",
+   "searches": {
+    "2000ms": {
+     "status": "timeout",
+     "levelsReached": 11,
+     "ms": 2000,
+     "found": null
+    },
+    "30000ms": {
+     "status": "timeout",
+     "levelsReached": 12,
+     "ms": 30000,
+     "found": null
+    }
+   }
+  },
+  "scalar-args": {
+   "demosReproduced": "4/4",
+   "searches": {
+    "2000ms": {
+     "status": "timeout",
+     "levelsReached": 11,
+     "ms": 2000,
+     "found": null
+    },
+    "30000ms": {
+     "status": "timeout",
+     "levelsReached": 12,
+     "ms": 30000,
+     "found": null
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,51 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 4,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "popBack_h0",
+   "expected": [
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "added1-node0"
+    },
+    {
+     "ref": "added2-node3"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new3\"), Object(\"main-new2\"), Object(\"added1-node0\"), Object(\"added2-node3\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+ "hole_information": {
+  "popBack_h0": [
+   "object main-new3",
+   "object main-new2",
+   "object added1-node0",
+   "object added2-node3"
+  ]
+ },
+ "code": [
+  "popBack_h0() { return ((((this).next).next === null)) ? (this) : ((((((this).next).next).next === null)) ? ((this).next) : (((((this).next).val >= 0)) ? (((this).next).next) : ((((this).next).next).next))); }"
+ ],
+ "composed_method_code": "popBack() {\n    const hole0 = this.popBack_h0();\n    hole0.next = null;\n}",
+ "individual_codes": [
+  "popBack_h0: popBack_h0() { return ((((this).next).next === null)) ? (this) : ((((((this).next).next).next === null)) ? ((this).next) : (((((this).next).val >= 0)) ? (((this).next).next) : ((((this).next).next).next))); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popBack_1794994038_445822000_p27884_0.json",
+ "escher_results": [
+  {
+   "name": "popBack_h0",
+   "success": true,
+   "rendered": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else if isNull(nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isNonNeg(loadInt(@valHeap, valOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

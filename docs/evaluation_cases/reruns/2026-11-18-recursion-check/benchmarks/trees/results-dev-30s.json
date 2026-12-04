@@ -1,0 +1,239 @@
+{
+  "dev": false,
+  "budget": {
+    "maxCost": 30,
+    "searchSizeFactor": 3,
+    "deleteAllErr": true,
+    "timeoutMs": 30000,
+    "useReductionRules": true,
+    "onlyForwardSearch": false
+  },
+  "seeds": {
+    "eval": 20261121,
+    "query": 20261122,
+    "n": 300
+  },
+  "node": "v22.17.0",
+  "escherTsDist": "external/escher-ts/dist (built 2026-10-20, unmodified)",
+  "report": [
+    {
+      "task": "treeSize",
+      "demos": 11,
+      "invariant": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "argNames": [
+        "thisRef",
+        "nodeHeap",
+        "valueHeap",
+        "leftHeap",
+        "rightHeap",
+        "parentHeap"
+      ],
+      "c1TotalMs": 4805,
+      "pick": {
+        "check": "{left}",
+        "cost": 35,
+        "evalOwn": 224,
+        "evalUnchecked": 224,
+        "term": "if isNull(@thisRef) then zero() else if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then inc(treeSize(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap)) else if hasParent(@thisRef, @nodeHeap, @nodeHeap) then inc(inc(zero())) else loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))"
+      },
+      "bestC1": 224,
+      "askOnDisagreement": {
+        "check": "{left}",
+        "evalOwn": 224,
+        "queries": 1
+      },
+      "cands": [
+        {
+          "check": "{left}",
+          "c1": true,
+          "ms": 109,
+          "status": "success",
+          "cost": 35,
+          "level": 12,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then zero() else if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then inc(treeSize(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap)) else if hasParent(@thisRef, @nodeHeap, @nodeHeap) then inc(inc(zero())) else loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalOwn": 224,
+          "evalUnchecked": 224
+        },
+        {
+          "check": "{right}",
+          "c1": true,
+          "ms": 4634,
+          "status": "success",
+          "cost": 45,
+          "level": 15,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then zero() else if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then inc(treeSize(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap)) else if hasLeft(parentOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then inc(inc(zero())) else inc(inc(inc(treeSize(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap))))",
+          "evalOwn": 209,
+          "evalUnchecked": 209
+        },
+        {
+          "check": "{left,right}",
+          "c1": true,
+          "ms": 62,
+          "status": "success",
+          "cost": 35,
+          "level": 12,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then zero() else if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then inc(treeSize(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap)) else if hasParent(@thisRef, @nodeHeap, @nodeHeap) then inc(inc(zero())) else loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalOwn": 224,
+          "evalUnchecked": 224
+        },
+        {
+          "check": "path",
+          "c1": false,
+          "ms": 63,
+          "status": "success",
+          "cost": 35,
+          "level": 12,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then zero() else if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then inc(treeSize(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap)) else if hasParent(@thisRef, @nodeHeap, @nodeHeap) then inc(inc(zero())) else loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalOwn": 224,
+          "evalUnchecked": 224
+        }
+      ]
+    },
+    {
+      "task": "treeSum",
+      "demos": 11,
+      "invariant": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "argNames": [
+        "thisRef",
+        "nodeHeap",
+        "valueHeap",
+        "leftHeap",
+        "rightHeap",
+        "parentHeap"
+      ],
+      "c1TotalMs": 90000,
+      "pick": null,
+      "bestC1": 0,
+      "askOnDisagreement": {
+        "queries": 0
+      },
+      "cands": [
+        {
+          "check": "{left}",
+          "c1": true,
+          "ms": 30000,
+          "status": "timeout"
+        },
+        {
+          "check": "{right}",
+          "c1": true,
+          "ms": 30000,
+          "status": "timeout"
+        },
+        {
+          "check": "{left,right}",
+          "c1": true,
+          "ms": 30000,
+          "status": "timeout"
+        },
+        {
+          "check": "path",
+          "c1": false,
+          "ms": 30075,
+          "status": "timeout"
+        }
+      ]
+    },
+    {
+      "task": "containsValue",
+      "demos": 20,
+      "invariant": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "argNames": [
+        "thisRef",
+        "nodeHeap",
+        "valueHeap",
+        "leftHeap",
+        "rightHeap",
+        "parentHeap",
+        "target"
+      ],
+      "c1TotalMs": 894,
+      "pick": {
+        "check": "{right}",
+        "cost": 31,
+        "evalOwn": 276,
+        "evalUnchecked": 276,
+        "term": "if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then trueConst() else if hasRight(@thisRef, @nodeHeap, @nodeHeap) then containsValue(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap, @target) else isValueEqTarget(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target)"
+      },
+      "bestC1": 276,
+      "askOnDisagreement": {
+        "check": "{left}",
+        "evalOwn": 257,
+        "queries": 1
+      },
+      "cands": [
+        {
+          "check": "{left}",
+          "c1": true,
+          "ms": 775,
+          "status": "success",
+          "cost": 38,
+          "level": 13,
+          "recursive": false,
+          "term": "if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then trueConst() else if isValueEqTarget(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target) then trueConst() else if isValueEqTarget(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target) then trueConst() else isValueEqTarget(leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target)",
+          "evalOwn": 257,
+          "evalUnchecked": 257
+        },
+        {
+          "check": "{right}",
+          "c1": true,
+          "ms": 59,
+          "status": "success",
+          "cost": 31,
+          "level": 11,
+          "recursive": true,
+          "term": "if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then trueConst() else if hasRight(@thisRef, @nodeHeap, @nodeHeap) then containsValue(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap, @target) else isValueEqTarget(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target)",
+          "evalOwn": 276,
+          "evalUnchecked": 276
+        },
+        {
+          "check": "{left,right}",
+          "c1": true,
+          "ms": 60,
+          "status": "success",
+          "cost": 31,
+          "level": 11,
+          "recursive": true,
+          "term": "if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then trueConst() else if hasRight(@thisRef, @nodeHeap, @nodeHeap) then containsValue(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap, @target) else isValueEqTarget(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target)",
+          "evalOwn": 276,
+          "evalUnchecked": 276
+        },
+        {
+          "check": "path",
+          "c1": false,
+          "ms": 57,
+          "status": "success",
+          "cost": 31,
+          "level": 11,
+          "recursive": true,
+          "term": "if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then trueConst() else if hasRight(@thisRef, @nodeHeap, @nodeHeap) then containsValue(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @nodeHeap, @target) else isValueEqTarget(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target)",
+          "evalOwn": 276,
+          "evalUnchecked": 276
+        }
+      ]
+    }
+  ]
+}

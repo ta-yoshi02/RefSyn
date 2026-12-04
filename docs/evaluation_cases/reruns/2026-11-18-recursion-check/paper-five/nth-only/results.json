@@ -1,0 +1,530 @@
+[
+ {
+  "demos": "recorded",
+  "adapter": "old",
+  "method": "setAt",
+  "seconds": 0.51,
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)"
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "old",
+  "method": "insert",
+  "seconds": 0.15,
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg"
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))"
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "old",
+  "method": "append",
+  "seconds": 1.25,
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+   }
+  ],
+  "heldout": {
+   "score": "9/24",
+   "mismatches": [
+    "head, length 1, args [0]",
+    "interior, length 1, args [301]",
+    "shared, length 1, args [302]",
+    "head, length 6, args [312]",
+    "interior, length 6, args [313]",
+    "shared, length 6, args [314]",
+    "head, length 7, args [0]",
+    "interior, length 7, args [316]",
+    "shared, length 7, args [317]",
+    "head, length 9, args [318]",
+    "interior, length 9, args [319]",
+    "shared, length 9, args [0]",
+    "head, length 12, args [321]",
+    "interior, length 12, args [322]",
+    "shared, length 12, args [323]"
+   ]
+  },
+  "recorded15": "6/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "old",
+  "method": "prepend",
+  "seconds": 0.09,
+  "demonstrations": 2,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "prepend_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "prepend_h1",
+    "success": true,
+    "term": "@thisRef"
+   }
+  ],
+  "heldout": {
+   "score": "24/24",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "old",
+  "method": "popBack",
+  "seconds": 0.12,
+  "demonstrations": 2,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   }
+  ],
+  "heldout": {
+   "score": "6/21",
+   "mismatches": [
+    "head, length 2, args []",
+    "interior, length 2, args []",
+    "shared, length 2, args []",
+    "head, length 6, args []",
+    "interior, length 6, args []",
+    "shared, length 6, args []",
+    "head, length 7, args []",
+    "interior, length 7, args []",
+    "shared, length 7, args []",
+    "head, length 9, args []",
+    "interior, length 9, args []",
+    "shared, length 9, args []",
+    "head, length 12, args []",
+    "interior, length 12, args []",
+    "shared, length 12, args []"
+   ]
+  },
+  "recorded15": "3/12"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "new",
+  "method": "setAt",
+  "seconds": 0.12,
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)"
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "new",
+  "method": "insert",
+  "seconds": 0.13,
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg"
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))"
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "new",
+  "method": "append",
+  "seconds": 0.34,
+  "demonstrations": 3,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   }
+  ],
+  "heldout": {
+   "score": "21/24",
+   "mismatches": [
+    "head, length 1, args [0]",
+    "interior, length 1, args [301]",
+    "shared, length 1, args [302]"
+   ]
+  },
+  "recorded15": "12/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "new",
+  "method": "prepend",
+  "seconds": 0.1,
+  "demonstrations": 2,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "prepend_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "prepend_h1",
+    "success": true,
+    "term": "@thisRef"
+   }
+  ],
+  "heldout": {
+   "score": "24/24",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "recorded",
+  "adapter": "new",
+  "method": "popBack",
+  "seconds": 0.12,
+  "demonstrations": 2,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   }
+  ],
+  "heldout": {
+   "score": "6/21",
+   "mismatches": [
+    "head, length 2, args []",
+    "interior, length 2, args []",
+    "shared, length 2, args []",
+    "head, length 6, args []",
+    "interior, length 6, args []",
+    "shared, length 6, args []",
+    "head, length 7, args []",
+    "interior, length 7, args []",
+    "shared, length 7, args []",
+    "head, length 9, args []",
+    "interior, length 9, args []",
+    "shared, length 9, args []",
+    "head, length 12, args []",
+    "interior, length 12, args []",
+    "shared, length 12, args []"
+   ]
+  },
+  "recorded15": "3/12"
+ },
+ {
+  "demos": "added",
+  "adapter": "old",
+  "method": "setAt",
+  "seconds": 0.11,
+  "demonstrations": 5,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)"
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "added",
+  "adapter": "old",
+  "method": "insert",
+  "seconds": 0.14,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg"
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))"
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "added",
+  "adapter": "old",
+  "method": "append",
+  "seconds": 2.11,
+  "demonstrations": 0,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "append_h1",
+    "success": false,
+    "term": "escher-ts could not synthesize 'append_h1' within the configured budget"
+   }
+  ]
+ },
+ {
+  "demos": "added",
+  "adapter": "old",
+  "method": "popBack",
+  "seconds": 0.18,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero())))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+   }
+  ],
+  "heldout": {
+   "score": "9/21",
+   "mismatches": [
+    "head, length 6, args []",
+    "interior, length 6, args []",
+    "shared, length 6, args []",
+    "head, length 7, args []",
+    "interior, length 7, args []",
+    "shared, length 7, args []",
+    "head, length 9, args []",
+    "interior, length 9, args []",
+    "shared, length 9, args []",
+    "head, length 12, args []",
+    "interior, length 12, args []",
+    "shared, length 12, args []"
+   ]
+  },
+  "recorded15": "9/12"
+ },
+ {
+  "demos": "added",
+  "adapter": "new",
+  "method": "setAt",
+  "seconds": 0.13,
+  "demonstrations": 5,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)"
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "added",
+  "adapter": "new",
+  "method": "insert",
+  "seconds": 0.14,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg"
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))"
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   }
+  ],
+  "heldout": {
+   "score": "132/132",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "added",
+  "adapter": "new",
+  "method": "append",
+  "seconds": 0.48,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x"
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   }
+  ],
+  "heldout": {
+   "score": "24/24",
+   "mismatches": []
+  },
+  "recorded15": "15/15"
+ },
+ {
+  "demos": "added",
+  "adapter": "new",
+  "method": "popBack",
+  "seconds": 0.12,
+  "demonstrations": 4,
+  "validation": "passed",
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   }
+  ],
+  "heldout": {
+   "score": "21/21",
+   "mismatches": []
+  },
+  "recorded15": "12/12"
+ }
+]

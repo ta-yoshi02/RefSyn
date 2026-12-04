@@ -1,0 +1,502 @@
+[
+ {
+  "library": "full",
+  "adapter": "old",
+  "method": "setAt",
+  "seconds": 0.82,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "error": null
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "old",
+  "method": "insert",
+  "seconds": 0.12,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg",
+    "error": null
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "error": null
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "old",
+  "method": "append",
+  "seconds": 0.1,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "last_ptr(@thisRef, @nextHeap)",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "old",
+  "method": "prepend",
+  "seconds": 0.1,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "prepend_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "prepend_h1",
+    "success": true,
+    "term": "@thisRef",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "old",
+  "method": "popBack",
+  "seconds": 0.1,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "penultimateRef(@thisRef, @nextHeap)",
+    "error": null
+   }
+  ],
+  "reference": "12/12"
+ },
+ {
+  "library": "full",
+  "adapter": "new",
+  "method": "setAt",
+  "seconds": 0.11,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "error": null
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "new",
+  "method": "insert",
+  "seconds": 0.15,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg",
+    "error": null
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "error": null
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "new",
+  "method": "append",
+  "seconds": 0.11,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "last_ptr(@thisRef, @nextHeap)",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "new",
+  "method": "prepend",
+  "seconds": 0.09,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "prepend_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "prepend_h1",
+    "success": true,
+    "term": "@thisRef",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "full",
+  "adapter": "new",
+  "method": "popBack",
+  "seconds": 0.09,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "penultimateRef(@thisRef, @nextHeap)",
+    "error": null
+   }
+  ],
+  "reference": "12/12"
+ },
+ {
+  "library": "base",
+  "adapter": "old",
+  "method": "setAt",
+  "seconds": 0.35,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "if isZero(@a) then @thisRef else if isZero(dec(dec(@a))) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b",
+    "error": null
+   }
+  ],
+  "reference": "13/15"
+ },
+ {
+  "library": "base",
+  "adapter": "old",
+  "method": "insert",
+  "seconds": 0.4,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg",
+    "error": null
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isZero(dec(@i)) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "if isZero(@i) then @thisRef else if isZero(dec(@i)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "reference": "13/15"
+ },
+ {
+  "library": "base",
+  "adapter": "old",
+  "method": "append",
+  "seconds": 1.58,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "reference": "6/15"
+ },
+ {
+  "library": "base",
+  "adapter": "old",
+  "method": "prepend",
+  "seconds": 0.1,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "prepend_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "prepend_h1",
+    "success": true,
+    "term": "@thisRef",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "base",
+  "adapter": "old",
+  "method": "popBack",
+  "seconds": 0.12,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "reference": "3/12"
+ },
+ {
+  "library": "base",
+  "adapter": "new",
+  "method": "setAt",
+  "seconds": 0.23,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "setAt_h0",
+    "success": true,
+    "term": "if isZero(@a) then @thisRef else if isZero(dec(dec(@a))) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "setAt_h1",
+    "success": true,
+    "term": "@b",
+    "error": null
+   }
+  ],
+  "reference": "13/15"
+ },
+ {
+  "library": "base",
+  "adapter": "new",
+  "method": "insert",
+  "seconds": 0.46,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "insert_h0",
+    "success": true,
+    "term": "@arg",
+    "error": null
+   },
+   {
+    "name": "insert_h1",
+    "success": true,
+    "term": "if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isZero(dec(@i)) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "insert_h2",
+    "success": true,
+    "term": "if isZero(@i) then @thisRef else if isZero(dec(@i)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "reference": "13/15"
+ },
+ {
+  "library": "base",
+  "adapter": "new",
+  "method": "append",
+  "seconds": 0.29,
+  "http": 200,
+  "validation": "passed",
+  "checked": 3,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "append_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "append_h1",
+    "success": true,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)",
+    "error": null
+   }
+  ],
+  "reference": "12/15"
+ },
+ {
+  "library": "base",
+  "adapter": "new",
+  "method": "prepend",
+  "seconds": 0.1,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "prepend_h0",
+    "success": true,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "prepend_h1",
+    "success": true,
+    "term": "@thisRef",
+    "error": null
+   }
+  ],
+  "reference": "15/15"
+ },
+ {
+  "library": "base",
+  "adapter": "new",
+  "method": "popBack",
+  "seconds": 0.12,
+  "http": 200,
+  "validation": "passed",
+  "checked": 2,
+  "validation_error": null,
+  "holes": [
+   {
+    "name": "popBack_h0",
+    "success": true,
+    "term": "if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "reference": "3/12"
+ }
+]

@@ -1,0 +1,1042 @@
+{
+  "budget": {
+    "maxCost": 20,
+    "searchSizeFactor": 3,
+    "deleteAllErr": true,
+    "timeoutMs": 1000,
+    "useReductionRules": true,
+    "onlyForwardSearch": false
+  },
+  "seeds": {
+    "eval": 20261119,
+    "query": 20261120,
+    "n": 300
+  },
+  "node": "v22.17.0",
+  "escherTsDist": "external/escher-ts/dist (built 2026-10-20, unmodified)",
+  "candidates": [
+    {
+      "task": "dllLength",
+      "totalMs": 138,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 32,
+          "status": "success",
+          "cost": 14,
+          "level": 10,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then zero() else inc(dllLength(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap))",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 60,
+          "status": "success",
+          "cost": 36,
+          "level": 12,
+          "recursive": false,
+          "term": "if isNull(@thisRef) then zero() else if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then one() else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then inc(one()) else if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then inc(inc(inc(one()))) else inc(inc(one()))",
+          "evalScore": 178
+        },
+        {
+          "S": "next+prev",
+          "ms": 46,
+          "status": "success",
+          "cost": 36,
+          "level": 12,
+          "recursive": false,
+          "term": "if isNull(@thisRef) then zero() else if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then one() else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then inc(one()) else if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then inc(inc(inc(one()))) else inc(inc(one()))",
+          "evalScore": 178
+        }
+      ]
+    },
+    {
+      "task": "dllMax",
+      "totalMs": 41,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 17,
+          "status": "success",
+          "cost": 35,
+          "level": 12,
+          "recursive": false,
+          "term": "if isNull(@thisRef) then zero() else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap)) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then loadInt(@valueHeap, valueOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)) else loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalScore": 201
+        },
+        {
+          "S": "prev",
+          "ms": 12,
+          "status": "success",
+          "cost": 35,
+          "level": 12,
+          "recursive": false,
+          "term": "if isNull(@thisRef) then zero() else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap)) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then loadInt(@valueHeap, valueOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)) else loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalScore": 201
+        },
+        {
+          "S": "next+prev",
+          "ms": 12,
+          "status": "success",
+          "cost": 35,
+          "level": 12,
+          "recursive": false,
+          "term": "if isNull(@thisRef) then zero() else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap)) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then loadInt(@valueHeap, valueOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)) else loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalScore": 201
+        }
+      ]
+    },
+    {
+      "task": "dllSum",
+      "totalMs": 1160,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 67,
+          "status": "success",
+          "cost": 20,
+          "level": 16,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then zero() else add(loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap)), dllSum(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap))",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 466,
+          "status": "exhausted"
+        },
+        {
+          "S": "next+prev",
+          "ms": 627,
+          "status": "exhausted"
+        }
+      ]
+    },
+    {
+      "task": "findByValue",
+      "totalMs": 922,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 11,
+          "status": "success",
+          "cost": 21,
+          "level": 10,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then @thisRef else if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then @thisRef else findByValue(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, @target)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 539,
+          "status": "success",
+          "cost": 48,
+          "level": 16,
+          "recursive": false,
+          "term": "if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then @thisRef else if isValueEqTarget(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+          "evalScore": 245
+        },
+        {
+          "S": "next+prev",
+          "ms": 372,
+          "status": "success",
+          "cost": 48,
+          "level": 16,
+          "recursive": false,
+          "term": "if isValueEqTarget(@thisRef, @nodeHeap, @valueHeap, @target) then @thisRef else if isValueEqTarget(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @target) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+          "evalScore": 245
+        }
+      ]
+    },
+    {
+      "task": "hasNext",
+      "totalMs": 3,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 1,
+          "status": "success",
+          "cost": 8,
+          "level": 5,
+          "recursive": false,
+          "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then falseConst() else trueConst()",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 1,
+          "status": "success",
+          "cost": 8,
+          "level": 5,
+          "recursive": false,
+          "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then falseConst() else trueConst()",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 1,
+          "status": "success",
+          "cost": 8,
+          "level": 5,
+          "recursive": false,
+          "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then falseConst() else trueConst()",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "hasPrev",
+      "totalMs": 2,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 1,
+          "status": "success",
+          "cost": 8,
+          "level": 5,
+          "recursive": false,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then falseConst() else trueConst()",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 1,
+          "status": "success",
+          "cost": 8,
+          "level": 5,
+          "recursive": false,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then falseConst() else trueConst()",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 8,
+          "level": 5,
+          "recursive": false,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then falseConst() else trueConst()",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "headRef",
+      "totalMs": 42,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 24,
+          "status": "success",
+          "cost": 42,
+          "level": 14,
+          "recursive": false,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then prevOf(prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else prevOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 204
+        },
+        {
+          "S": "prev",
+          "ms": 3,
+          "status": "success",
+          "cost": 16,
+          "level": 9,
+          "recursive": true,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else headRef(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 15,
+          "status": "success",
+          "cost": 42,
+          "level": 14,
+          "recursive": false,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then prevOf(prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else prevOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 204
+        }
+      ]
+    },
+    {
+      "task": "headValue",
+      "totalMs": 118,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 81,
+          "status": "success",
+          "cost": 54,
+          "level": 18,
+          "recursive": false,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then valueOf(@thisRef, @nodeHeap, @valueHeap) else if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then valueOf(prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap) else if hasPrev(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then valueOf(prevOf(prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap) else valueOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)",
+          "evalScore": 204
+        },
+        {
+          "S": "prev",
+          "ms": 2,
+          "status": "success",
+          "cost": 19,
+          "level": 9,
+          "recursive": true,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then valueOf(@thisRef, @nodeHeap, @valueHeap) else headValue(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 35,
+          "status": "success",
+          "cost": 54,
+          "level": 18,
+          "recursive": false,
+          "term": "if isNull(prevOf(@thisRef, @nodeHeap, @nodeHeap)) then valueOf(@thisRef, @nodeHeap, @valueHeap) else if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then valueOf(prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap) else if hasPrev(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then valueOf(prevOf(prevOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap) else valueOf(prevOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)",
+          "evalScore": 204
+        }
+      ]
+    },
+    {
+      "task": "isHead",
+      "totalMs": 1,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 9,
+          "level": 4,
+          "recursive": false,
+          "term": "if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then falseConst() else not(isNull(@thisRef))",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 1,
+          "status": "success",
+          "cost": 9,
+          "level": 4,
+          "recursive": false,
+          "term": "if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then falseConst() else not(isNull(@thisRef))",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 9,
+          "level": 4,
+          "recursive": false,
+          "term": "if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then falseConst() else not(isNull(@thisRef))",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "isNonDecreasing",
+      "totalMs": 1227,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 256,
+          "status": "success",
+          "cost": 44,
+          "level": 16,
+          "recursive": true,
+          "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then trueConst() else if isNull(nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then leInt(loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap)), loadInt(@valueHeap, valueOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap))) else isNonDecreasing(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap)",
+          "evalScore": 236
+        },
+        {
+          "S": "prev",
+          "ms": 558,
+          "status": "exhausted"
+        },
+        {
+          "S": "next+prev",
+          "ms": 413,
+          "status": "exhausted"
+        }
+      ]
+    },
+    {
+      "task": "isNullNode",
+      "totalMs": 1,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 2,
+          "level": 2,
+          "recursive": false,
+          "term": "isNull(@thisRef)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 2,
+          "level": 2,
+          "recursive": false,
+          "term": "isNull(@thisRef)",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 1,
+          "status": "success",
+          "cost": 2,
+          "level": 2,
+          "recursive": false,
+          "term": "isNull(@thisRef)",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "isTail",
+      "totalMs": 0,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 9,
+          "level": 4,
+          "recursive": false,
+          "term": "if hasNext(@thisRef, @nodeHeap, @nodeHeap) then falseConst() else not(isNull(@thisRef))",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 9,
+          "level": 4,
+          "recursive": false,
+          "term": "if hasNext(@thisRef, @nodeHeap, @nodeHeap) then falseConst() else not(isNull(@thisRef))",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 9,
+          "level": 4,
+          "recursive": false,
+          "term": "if hasNext(@thisRef, @nodeHeap, @nodeHeap) then falseConst() else not(isNull(@thisRef))",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "nextRef",
+      "totalMs": 0,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "nextValue",
+      "totalMs": 2,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 1,
+          "status": "success",
+          "cost": 7,
+          "level": 7,
+          "recursive": false,
+          "term": "valueOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 7,
+          "level": 7,
+          "recursive": false,
+          "term": "valueOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 1,
+          "status": "success",
+          "cost": 7,
+          "level": 7,
+          "recursive": false,
+          "term": "valueOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap)",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "nthRef",
+      "totalMs": 2112,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 112,
+          "status": "success",
+          "cost": 19,
+          "level": 11,
+          "recursive": true,
+          "term": "if isNull(@thisRef) then @thisRef else if isZero(@n) then @thisRef else nthRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap, dec(@n))",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 1000,
+          "status": "timeout"
+        },
+        {
+          "S": "next+prev",
+          "ms": 1000,
+          "status": "timeout"
+        }
+      ]
+    },
+    {
+      "task": "penultimateRef",
+      "totalMs": 20,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 5,
+          "status": "success",
+          "cost": 24,
+          "level": 9,
+          "recursive": true,
+          "term": "if hasNext(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then penultimateRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap) else prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 8,
+          "status": "success",
+          "cost": 32,
+          "level": 11,
+          "recursive": false,
+          "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+          "evalScore": 224
+        },
+        {
+          "S": "next+prev",
+          "ms": 7,
+          "status": "success",
+          "cost": 32,
+          "level": 11,
+          "recursive": false,
+          "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+          "evalScore": 224
+        }
+      ]
+    },
+    {
+      "task": "prevRef",
+      "totalMs": 0,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "prevOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "prevOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "prevOf(@thisRef, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "tailPrevRef",
+      "totalMs": 2005,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 5,
+          "status": "success",
+          "cost": 19,
+          "level": 9,
+          "recursive": true,
+          "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then prevOf(@thisRef, @nodeHeap, @nodeHeap) else tailPrevRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 1000,
+          "status": "timeout"
+        },
+        {
+          "S": "next+prev",
+          "ms": 1000,
+          "status": "timeout"
+        }
+      ]
+    },
+    {
+      "task": "tailRef",
+      "totalMs": 2006,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 6,
+          "status": "success",
+          "cost": 16,
+          "level": 9,
+          "recursive": true,
+          "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else tailRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 1000,
+          "status": "timeout"
+        },
+        {
+          "S": "next+prev",
+          "ms": 1000,
+          "status": "timeout"
+        }
+      ]
+    },
+    {
+      "task": "tailValue",
+      "totalMs": 804,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 7,
+          "status": "success",
+          "cost": 19,
+          "level": 9,
+          "recursive": true,
+          "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then valueOf(@thisRef, @nodeHeap, @valueHeap) else tailValue(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 612,
+          "status": "exhausted"
+        },
+        {
+          "S": "next+prev",
+          "ms": 185,
+          "status": "exhausted"
+        }
+      ]
+    },
+    {
+      "task": "thisRef",
+      "totalMs": 0,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 1,
+          "level": 1,
+          "recursive": false,
+          "term": "@thisRef",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 1,
+          "level": 1,
+          "recursive": false,
+          "term": "@thisRef",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 1,
+          "level": 1,
+          "recursive": false,
+          "term": "@thisRef",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "valueAtThis",
+      "totalMs": 2,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 6,
+          "level": 6,
+          "recursive": false,
+          "term": "loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 2,
+          "status": "success",
+          "cost": 6,
+          "level": 6,
+          "recursive": false,
+          "term": "loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 6,
+          "level": 6,
+          "recursive": false,
+          "term": "loadInt(@valueHeap, valueOf(@thisRef, @nodeHeap, @valueHeap))",
+          "evalScore": 300
+        }
+      ]
+    },
+    {
+      "task": "valueRef",
+      "totalMs": 0,
+      "cands": [
+        {
+          "S": "next",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "valueOf(@thisRef, @nodeHeap, @valueHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "valueOf(@thisRef, @nodeHeap, @valueHeap)",
+          "evalScore": 300
+        },
+        {
+          "S": "next+prev",
+          "ms": 0,
+          "status": "success",
+          "cost": 4,
+          "level": 4,
+          "recursive": false,
+          "term": "valueOf(@thisRef, @nodeHeap, @valueHeap)",
+          "evalScore": 300
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "task": "dllLength",
+      "totalMs": 138,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:178",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=1)"
+    },
+    {
+      "task": "dllMax",
+      "totalMs": 41,
+      "oracleBest": 201,
+      "first:next→prev→both": "next:201",
+      "first:prev→next→both": "prev:201",
+      "minLevel": "next:201",
+      "minCost": "next:201",
+      "recursiveFirst,minCost": "next:201",
+      "askOnDisagreement": "next:201 (q=0)"
+    },
+    {
+      "task": "dllSum",
+      "totalMs": 1160,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "next:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "findByValue",
+      "totalMs": 922,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:245",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=1)"
+    },
+    {
+      "task": "hasNext",
+      "totalMs": 3,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "hasPrev",
+      "totalMs": 2,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "headRef",
+      "totalMs": 42,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:204",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "prev:300",
+      "minCost": "prev:300",
+      "recursiveFirst,minCost": "prev:300",
+      "askOnDisagreement": "prev:300 (q=1)"
+    },
+    {
+      "task": "headValue",
+      "totalMs": 118,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:204",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "prev:300",
+      "minCost": "prev:300",
+      "recursiveFirst,minCost": "prev:300",
+      "askOnDisagreement": "prev:300 (q=1)"
+    },
+    {
+      "task": "isHead",
+      "totalMs": 1,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "isNonDecreasing",
+      "totalMs": 1227,
+      "oracleBest": 236,
+      "first:next→prev→both": "next:236",
+      "first:prev→next→both": "next:236",
+      "minLevel": "next:236",
+      "minCost": "next:236",
+      "recursiveFirst,minCost": "next:236",
+      "askOnDisagreement": "next:236 (q=0)"
+    },
+    {
+      "task": "isNullNode",
+      "totalMs": 1,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "isTail",
+      "totalMs": 0,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "nextRef",
+      "totalMs": 0,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "nextValue",
+      "totalMs": 2,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "nthRef",
+      "totalMs": 2112,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "next:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "penultimateRef",
+      "totalMs": 20,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:224",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=1)"
+    },
+    {
+      "task": "prevRef",
+      "totalMs": 0,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "tailPrevRef",
+      "totalMs": 2005,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "next:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "tailRef",
+      "totalMs": 2006,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "next:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "tailValue",
+      "totalMs": 804,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "next:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "thisRef",
+      "totalMs": 0,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "valueAtThis",
+      "totalMs": 2,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    },
+    {
+      "task": "valueRef",
+      "totalMs": 0,
+      "oracleBest": 300,
+      "first:next→prev→both": "next:300",
+      "first:prev→next→both": "prev:300",
+      "minLevel": "next:300",
+      "minCost": "next:300",
+      "recursiveFirst,minCost": "next:300",
+      "askOnDisagreement": "next:300 (q=0)"
+    }
+  ]
+}
