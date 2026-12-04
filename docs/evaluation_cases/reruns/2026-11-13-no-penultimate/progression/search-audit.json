@@ -1,0 +1,34 @@
+[
+  {
+    "library": "current",
+    "enforceDecreasingMeasure": true,
+    "elapsedMs": 158,
+    "term": null,
+    "diagnosticStatus": "exhausted",
+    "levels": 20
+  },
+  {
+    "library": "current",
+    "enforceDecreasingMeasure": false,
+    "elapsedMs": 2000,
+    "term": null,
+    "diagnosticStatus": "timeout",
+    "levels": 15
+  },
+  {
+    "library": "fields-only",
+    "enforceDecreasingMeasure": true,
+    "elapsedMs": 30,
+    "term": null,
+    "diagnosticStatus": "exhausted",
+    "levels": 20
+  },
+  {
+    "library": "fields-only",
+    "enforceDecreasingMeasure": false,
+    "elapsedMs": 2029,
+    "term": null,
+    "diagnosticStatus": "timeout",
+    "levels": 16
+  }
+]

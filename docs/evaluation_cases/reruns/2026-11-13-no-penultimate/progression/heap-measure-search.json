@@ -1,0 +1,38 @@
+[
+  {
+    "library": "minimal",
+    "measure": "remaining next-chain length; all heaps unchanged",
+    "enforceDecreasingMeasure": true,
+    "maxCost": 20,
+    "timeoutMs": 2000,
+    "elapsedMs": 20,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)",
+    "diagnosticStatus": "success",
+    "levels": 8,
+    "compiled": "popBack_h0() { return ((((this).next).next === null)) ? (this) : (((this).next).popBack_h0()); }"
+  },
+  {
+    "library": "fields-only",
+    "measure": "remaining next-chain length; all heaps unchanged",
+    "enforceDecreasingMeasure": true,
+    "maxCost": 20,
+    "timeoutMs": 2000,
+    "elapsedMs": 7,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)",
+    "diagnosticStatus": "success",
+    "levels": 8,
+    "compiled": "popBack_h0() { return ((((this).next).next === null)) ? (this) : (((this).next).popBack_h0()); }"
+  },
+  {
+    "library": "current",
+    "measure": "remaining next-chain length; all heaps unchanged",
+    "enforceDecreasingMeasure": true,
+    "maxCost": 20,
+    "timeoutMs": 2000,
+    "elapsedMs": 11,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)",
+    "diagnosticStatus": "success",
+    "levels": 8,
+    "compiled": "popBack_h0() { return ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)) === null)) ? (this) : (((this).next).popBack_h0()); }"
+  }
+]

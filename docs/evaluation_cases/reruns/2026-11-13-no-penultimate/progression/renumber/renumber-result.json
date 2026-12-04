@@ -1,0 +1,53 @@
+[
+  {
+    "numbering": "original",
+    "library": "minimal",
+    "ms": 30,
+    "status": "exhausted",
+    "levels": 20,
+    "term": null
+  },
+  {
+    "numbering": "original",
+    "library": "fields-only",
+    "ms": 48,
+    "status": "exhausted",
+    "levels": 20,
+    "term": null
+  },
+  {
+    "numbering": "original",
+    "library": "current",
+    "ms": 109,
+    "status": "exhausted",
+    "levels": 20,
+    "term": null
+  },
+  {
+    "numbering": "reversed",
+    "library": "minimal",
+    "ms": 14,
+    "status": "success",
+    "levels": 8,
+    "cost": 18,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+  },
+  {
+    "numbering": "reversed",
+    "library": "fields-only",
+    "ms": 3,
+    "status": "success",
+    "levels": 8,
+    "cost": 18,
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+  },
+  {
+    "numbering": "reversed",
+    "library": "current",
+    "ms": 4,
+    "status": "success",
+    "levels": 8,
+    "cost": 18,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+  }
+]

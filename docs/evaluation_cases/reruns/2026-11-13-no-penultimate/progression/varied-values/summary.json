@@ -1,0 +1,222 @@
+[
+  {
+    "examples": 3,
+    "added_length": 2,
+    "lengths": [
+      4,
+      3,
+      2
+    ],
+    "elapsed_seconds": 0.2,
+    "http": 200,
+    "validation": {
+      "status": "passed",
+      "checked_demonstrations": 3,
+      "error": null
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": true,
+        "rendered": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))",
+        "error": null
+      }
+    ]
+  },
+  {
+    "examples": 4,
+    "added_length": 5,
+    "lengths": [
+      4,
+      3,
+      2,
+      5
+    ],
+    "elapsed_seconds": 0.209,
+    "http": 200,
+    "validation": {
+      "status": "passed",
+      "checked_demonstrations": 4,
+      "error": null
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": true,
+        "rendered": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isNonNeg(loadInt(@valHeap, valOf(last_ptr(@thisRef, @nextHeap), @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))",
+        "error": null
+      }
+    ]
+  },
+  {
+    "examples": 5,
+    "added_length": 6,
+    "lengths": [
+      4,
+      3,
+      2,
+      5,
+      6
+    ],
+    "elapsed_seconds": 0.271,
+    "http": 200,
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "A hole failed synthesis or translation"
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": false,
+        "rendered": null,
+        "error": "escher-ts could not synthesize 'popBack_h0' within the configured budget"
+      }
+    ]
+  },
+  {
+    "examples": 6,
+    "added_length": 7,
+    "lengths": [
+      4,
+      3,
+      2,
+      5,
+      6,
+      7
+    ],
+    "elapsed_seconds": 0.269,
+    "http": 200,
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "A hole failed synthesis or translation"
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": false,
+        "rendered": null,
+        "error": "escher-ts could not synthesize 'popBack_h0' within the configured budget"
+      }
+    ]
+  },
+  {
+    "examples": 7,
+    "added_length": 8,
+    "lengths": [
+      4,
+      3,
+      2,
+      5,
+      6,
+      7,
+      8
+    ],
+    "elapsed_seconds": 0.299,
+    "http": 200,
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "A hole failed synthesis or translation"
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": false,
+        "rendered": null,
+        "error": "escher-ts could not synthesize 'popBack_h0' within the configured budget"
+      }
+    ]
+  },
+  {
+    "examples": 8,
+    "added_length": 10,
+    "lengths": [
+      4,
+      3,
+      2,
+      5,
+      6,
+      7,
+      8,
+      10
+    ],
+    "elapsed_seconds": 0.296,
+    "http": 200,
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "A hole failed synthesis or translation"
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": false,
+        "rendered": null,
+        "error": "escher-ts could not synthesize 'popBack_h0' within the configured budget"
+      }
+    ]
+  },
+  {
+    "examples": 9,
+    "added_length": 12,
+    "lengths": [
+      4,
+      3,
+      2,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "elapsed_seconds": 0.286,
+    "http": 200,
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "A hole failed synthesis or translation"
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": false,
+        "rendered": null,
+        "error": "escher-ts could not synthesize 'popBack_h0' within the configured budget"
+      }
+    ]
+  },
+  {
+    "examples": 10,
+    "added_length": 16,
+    "lengths": [
+      4,
+      3,
+      2,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      16
+    ],
+    "elapsed_seconds": 0.319,
+    "http": 200,
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "A hole failed synthesis or translation"
+    },
+    "results": [
+      {
+        "name": "popBack_h0",
+        "success": false,
+        "rendered": null,
+        "error": "escher-ts could not synthesize 'popBack_h0' within the configured budget"
+      }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "numbering": "original",
+    "library": "minimal",
+    "ms": 7,
+    "status": "success",
+    "levels": 11,
+    "cost": 23,
+    "term": "if isNull(nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "numbering": "original",
+    "library": "fields-only",
+    "ms": 9,
+    "status": "success",
+    "levels": 10,
+    "cost": 22,
+    "term": "if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+  },
+  {
+    "numbering": "original",
+    "library": "current",
+    "ms": 8,
+    "status": "success",
+    "levels": 9,
+    "cost": 21,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+  },
+  {
+    "numbering": "reversed",
+    "library": "minimal",
+    "ms": 9,
+    "status": "success",
+    "levels": 11,
+    "cost": 23,
+    "term": "if isNull(nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+  },
+  {
+    "numbering": "reversed",
+    "library": "fields-only",
+    "ms": 7,
+    "status": "success",
+    "levels": 10,
+    "cost": 22,
+    "term": "if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+  },
+  {
+    "numbering": "reversed",
+    "library": "current",
+    "ms": 7,
+    "status": "success",
+    "levels": 9,
+    "cost": 21,
+    "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+  },
+  "hole_checks": [
+    {
+      "helper": "popBack_h0",
+      "expected": [
+        {
+          "ref": "main-new3"
+        },
+        {
+          "ref": "main-new2"
+        },
+        {
+          "ref": "addedLength2-node0"
+        }
+      ]
+    }
+  ],
+  "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new3\"), Object(\"main-new2\"), Object(\"addedLength2-node0\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+  "hole_information": {
+    "popBack_h0": [
+      "object main-new3",
+      "object main-new2",
+      "object addedLength2-node0"
+    ]
+  },
+  "code": [
+    "popBack_h0() { return ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)) === null)) ? (this) : (((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (((0 + 1) + 1) + 1)) === null)) ? ((this).next) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }"
+  ],
+  "composed_method_code": "popBack() {\n    const hole0 = this.popBack_h0();\n    hole0.next = null;\n}",
+  "individual_codes": [
+    "popBack_h0: popBack_h0() { return ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)) === null)) ? (this) : (((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (((0 + 1) + 1) + 1)) === null)) ? ((this).next) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }"
+  ],
+  "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popBack_1794539398_776819000_p14680_0.json",
+  "escher_results": [
+    {
+      "name": "popBack_h0",
+      "success": true,
+      "rendered": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))",
+      "error": null
+    }
+  ]
+}

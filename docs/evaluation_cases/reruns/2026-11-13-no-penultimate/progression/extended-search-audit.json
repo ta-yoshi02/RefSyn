@@ -1,0 +1,22 @@
+[
+  {
+    "library": "fields-only",
+    "enforceDecreasingMeasure": false,
+    "maxCost": 32,
+    "timeoutMs": 15000,
+    "elapsedMs": 15000,
+    "term": null,
+    "diagnosticStatus": "timeout",
+    "levels": 18
+  },
+  {
+    "library": "minimal",
+    "enforceDecreasingMeasure": false,
+    "maxCost": 32,
+    "timeoutMs": 15000,
+    "elapsedMs": 15000,
+    "term": null,
+    "diagnosticStatus": "timeout",
+    "levels": 32
+  }
+]

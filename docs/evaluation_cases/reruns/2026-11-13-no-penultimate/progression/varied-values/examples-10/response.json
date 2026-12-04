@@ -1,0 +1,72 @@
+{
+  "validation": {
+    "status": "failed",
+    "checked_demonstrations": 0,
+    "error": "A hole failed synthesis or translation"
+  },
+  "hole_checks": [
+    {
+      "helper": "popBack_h0",
+      "expected": [
+        {
+          "ref": "main-new3"
+        },
+        {
+          "ref": "main-new2"
+        },
+        {
+          "ref": "addedLength2-node0"
+        },
+        {
+          "ref": "addedLength5-node3"
+        },
+        {
+          "ref": "addedLength6-node4"
+        },
+        {
+          "ref": "addedLength7-node5"
+        },
+        {
+          "ref": "addedLength8-node6"
+        },
+        {
+          "ref": "addedLength10-node8"
+        },
+        {
+          "ref": "addedLength12-node10"
+        },
+        {
+          "ref": "addedLength16-node14"
+        }
+      ]
+    }
+  ],
+  "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new3\"), Object(\"main-new2\"), Object(\"addedLength2-node0\"), Object(\"addedLength5-node3\"), Object(\"addedLength6-node4\"), Object(\"addedLength7-node5\"), Object(\"addedLength8-node6\"), Object(\"addedLength10-node8\"), Object(\"addedLength12-node10\"), Object(\"addedLength16-node14\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+  "hole_information": {
+    "popBack_h0": [
+      "object main-new3",
+      "object main-new2",
+      "object addedLength2-node0",
+      "object addedLength5-node3",
+      "object addedLength6-node4",
+      "object addedLength7-node5",
+      "object addedLength8-node6",
+      "object addedLength10-node8",
+      "object addedLength12-node10",
+      "object addedLength16-node14"
+    ]
+  },
+  "code": [],
+  "individual_codes": [
+    "popBack_h0: ERROR escher-ts could not synthesize 'popBack_h0' within the configured budget"
+  ],
+  "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popBack_1794539456_227037000_p15078_0.json",
+  "escher_results": [
+    {
+      "name": "popBack_h0",
+      "success": false,
+      "rendered": null,
+      "error": "escher-ts could not synthesize 'popBack_h0' within the configured budget"
+    }
+  ]
+}

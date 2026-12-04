@@ -1,0 +1,265 @@
+{
+  "provenance": "Manually constructed candidate; not synthesized",
+  "body": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)",
+  "compiled": "popBack_h0() { return ((((this).next).next === null)) ? (this) : (((this).next).popBack_h0()); }",
+  "recursiveInvariantArgIndices": [
+    1,
+    2,
+    3
+  ],
+  "calls": [
+    {
+      "originalRef": {
+        "tag": "ref",
+        "value": 0
+      },
+      "nextRef": {
+        "tag": "ref",
+        "value": 1
+      },
+      "accepted": false
+    },
+    {
+      "originalRef": {
+        "tag": "ref",
+        "value": 0
+      },
+      "nextRef": {
+        "tag": "ref",
+        "value": 1
+      },
+      "accepted": false
+    },
+    {
+      "originalRef": {
+        "tag": "ref",
+        "value": 0
+      },
+      "nextRef": {
+        "tag": "ref",
+        "value": 1
+      },
+      "accepted": false
+    },
+    {
+      "originalRef": {
+        "tag": "ref",
+        "value": 0
+      },
+      "nextRef": {
+        "tag": "ref",
+        "value": 1
+      },
+      "accepted": false
+    },
+    {
+      "originalRef": {
+        "tag": "ref",
+        "value": 0
+      },
+      "nextRef": {
+        "tag": "ref",
+        "value": 1
+      },
+      "accepted": false
+    }
+  ],
+  "rows": [
+    {
+      "enforceDecreasingMeasure": true,
+      "results": [
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 2
+          },
+          "actual": {
+            "tag": "error"
+          },
+          "agrees": false
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 1
+          },
+          "actual": {
+            "tag": "error"
+          },
+          "agrees": false
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 0
+          },
+          "actual": {
+            "tag": "ref",
+            "value": 0
+          },
+          "agrees": true
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 3
+          },
+          "actual": {
+            "tag": "error"
+          },
+          "agrees": false
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 4
+          },
+          "actual": {
+            "tag": "error"
+          },
+          "agrees": false
+        }
+      ]
+    },
+    {
+      "enforceDecreasingMeasure": false,
+      "results": [
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 2
+          },
+          "actual": {
+            "tag": "ref",
+            "value": 2
+          },
+          "agrees": true
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 1
+          },
+          "actual": {
+            "tag": "ref",
+            "value": 1
+          },
+          "agrees": true
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 0
+          },
+          "actual": {
+            "tag": "ref",
+            "value": 0
+          },
+          "agrees": true
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 3
+          },
+          "actual": {
+            "tag": "ref",
+            "value": 3
+          },
+          "agrees": true
+        },
+        {
+          "receiver": {
+            "tag": "ref",
+            "value": 0
+          },
+          "next": {
+            "tag": "ref",
+            "value": 1
+          },
+          "expected": {
+            "tag": "ref",
+            "value": 4
+          },
+          "actual": {
+            "tag": "ref",
+            "value": 4
+          },
+          "agrees": true
+        }
+      ]
+    }
+  ]
+}

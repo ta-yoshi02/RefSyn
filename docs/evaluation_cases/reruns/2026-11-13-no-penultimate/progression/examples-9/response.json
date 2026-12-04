@@ -1,0 +1,71 @@
+{
+  "validation": {
+    "status": "passed",
+    "checked_demonstrations": 9,
+    "error": null
+  },
+  "hole_checks": [
+    {
+      "helper": "popBack_h0",
+      "expected": [
+        {
+          "ref": "main-new3"
+        },
+        {
+          "ref": "main-new2"
+        },
+        {
+          "ref": "addedLength2-node0"
+        },
+        {
+          "ref": "addedLength5-node3"
+        },
+        {
+          "ref": "addedLength6-node4"
+        },
+        {
+          "ref": "addedLength7-node5"
+        },
+        {
+          "ref": "addedLength8-node6"
+        },
+        {
+          "ref": "addedLength10-node8"
+        },
+        {
+          "ref": "addedLength12-node10"
+        }
+      ]
+    }
+  ],
+  "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new3\"), Object(\"main-new2\"), Object(\"addedLength2-node0\"), Object(\"addedLength5-node3\"), Object(\"addedLength6-node4\"), Object(\"addedLength7-node5\"), Object(\"addedLength8-node6\"), Object(\"addedLength10-node8\"), Object(\"addedLength12-node10\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+  "hole_information": {
+    "popBack_h0": [
+      "object main-new3",
+      "object main-new2",
+      "object addedLength2-node0",
+      "object addedLength5-node3",
+      "object addedLength6-node4",
+      "object addedLength7-node5",
+      "object addedLength8-node6",
+      "object addedLength10-node8",
+      "object addedLength12-node10"
+    ]
+  },
+  "code": [
+    "popBack_h0() { return ((((__refsynCur) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: last_ptr met a cycle\"); } __refsynSeen.add(__refsynCur); const __refsynNext = (__refsynCur).next; if (__refsynNext === null) { return __refsynCur; } __refsynCur = __refsynNext; } return null; })(this) === ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))) ? ((this).next) : (((((__refsynCur) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: last_ptr met a cycle\"); } __refsynSeen.add(__refsynCur); const __refsynNext = (__refsynCur).next; if (__refsynNext === null) { return __refsynCur; } __refsynCur = __refsynNext; } return null; })(this) === ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (((0 + 1) + 1) + 1)))) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1))) : (((__refsynCur, __refsynTarget) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: findByValueRef met a cycle\"); } __refsynSeen.add(__refsynCur); if ((__refsynCur).val === __refsynTarget) { return __refsynCur; } __refsynCur = (__refsynCur).next; } return null; })(this, ((((__refsynCur) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: last_ptr met a cycle\"); } __refsynSeen.add(__refsynCur); const __refsynNext = (__refsynCur).next; if (__refsynNext === null) { return __refsynCur; } __refsynCur = __refsynNext; } return null; })(this)).val - 1)))); }"
+  ],
+  "composed_method_code": "popBack() {\n    const hole0 = this.popBack_h0();\n    hole0.next = null;\n}",
+  "individual_codes": [
+    "popBack_h0: popBack_h0() { return ((((__refsynCur) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: last_ptr met a cycle\"); } __refsynSeen.add(__refsynCur); const __refsynNext = (__refsynCur).next; if (__refsynNext === null) { return __refsynCur; } __refsynCur = __refsynNext; } return null; })(this) === ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))) ? ((this).next) : (((((__refsynCur) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: last_ptr met a cycle\"); } __refsynSeen.add(__refsynCur); const __refsynNext = (__refsynCur).next; if (__refsynNext === null) { return __refsynCur; } __refsynCur = __refsynNext; } return null; })(this) === ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (((0 + 1) + 1) + 1)))) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1))) : (((__refsynCur, __refsynTarget) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: findByValueRef met a cycle\"); } __refsynSeen.add(__refsynCur); if ((__refsynCur).val === __refsynTarget) { return __refsynCur; } __refsynCur = (__refsynCur).next; } return null; })(this, ((((__refsynCur) => { const __refsynSeen = new Set(); while (__refsynCur !== null) { if (__refsynSeen.has(__refsynCur)) { throw new RangeError(\"refsyn: last_ptr met a cycle\"); } __refsynSeen.add(__refsynCur); const __refsynNext = (__refsynCur).next; if (__refsynNext === null) { return __refsynCur; } __refsynCur = __refsynNext; } return null; })(this)).val - 1)))); }"
+  ],
+  "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popBack_1794539400_100842000_p14809_0.json",
+  "escher_results": [
+    {
+      "name": "popBack_h0",
+      "success": true,
+      "rendered": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if equal(last_ptr(@thisRef, @nextHeap), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if equal(last_ptr(@thisRef, @nextHeap), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else findByValueRef(@thisRef, @nodeHeap, @nextHeap, @valHeap, dec(loadInt(@valHeap, valOf(last_ptr(@thisRef, @nextHeap), @nodeHeap, @valHeap))))",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "call": "call1",
+    "helperReturnCount": 3,
+    "helperReturns": [
+      "main-new3",
+      "main-new3",
+      "main-new3"
+    ],
+    "topLevelReturn": [
+      "main-new3"
+    ],
+    "expected": {
+      "ref": "main-new3"
+    },
+    "topLevelMatches": true
+  },
+  {
+    "call": "call2",
+    "helperReturnCount": 2,
+    "helperReturns": [
+      "main-new2",
+      "main-new2"
+    ],
+    "topLevelReturn": [
+      "main-new2"
+    ],
+    "expected": {
+      "ref": "main-new2"
+    },
+    "topLevelMatches": true
+  },
+  {
+    "call": "addedLength2",
+    "helperReturnCount": 1,
+    "helperReturns": [
+      "addedLength2-node0"
+    ],
+    "topLevelReturn": [
+      "addedLength2-node0"
+    ],
+    "expected": {
+      "ref": "addedLength2-node0"
+    },
+    "topLevelMatches": true
+  },
+  {
+    "call": "addedLength5",
+    "helperReturnCount": 4,
+    "helperReturns": [
+      "addedLength5-node3",
+      "addedLength5-node3",
+      "addedLength5-node3",
+      "addedLength5-node3"
+    ],
+    "topLevelReturn": [
+      "addedLength5-node3"
+    ],
+    "expected": {
+      "ref": "addedLength5-node3"
+    },
+    "topLevelMatches": true
+  },
+  {
+    "call": "addedLength6",
+    "helperReturnCount": 5,
+    "helperReturns": [
+      "addedLength6-node4",
+      "addedLength6-node4",
+      "addedLength6-node4",
+      "addedLength6-node4",
+      "addedLength6-node4"
+    ],
+    "topLevelReturn": [
+      "addedLength6-node4"
+    ],
+    "expected": {
+      "ref": "addedLength6-node4"
+    },
+    "topLevelMatches": true
+  }
+]

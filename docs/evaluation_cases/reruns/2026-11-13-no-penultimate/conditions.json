@@ -1,0 +1,12 @@
+{
+  "refsyn": "7fcebff07ae4da6180d6a94cd20e2dac072d352c",
+  "escher_ts": "4e7c4bca45d98a0b5f2f76fd70486ed823c731f1",
+  "kanon": "93e6ba7e4d29558486f520383d83e9141fe7352c",
+  "source_change": "Remove only penultimateRef from library_components pointer branch",
+  "search": {
+    "maxCost": 20,
+    "timeoutMs": 2000,
+    "searchSizeFactor": 3
+  },
+  "task_difference_verified": "Removing penultimateRef from baseline components makes baseline and without tasks identical"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "library": "minimal",
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "Hole popBack_h0 did not reproduce its output example in demonstration 1"
+    },
+    "referenceCases": 12,
+    "referenceMismatches": 0
+  },
+  {
+    "library": "fields-only",
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "Hole popBack_h0 did not reproduce its output example in demonstration 1"
+    },
+    "referenceCases": 12,
+    "referenceMismatches": 0
+  },
+  {
+    "library": "current",
+    "validation": {
+      "status": "failed",
+      "checked_demonstrations": 0,
+      "error": "Hole popBack_h0 did not reproduce its output example in demonstration 1"
+    },
+    "referenceCases": 12,
+    "referenceMismatches": 0
+  }
+]

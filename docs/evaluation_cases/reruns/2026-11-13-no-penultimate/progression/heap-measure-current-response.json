@@ -1,0 +1,55 @@
+{
+  "validation": {
+    "status": "failed",
+    "checked_demonstrations": 0,
+    "error": "Hole popBack_h0 did not reproduce its output example in demonstration 1"
+  },
+  "hole_checks": [
+    {
+      "helper": "popBack_h0",
+      "expected": [
+        {
+          "ref": "main-new3"
+        },
+        {
+          "ref": "main-new2"
+        },
+        {
+          "ref": "addedLength2-node0"
+        },
+        {
+          "ref": "addedLength5-node3"
+        },
+        {
+          "ref": "addedLength6-node4"
+        }
+      ]
+    }
+  ],
+  "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new3\"), Object(\"main-new2\"), Object(\"addedLength2-node0\"), Object(\"addedLength5-node3\"), Object(\"addedLength6-node4\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+  "hole_information": {
+    "popBack_h0": [
+      "object main-new3",
+      "object main-new2",
+      "object addedLength2-node0",
+      "object addedLength5-node3",
+      "object addedLength6-node4"
+    ]
+  },
+  "code": [
+    "popBack_h0() { return ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)) === null)) ? (this) : (((this).next).popBack_h0()); }"
+  ],
+  "individual_codes": [
+    "popBack_h0: popBack_h0() { return ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)) === null)) ? (this) : (((this).next).popBack_h0()); }"
+  ],
+  "list_environment_info": "Experimental synthesis: structural next-chain measure; see heap-measure-search.json",
+  "escher_results": [
+    {
+      "name": "popBack_h0",
+      "success": true,
+      "rendered": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)",
+      "error": null
+    }
+  ],
+  "composed_method_code": "popBack() {\n    const hole0 = this.popBack_h0();\n    hole0.next = null;\n}"
+}
