@@ -1,0 +1,11 @@
+{
+ "line": 18,
+ "edges": [
+  "main-new1(Node) -next-> main-new2(Node)",
+  "main-new1(Node) -val-> main-new1-val(39)",
+  "main-new2(Node) -val-> main-new2-val(27)",
+  "main-new3(Node) -val-> main-new3-val(61)",
+  "var lst -lst-> main-new1(Node)",
+  "var one -one-> main-new3(Node)"
+ ]
+}

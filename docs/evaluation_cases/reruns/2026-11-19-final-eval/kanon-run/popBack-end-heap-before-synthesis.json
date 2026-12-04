@@ -1,0 +1,17 @@
+{
+ "line": 20,
+ "edges": [
+  "main-new1(Node) -next-> main-new2(Node)",
+  "main-new1(Node) -val-> main-new1-val(39)",
+  "main-new2(Node) -next-> main-new3(Node)",
+  "main-new2(Node) -val-> main-new2-val(27)",
+  "main-new3(Node) -next-> main-new4(Node)",
+  "main-new3(Node) -val-> main-new3-val(53)",
+  "main-new4(Node) -val-> main-new4-val(89)",
+  "main-new5(Node) -next-> main-new6(Node)",
+  "main-new5(Node) -val-> main-new5-val(58)",
+  "main-new6(Node) -val-> main-new6-val(33)",
+  "var list -list-> main-new1(Node)",
+  "var two -two-> main-new5(Node)"
+ ]
+}

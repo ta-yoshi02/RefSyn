@@ -1,0 +1,54 @@
+{
+ "pinned": {
+  "tracked_diff_matches": true,
+  "adapter_matches": true,
+  "escher_dist_matches": true,
+  "run_payload_unchanged": true
+ },
+ "methods": {
+  "append": {
+   "http": 200,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 4,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "holes": [
+    {
+     "name": "append_h0",
+     "term": "@x"
+    },
+    {
+     "name": "append_h1",
+     "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+    }
+   ],
+   "resend": {
+    "agree": 112,
+    "cases": 112,
+    "mismatches": []
+   }
+  },
+  "popBack": {
+   "http": 200,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "holes": [
+    {
+     "name": "popBack_h0",
+     "term": "if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+    }
+   ],
+   "resend": {
+    "agree": 104,
+    "cases": 104,
+    "mismatches": []
+   }
+  }
+ }
+}

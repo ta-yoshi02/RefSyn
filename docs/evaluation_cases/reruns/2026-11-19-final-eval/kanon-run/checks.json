@@ -1,0 +1,32 @@
+{
+ "append": {
+  "calls": 4,
+  "same_operations_and_arguments_as_saved_kanon_request": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 4,
+   "error": null
+  },
+  "same_code_as_final_eval_resend": true
+ },
+ "popBack": {
+  "calls": 3,
+  "same_operations_and_arguments_as_saved_kanon_request": [
+   true,
+   true,
+   true
+  ],
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 3,
+   "error": null
+  },
+  "same_code_as_final_eval_resend": true
+ },
+ "refsyn_server_unchanged_after_run": true
+}

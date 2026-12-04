@@ -1,0 +1,19 @@
+{
+ "line": 29,
+ "edges": [
+  "main-call1-FunctionExpression4-new6(Node) -next-> main-call2-FunctionExpression4-new6(Node)",
+  "main-call1-FunctionExpression4-new6(Node) -val-> main-call1-FunctionExpression4-new6-val(53)",
+  "main-call2-FunctionExpression4-new6(Node) -next-> main-call3-FunctionExpression4-new6(Node)",
+  "main-call2-FunctionExpression4-new6(Node) -val-> main-call2-FunctionExpression4-new6-val(89)",
+  "main-call3-FunctionExpression4-new6(Node) -val-> main-call3-FunctionExpression4-new6-val(46)",
+  "main-call4-FunctionExpression4-new6(Node) -val-> main-call4-FunctionExpression4-new6-val(74)",
+  "main-new1(Node) -next-> main-new2(Node)",
+  "main-new1(Node) -val-> main-new1-val(39)",
+  "main-new2(Node) -next-> main-call1-FunctionExpression4-new6(Node)",
+  "main-new2(Node) -val-> main-new2-val(27)",
+  "main-new3(Node) -next-> main-call4-FunctionExpression4-new6(Node)",
+  "main-new3(Node) -val-> main-new3-val(61)",
+  "var lst -lst-> main-new1(Node)",
+  "var one -one-> main-new3(Node)"
+ ]
+}

@@ -1,0 +1,3 @@
+{"candidate":"correct","agree":"104/104","alone_mismatches":0}
+{"candidate":"detached tail val changed","agree":"0/104","alone_mismatches":26}
+{"candidate":"detached tail next set to the receiver","agree":"0/104","alone_mismatches":26}

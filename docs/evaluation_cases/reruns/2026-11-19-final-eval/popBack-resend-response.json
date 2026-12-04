@@ -1,0 +1,47 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "popBack_h0",
+   "expected": [
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "main-new5"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new3\"), Object(\"main-new2\"), Object(\"main-new5\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+ "hole_information": {
+  "popBack_h0": [
+   "object main-new3",
+   "object main-new2",
+   "object main-new5"
+  ]
+ },
+ "code": [
+  "popBack_h0() { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf) => ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? (__refsynSelf) : (((__refsynNext) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: popBack_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext); })((__refsynSelf).next)); return __refsynRec(this); }"
+ ],
+ "composed_method_code": "popBack() {\n    const hole0 = this.popBack_h0();\n    hole0.next = null;\n}",
+ "individual_codes": [
+  "popBack_h0: popBack_h0() { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf) => ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? (__refsynSelf) : (((__refsynNext) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: popBack_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext); })((__refsynSelf).next)); return __refsynRec(this); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popBack_1795079072_822444000_p90989_0.json",
+ "escher_results": [
+  {
+   "name": "popBack_h0",
+   "success": true,
+   "rendered": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)",
+   "error": null
+  }
+ ]
+}

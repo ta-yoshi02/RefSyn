@@ -1,0 +1,16 @@
+{
+ "saved_at": "2026-11-19 18:04:48",
+ "purpose": "before starting the native server and Kanon for the run-and-check in Kanon",
+ "refsyn_server": "target/debug/refsyn",
+ "refsyn_server_sha256": "4a2669e17d9a2caf8426991da0d1e1c7009b1271245bdb3b1e6cc226abd1bc54",
+ "refsyn_server_mtime": "2026-11-19 17:51:03",
+ "tracked_diff_sha256": "53ba09bfc747cb62401f20f01ad668ecf7b9c715fc3f940d54476e36e412235d",
+ "adapter_sha256": "53be39fed2a08caf060a9a68f46c393061e1fae83f4d8490df0912236bbc12aa",
+ "escher_ts_dist_index_sha256": "52750617c71692d7ac418a4af8b752d9847ab3f838985c1be57f258b5802babd",
+ "kanon_commit": "93e6ba7e4d29558486f520383d83e9141fe7352c",
+ "kanon_status": "clean",
+ "launch": {
+  "refsyn-native-server": "target/debug/refsyn, port 3030, no arguments, no ESCHER_/REFSYN_ variables",
+  "kanon-native": "python3 -m http.server 8001 --directory Kanon"
+ }
+}
