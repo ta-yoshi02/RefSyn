@@ -1,0 +1,17 @@
+{"engineRoot":"/Users/taku/workspace/kenkyu/proj-ref/refsyn/external/escher-ts","node":"v22.17.0","config":{"maxCost":24,"timeoutMs":10000,"searchSizeFactor":3,"goalSearchStrategy":"then-first","deleteAllErr":true,"enforceDecreasingMeasure":true,"useReductionRules":true,"onlyForwardSearch":false,"recursiveInvariantArgIndices":[]},"argListCompare":"anyArgSmaller"}
+{
+  "file": "/Users/taku/workspace/kenkyu/proj-ref/refsyn/docs/evaluation_cases/reruns/2026-11-17-id-renumbering/original.json",
+  "success": true,
+  "elapsedMs": 11,
+  "cost": 24,
+  "depth": 9,
+  "program": "if hasNext(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then penultimateRef(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valueHeap, @nodeHeap, @nodeHeap) else prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+}
+{
+  "file": "/Users/taku/workspace/kenkyu/proj-ref/refsyn/docs/evaluation_cases/reruns/2026-11-17-id-renumbering/renumbered.json",
+  "success": true,
+  "elapsedMs": 15,
+  "cost": 32,
+  "depth": 11,
+  "program": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)) then prevOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if hasPrev(@thisRef, @nodeHeap, @nodeHeap) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)"
+}
