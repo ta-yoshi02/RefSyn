@@ -1,0 +1,49 @@
+{
+ "R1_correct_code_same_demonstrations": {
+  "saved_capture_error": null,
+  "latest_capture_error": "Existing method changed the heap before demonstration edits; this validation input is unsupported",
+  "latest_pre_call_heap_equals_saved": true,
+  "capture_used_for_synthesis_error": "Existing method changed the heap before demonstration edits; this validation input is unsupported",
+  "saved_capture_without_heap_check": "Missing or stale validation snapshot; record the demonstration again"
+ },
+ "R2_insufficient_code_counterexample": {
+  "demo1_result_with_existing_method": [
+   105,
+   800,
+   213
+  ],
+  "demo1_capture_used_for_synthesis_error": "Existing method changed the heap before demonstration edits; this validation input is unsupported",
+  "new_demo_heap_after_existing_method": [
+   540,
+   801,
+   633,
+   708,
+   860
+  ],
+  "new_demo_capture_error": "Existing method changed the heap before demonstration edits; this validation input is unsupported",
+  "new_demo_pre_call_capture_kept": [
+   540,
+   633,
+   708,
+   860
+  ]
+ },
+ "R3_replaying_pre_call_edits_after_the_existing_method": {
+  "apply_result": "applied",
+  "heap_after": [
+   540,
+   801,
+   633,
+   708,
+   801,
+   860
+  ],
+  "expected_pre_call_plus_edits": [
+   540,
+   633,
+   708,
+   801,
+   860
+  ]
+ }
+}

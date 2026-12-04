@@ -1,0 +1,7 @@
+{
+ "note": "Browser check (Kanon with the uncommitted ID fix v2). Program: insertBeforeLast that inserts after the head (applied code); r2 = 540 -> 633 -> 708 -> 860; r2.insertBeforeLast(801) is call5. The demonstration window was opened with 'set test' and closed without accept.",
+ "demonstration_window_next_edges": ["r2 -> main-call1", "main-call1 -> main-call2", "main-call2 -> main-call3", "main-call3 -> main-call4"],
+ "demonstration_window_values": {"main-call1": 540, "main-call2": 633, "main-call3": 708, "main-call4": 860},
+ "storedActualGraph_object_nodes": ["main-call4-FunctionDeclaration1-new2", "main-call3-FunctionDeclaration1-new2", "main-call2-FunctionDeclaration1-new2", "main-call1-FunctionDeclaration1-new2", "main-call5-FunctionExpression2-new1"],
+ "capture_error": "Existing method changed the heap before demonstration edits; this validation input is unsupported"
+}
