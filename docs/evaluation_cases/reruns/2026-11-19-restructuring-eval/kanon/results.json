@@ -1,0 +1,59 @@
+{
+ "pinned": {
+  "run_payload_unchanged": true,
+  "adapter_unchanged": true,
+  "escher_dist_all_files_unchanged": true
+ },
+ "tasks": {
+  "swapFirstTwo": {
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_demonstrations": true,
+   "main": {
+    "cases": 96,
+    "match": 96,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   },
+   "outside": {
+    "cases": 8,
+    "match": 8,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   }
+  },
+  "moveToFront": {
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_demonstrations": true,
+   "main": {
+    "cases": 180,
+    "match": 180,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   },
+   "outside": {
+    "cases": 88,
+    "match": 88,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   }
+  }
+ }
+}

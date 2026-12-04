@@ -1,0 +1,101 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "swapFirstTwo_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o1"
+    },
+    {
+     "ref": "demo3-o1"
+    }
+   ]
+  },
+  {
+   "helper": "swapFirstTwo_h1",
+   "expected": [
+    {
+     "ref": "demo1-o3"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o3"
+    }
+   ]
+  },
+  {
+   "helper": "swapFirstTwo_h2",
+   "expected": [
+    {
+     "ref": "demo1-o2"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o2"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o1\"), Object(\"demo3-o1\")] })\nBindHole(1, Hole { vertex: 1, ty: Object(\"Node\"), examples: [Object(\"demo1-o3\"), Object(\"demo2-o3\"), Object(\"demo3-o3\")] })\nBindHole(2, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"demo1-o2\"), Object(\"demo2-o2\"), Object(\"demo3-o2\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })\nWrite(Write { from: 2, field: \"next\", to: 0 })\nReturn(2)",
+ "hole_information": {
+  "swapFirstTwo_h1": [
+   "object demo1-o3",
+   "object demo2-o3",
+   "object demo3-o3"
+  ],
+  "swapFirstTwo_h0": [
+   "object demo1-o1",
+   "object demo2-o1",
+   "object demo3-o1"
+  ],
+  "swapFirstTwo_h2": [
+   "object demo1-o2",
+   "object demo2-o2",
+   "object demo3-o2"
+  ]
+ },
+ "code": [
+  "swapFirstTwo_h0() { return this; }",
+  "swapFirstTwo_h1(hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)); }",
+  "swapFirstTwo_h2(hole0, hole1) { return (this).next; }"
+ ],
+ "composed_method_code": "swapFirstTwo() {\n    const hole0 = this.swapFirstTwo_h0();\n    const hole1 = this.swapFirstTwo_h1(hole0);\n    const hole2 = this.swapFirstTwo_h2(hole0, hole1);\n    hole0.next = hole1;\n    hole2.next = hole0;\n    return hole2;\n}",
+ "individual_codes": [
+  "swapFirstTwo_h0: swapFirstTwo_h0() { return this; }",
+  "swapFirstTwo_h1: swapFirstTwo_h1(hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)); }",
+  "swapFirstTwo_h2: swapFirstTwo_h2(hole0, hole1) { return (this).next; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/swapFirstTwo_1795093732_201270000_p95832_0.json",
+ "escher_results": [
+  {
+   "name": "swapFirstTwo_h0",
+   "success": true,
+   "rendered": "swapFirstTwo_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef",
+   "error": null
+  },
+  {
+   "name": "swapFirstTwo_h1",
+   "success": true,
+   "rendered": "swapFirstTwo_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))",
+   "error": null
+  },
+  {
+   "name": "swapFirstTwo_h2",
+   "success": true,
+   "rendered": "swapFirstTwo_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

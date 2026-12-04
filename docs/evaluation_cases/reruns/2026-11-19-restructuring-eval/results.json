@@ -1,0 +1,353 @@
+{
+ "pinned": {
+  "tracked_diff_matches": true,
+  "adapter_matches": true,
+  "escher_dist_matches": true,
+  "run_payload_unchanged": true
+ },
+ "tasks": {
+  "rotateRight3": {
+   "request": "2026-10-15-rotate-right-494d6d4/rotateRight/raw_request.json",
+   "http": 200,
+   "seconds": 0.203,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "holes": [
+    {
+     "name": "rotateRight_h0",
+     "success": true,
+     "term": "@thisRef",
+     "error": null
+    },
+    {
+     "name": "rotateRight_h1",
+     "success": true,
+     "term": "rightOf(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "rotateRight_h2",
+     "success": true,
+     "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    }
+   ],
+   "main": {
+    "cases": 480,
+    "match": 480,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "outside": {
+    "cases": 492,
+    "match": 492,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "code": [
+    "rotateRight_h0() { return this; }",
+    "rotateRight_h1(hole0) { return ((this).left).right; }",
+    "rotateRight_h2(hole0, hole1) { return (this).left; }",
+    "rotateRight() {\n    const hole0 = this.rotateRight_h0();\n    const hole1 = this.rotateRight_h1(hole0);\n    const hole2 = this.rotateRight_h2(hole0, hole1);\n    hole0.left = hole1;\n    hole2.right = hole0;\n    return hole2;\n}"
+   ]
+  },
+  "rotateRight4": {
+   "request": "2026-10-15-rotate-right-4demos-494d6d4/rotateRight/raw_request.json",
+   "http": 200,
+   "seconds": 0.145,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 4,
+    "error": null
+   },
+   "holes": [
+    {
+     "name": "rotateRight_h0",
+     "success": true,
+     "term": "@thisRef",
+     "error": null
+    },
+    {
+     "name": "rotateRight_h1",
+     "success": true,
+     "term": "rightOf(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "rotateRight_h2",
+     "success": true,
+     "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    }
+   ],
+   "main": {
+    "cases": 525,
+    "match": 525,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "outside": {
+    "cases": 642,
+    "match": 642,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "code": [
+    "rotateRight_h0() { return this; }",
+    "rotateRight_h1(hole0) { return ((this).left).right; }",
+    "rotateRight_h2(hole0, hole1) { return (this).left; }",
+    "rotateRight() {\n    const hole0 = this.rotateRight_h0();\n    const hole1 = this.rotateRight_h1(hole0);\n    const hole2 = this.rotateRight_h2(hole0, hole1);\n    hole0.left = hole1;\n    hole2.right = hole0;\n    return hole2;\n}"
+   ]
+  },
+  "rotateLeft": {
+   "request": "2026-10-30-new-cases/rotateLeft/raw_request.json",
+   "http": 200,
+   "seconds": 0.146,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "holes": [
+    {
+     "name": "rotateLeft_h0",
+     "success": true,
+     "term": "@thisRef",
+     "error": null
+    },
+    {
+     "name": "rotateLeft_h1",
+     "success": true,
+     "term": "leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "rotateLeft_h2",
+     "success": true,
+     "term": "rightOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    }
+   ],
+   "main": {
+    "cases": 585,
+    "match": 585,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "outside": {
+    "cases": 855,
+    "match": 855,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "code": [
+    "rotateLeft_h0() { return this; }",
+    "rotateLeft_h1(hole0) { return ((this).right).left; }",
+    "rotateLeft_h2(hole0, hole1) { return (this).right; }",
+    "rotateLeft() {\n    const hole0 = this.rotateLeft_h0();\n    const hole1 = this.rotateLeft_h1(hole0);\n    const hole2 = this.rotateLeft_h2(hole0, hole1);\n    hole0.right = hole1;\n    hole2.left = hole0;\n    return hole2;\n}"
+   ]
+  },
+  "swapChildren": {
+   "request": "2026-10-30-new-cases/swapChildren/raw_request.json",
+   "http": 200,
+   "seconds": 0.132,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "holes": [
+    {
+     "name": "swapChildren_h0",
+     "success": true,
+     "term": "@thisRef",
+     "error": null
+    },
+    {
+     "name": "swapChildren_h1",
+     "success": true,
+     "term": "rightOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapChildren_h2",
+     "success": true,
+     "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    }
+   ],
+   "main": {
+    "cases": 747,
+    "match": 747,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "outside": {
+    "cases": 834,
+    "match": 834,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "code": [
+    "swapChildren_h0() { return this; }",
+    "swapChildren_h1(hole0) { return (this).right; }",
+    "swapChildren_h2(hole0, hole1) { return (this).left; }",
+    "swapChildren() {\n    const hole0 = this.swapChildren_h0();\n    const hole1 = this.swapChildren_h1(hole0);\n    const hole2 = this.swapChildren_h2(hole0, hole1);\n    hole0.left = hole1;\n    hole0.right = hole2;\n}"
+   ]
+  },
+  "swapFirstTwo": {
+   "request": "2026-11-19-beyond-paper-five/requests/swapFirstTwo.json",
+   "http": 200,
+   "seconds": 0.119,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "holes": [
+    {
+     "name": "swapFirstTwo_h0",
+     "success": true,
+     "term": "@thisRef",
+     "error": null
+    },
+    {
+     "name": "swapFirstTwo_h1",
+     "success": true,
+     "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))",
+     "error": null
+    },
+    {
+     "name": "swapFirstTwo_h2",
+     "success": true,
+     "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    }
+   ],
+   "main": {
+    "cases": 96,
+    "match": 96,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "outside": {
+    "cases": 8,
+    "match": 8,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "code": [
+    "swapFirstTwo_h0() { return this; }",
+    "swapFirstTwo_h1(hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)); }",
+    "swapFirstTwo_h2(hole0, hole1) { return (this).next; }",
+    "swapFirstTwo() {\n    const hole0 = this.swapFirstTwo_h0();\n    const hole1 = this.swapFirstTwo_h1(hole0);\n    const hole2 = this.swapFirstTwo_h2(hole0, hole1);\n    hole0.next = hole1;\n    hole2.next = hole0;\n    return hole2;\n}"
+   ]
+  },
+  "moveToFront": {
+   "request": "2026-11-19-operations/requests/moveToFront.json",
+   "http": 200,
+   "seconds": 0.132,
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "holes": [
+    {
+     "name": "moveToFront_h0",
+     "success": true,
+     "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@i))",
+     "error": null
+    },
+    {
+     "name": "moveToFront_h1",
+     "success": true,
+     "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+     "error": null
+    },
+    {
+     "name": "moveToFront_h2",
+     "success": true,
+     "term": "nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "moveToFront_h3",
+     "success": true,
+     "term": "@thisRef",
+     "error": null
+    }
+   ],
+   "main": {
+    "cases": 180,
+    "match": 180,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "outside": {
+    "cases": 88,
+    "match": 88,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [],
+    "exception_cases": [],
+    "timeout_cases": []
+   },
+   "code": [
+    "moveToFront_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i - 1)); }",
+    "moveToFront_h1(i, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1)); }",
+    "moveToFront_h2(i, hole0, hole1) { return (hole0).next; }",
+    "moveToFront_h3(i, hole0, hole1, hole2) { return this; }",
+    "moveToFront(i) {\n    const hole0 = this.moveToFront_h0(i);\n    const hole1 = this.moveToFront_h1(i, hole0);\n    const hole2 = this.moveToFront_h2(i, hole0, hole1);\n    const hole3 = this.moveToFront_h3(i, hole0, hole1, hole2);\n    hole0.next = hole1;\n    hole2.next = hole3;\n    return hole2;\n}"
+   ]
+  }
+ }
+}

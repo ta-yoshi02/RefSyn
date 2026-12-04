@@ -1,0 +1,126 @@
+{
+ "rotateLeft": {
+  "main": {
+   "cases": 585,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 195,
+    "shared": 195,
+    "aliased": 195
+   }
+  },
+  "outside": {
+   "cases": 855,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 285,
+    "shared": 285,
+    "aliased": 285
+   }
+  }
+ },
+ "swapChildren": {
+  "main": {
+   "cases": 747,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 249,
+    "shared": 249,
+    "aliased": 249
+   }
+  },
+  "outside": {
+   "cases": 834,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 278,
+    "shared": 278,
+    "aliased": 278
+   }
+  }
+ },
+ "swapFirstTwo": {
+  "main": {
+   "cases": 96,
+   "reference_threw": 0,
+   "by_variant": {
+    "alone": 24,
+    "inner": 24,
+    "joined": 24,
+    "aliased": 24
+   }
+  },
+  "outside": {
+   "cases": 8,
+   "reference_threw": 0,
+   "by_variant": {
+    "alone": 2,
+    "inner": 2,
+    "joined": 2,
+    "aliased": 2
+   }
+  }
+ },
+ "moveToFront": {
+  "main": {
+   "cases": 180,
+   "reference_threw": 0,
+   "by_variant": {
+    "alone": 45,
+    "inner": 45,
+    "joined": 45,
+    "aliased": 45
+   }
+  },
+  "outside": {
+   "cases": 88,
+   "reference_threw": 0,
+   "by_variant": {
+    "alone": 22,
+    "inner": 22,
+    "joined": 22,
+    "aliased": 22
+   }
+  }
+ },
+ "rotateRight3": {
+  "main": {
+   "cases": 480,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 160,
+    "shared": 160,
+    "aliased": 160
+   }
+  },
+  "outside": {
+   "cases": 492,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 164,
+    "shared": 164,
+    "aliased": 164
+   }
+  }
+ },
+ "rotateRight4": {
+  "main": {
+   "cases": 525,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 175,
+    "shared": 175,
+    "aliased": 175
+   }
+  },
+  "outside": {
+   "cases": 642,
+   "reference_threw": 0,
+   "by_variant": {
+    "base": 214,
+    "shared": 214,
+    "aliased": 214
+   }
+  }
+ }
+}
