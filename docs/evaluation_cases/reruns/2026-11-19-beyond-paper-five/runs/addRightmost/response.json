@@ -1,0 +1,64 @@
+{
+ "validation": {
+  "status": "failed",
+  "checked_demonstrations": 0,
+  "error": "A hole failed synthesis or translation"
+ },
+ "hole_checks": [
+  {
+   "helper": "addRightmost_h0",
+   "expected": [
+    600,
+    601,
+    602
+   ]
+  },
+  {
+   "helper": "addRightmost_h1",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o5"
+    },
+    {
+     "ref": "demo3-o11"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"TNode\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(600))), Constant(Number(Number(601))), Constant(Number(Number(602)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"TNode\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o5\"), Object(\"demo3-o11\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 2, field: \"right\", to: 0 })",
+ "hole_information": {
+  "addRightmost_h1": [
+   "object demo1-o1",
+   "object demo2-o5",
+   "object demo3-o11"
+  ],
+  "addRightmost_h0": [
+   "Number(Number(600))",
+   "Number(Number(601))",
+   "Number(Number(602))"
+  ]
+ },
+ "code": [],
+ "individual_codes": [
+  "addRightmost_h0: addRightmost_h0(x, created0) { return x; }",
+  "addRightmost_h1: ERROR heap variable 'leftHeap' cannot appear directly in generated JS"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/addRightmost_1795047607_558766000_p52453_0.json",
+ "escher_results": [
+  {
+   "name": "addRightmost_h0",
+   "success": true,
+   "rendered": "addRightmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "addRightmost_h1",
+   "success": false,
+   "rendered": null,
+   "error": "heap variable 'leftHeap' cannot appear directly in generated JS"
+  }
+ ]
+}

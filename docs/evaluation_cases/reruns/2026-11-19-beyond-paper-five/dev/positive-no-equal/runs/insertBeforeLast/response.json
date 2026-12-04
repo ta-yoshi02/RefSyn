@@ -1,0 +1,95 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "insertBeforeLast_h0",
+   "expected": [
+    800,
+    801,
+    802
+   ]
+  },
+  {
+   "helper": "insertBeforeLast_h1",
+   "expected": [
+    {
+     "ref": "demo1-o2"
+    },
+    {
+     "ref": "demo2-o4"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  },
+  {
+   "helper": "insertBeforeLast_h2",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o6"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"Node\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(800))), Constant(Number(Number(801))), Constant(Number(Number(802)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"demo1-o2\"), Object(\"demo2-o4\"), Object(\"demo3-o7\")] })\nBindHole(2, Hole { vertex: 3, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o3\"), Object(\"demo3-o6\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 0, field: \"next\", to: 2 })\nWrite(Write { from: 3, field: \"next\", to: 0 })",
+ "hole_information": {
+  "insertBeforeLast_h1": [
+   "object demo1-o2",
+   "object demo2-o4",
+   "object demo3-o7"
+  ],
+  "insertBeforeLast_h0": [
+   "Number(Number(800))",
+   "Number(Number(801))",
+   "Number(Number(802))"
+  ],
+  "insertBeforeLast_h2": [
+   "object demo1-o1",
+   "object demo2-o3",
+   "object demo3-o6"
+  ]
+ },
+ "code": [
+  "insertBeforeLast_h0(x, created0) { return x; }",
+  "insertBeforeLast_h1(x, created0, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0) => ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? ((__refsynSelf).next) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: insertBeforeLast_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2); })((__refsynSelf).next, x, __refsynSelf, x)); return __refsynRec(this, x, created0, hole0); }",
+  "insertBeforeLast_h2(x, created0, hole0, hole1) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0, hole1) => ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: insertBeforeLast_h2 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3); })((__refsynSelf).next, x, __refsynSelf, x, __refsynSelf)); return __refsynRec(this, x, created0, hole0, hole1); }"
+ ],
+ "composed_method_code": "insertBeforeLast(x) {\n    const created0 = new Node();\n    const hole0 = this.insertBeforeLast_h0(x, created0);\n    const hole1 = this.insertBeforeLast_h1(x, created0, hole0);\n    const hole2 = this.insertBeforeLast_h2(x, created0, hole0, hole1);\n    created0.val = hole0;\n    created0.next = hole1;\n    hole2.next = created0;\n}",
+ "individual_codes": [
+  "insertBeforeLast_h0: insertBeforeLast_h0(x, created0) { return x; }",
+  "insertBeforeLast_h1: insertBeforeLast_h1(x, created0, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0) => ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? ((__refsynSelf).next) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: insertBeforeLast_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2); })((__refsynSelf).next, x, __refsynSelf, x)); return __refsynRec(this, x, created0, hole0); }",
+  "insertBeforeLast_h2: insertBeforeLast_h2(x, created0, hole0, hole1) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0, hole1) => ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: insertBeforeLast_h2 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3); })((__refsynSelf).next, x, __refsynSelf, x, __refsynSelf)); return __refsynRec(this, x, created0, hole0, hole1); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/insertBeforeLast_1795047719_023589000_p53185_0.json",
+ "escher_results": [
+  {
+   "name": "insertBeforeLast_h0",
+   "success": true,
+   "rendered": "insertBeforeLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "insertBeforeLast_h1",
+   "success": true,
+   "rendered": "insertBeforeLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else insertBeforeLast_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)",
+   "error": null
+  },
+  {
+   "name": "insertBeforeLast_h2",
+   "success": true,
+   "rendered": "insertBeforeLast_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else insertBeforeLast_h2(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x, @thisRef)",
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "removeAfter_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o5"
+    }
+   ]
+  },
+  {
+   "helper": "removeAfter_h1",
+   "expected": [
+    {
+     "ref": "demo1-o3"
+    },
+    {
+     "ref": "demo2-o4"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o2\"), Object(\"demo3-o5\")] })\nBindHole(1, Hole { vertex: 1, ty: Object(\"Node\"), examples: [Object(\"demo1-o3\"), Object(\"demo2-o4\"), Object(\"demo3-o7\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+ "hole_information": {
+  "removeAfter_h0": [
+   "object demo1-o1",
+   "object demo2-o2",
+   "object demo3-o5"
+  ],
+  "removeAfter_h1": [
+   "object demo1-o3",
+   "object demo2-o4",
+   "object demo3-o7"
+  ]
+ },
+ "code": [
+  "removeAfter_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+  "removeAfter_h1(i, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((i + 1) + 1)); }"
+ ],
+ "composed_method_code": "removeAfter(i) {\n    const hole0 = this.removeAfter_h0(i);\n    const hole1 = this.removeAfter_h1(i, hole0);\n    hole0.next = hole1;\n}",
+ "individual_codes": [
+  "removeAfter_h0: removeAfter_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+  "removeAfter_h1: removeAfter_h1(i, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((i + 1) + 1)); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/removeAfter_1795047849_692068000_p53691_0.json",
+ "escher_results": [
+  {
+   "name": "removeAfter_h0",
+   "success": true,
+   "rendered": "removeAfter_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "removeAfter_h1",
+   "success": true,
+   "rendered": "removeAfter_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(@i)))",
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+[
+ {
+  "program": "setFirstWith",
+  "seconds": 0.24,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "info": null,
+  "holes": [
+   {
+    "name": "setFirstWith_h0",
+    "success": false,
+    "term": "Maximum call stack size exceeded"
+   },
+   {
+    "name": "setFirstWith_h1",
+    "success": true,
+    "term": "setFirstWith_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @t: Int, @v: Int, @hole0: Ref[Object<Node>]): Int =\n  @v"
+   }
+  ]
+ }
+]

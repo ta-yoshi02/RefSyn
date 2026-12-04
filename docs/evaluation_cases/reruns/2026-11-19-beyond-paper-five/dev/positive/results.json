@@ -1,0 +1,266 @@
+[
+ {
+  "program": "getAt",
+  "seconds": 0.11,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "getAt_h0",
+    "success": true,
+    "term": "getAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   }
+  ],
+  "heldout": "165/165",
+  "mismatches": []
+ },
+ {
+  "program": "setLast",
+  "seconds": 0.32,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "setLast_h0",
+    "success": true,
+    "term": "setLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @v: Int): Ref[Object<Node>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else setLast_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @v)"
+   },
+   {
+    "name": "setLast_h1",
+    "success": true,
+    "term": "setLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @v: Int, @hole0: Ref[Object<Node>]): Int =\n  @v"
+   }
+  ],
+  "heldout": "30/30",
+  "mismatches": []
+ },
+ {
+  "program": "removeAfter",
+  "seconds": 0.13,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "removeAfter_h0",
+    "success": true,
+    "term": "removeAfter_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   {
+    "name": "removeAfter_h1",
+    "success": true,
+    "term": "removeAfter_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(@i)))"
+   }
+  ],
+  "heldout": "108/108",
+  "mismatches": []
+ },
+ {
+  "program": "popFront",
+  "seconds": 0.1,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "popFront_h0",
+    "success": true,
+    "term": "popFront_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef"
+   },
+   {
+    "name": "popFront_h1",
+    "success": true,
+    "term": "popFront_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "27/27",
+  "mismatches": []
+ },
+ {
+  "program": "insertBeforeLast",
+  "seconds": 4.55,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "insertBeforeLast_h0",
+    "success": true,
+    "term": "insertBeforeLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x"
+   },
+   {
+    "name": "insertBeforeLast_h1",
+    "success": true,
+    "term": "insertBeforeLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else insertBeforeLast_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   {
+    "name": "insertBeforeLast_h2",
+    "success": true,
+    "term": "insertBeforeLast_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  if equal(@hole1, nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else insertBeforeLast_h2(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x, @hole1)"
+   }
+  ],
+  "heldout": "27/27",
+  "mismatches": []
+ },
+ {
+  "program": "setFirstWith",
+  "seconds": 0.04,
+  "validation": "unavailable",
+  "validation_error": "No composed method to validate",
+  "info": "demonstration 3: the operation graph is not isomorphic to the first one (0 vertices and 0 writes vs 2 and 1)",
+  "holes": []
+ },
+ {
+  "program": "swapFirstTwo",
+  "seconds": 0.13,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "swapFirstTwo_h0",
+    "success": true,
+    "term": "swapFirstTwo_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef"
+   },
+   {
+    "name": "swapFirstTwo_h1",
+    "success": true,
+    "term": "swapFirstTwo_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   {
+    "name": "swapFirstTwo_h2",
+    "success": true,
+    "term": "swapFirstTwo_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "24/24",
+  "mismatches": []
+ },
+ {
+  "program": "dllPushBack",
+  "seconds": 1.9,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "info": null,
+  "holes": [
+   {
+    "name": "dllPushBack_h0",
+    "success": true,
+    "term": "dllPushBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x"
+   },
+   {
+    "name": "dllPushBack_h1",
+    "success": false,
+    "term": "heap variable 'nextHeap' cannot appear directly in generated JS"
+   }
+  ]
+ },
+ {
+  "program": "dllInsertAfter",
+  "seconds": 0.14,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "dllInsertAfter_h0",
+    "success": true,
+    "term": "dllInsertAfter_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x"
+   },
+   {
+    "name": "dllInsertAfter_h1",
+    "success": true,
+    "term": "dllInsertAfter_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))"
+   },
+   {
+    "name": "dllInsertAfter_h2",
+    "success": true,
+    "term": "dllInsertAfter_h2(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int, @hole1: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  prevOf(@hole1, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "90/90",
+  "mismatches": []
+ },
+ {
+  "program": "dllPopBack",
+  "seconds": 0.18,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "dllPopBack_h0",
+    "success": true,
+    "term": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else dllPopBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap)"
+   },
+   {
+    "name": "dllPopBack_h1",
+    "success": true,
+    "term": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "18/18",
+  "mismatches": []
+ },
+ {
+  "program": "dllPopFront",
+  "seconds": 0.11,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "dllPopFront_h0",
+    "success": true,
+    "term": "dllPopFront_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  @thisRef"
+   },
+   {
+    "name": "dllPopFront_h1",
+    "success": true,
+    "term": "dllPopFront_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "18/18",
+  "mismatches": []
+ },
+ {
+  "program": "addLeftmost",
+  "seconds": 0.45,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "info": null,
+  "holes": [
+   {
+    "name": "addLeftmost_h0",
+    "success": true,
+    "term": "addLeftmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x"
+   },
+   {
+    "name": "addLeftmost_h1",
+    "success": false,
+    "term": "heap variable 'leftHeap' cannot appear directly in generated JS"
+   }
+  ]
+ },
+ {
+  "program": "addRightmost",
+  "seconds": 0.51,
+  "validation": "failed",
+  "validation_error": "A hole failed synthesis or translation",
+  "info": null,
+  "holes": [
+   {
+    "name": "addRightmost_h0",
+    "success": true,
+    "term": "addRightmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x"
+   },
+   {
+    "name": "addRightmost_h1",
+    "success": false,
+    "term": "heap variable 'leftHeap' cannot appear directly in generated JS"
+   }
+  ]
+ }
+]

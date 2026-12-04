@@ -1,0 +1,74 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "dllPopBack_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o6"
+    }
+   ]
+  },
+  {
+   "helper": "dllPopBack_h1",
+   "expected": [
+    {
+     "ref": "demo1-o2"
+    },
+    {
+     "ref": "demo2-o4"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"DNode\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o3\"), Object(\"demo3-o6\")] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"DNode\"), examples: [Object(\"demo1-o2\"), Object(\"demo2-o4\"), Object(\"demo3-o7\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })\nWrite(Write { from: 2, field: \"prev\", to: 1 })",
+ "hole_information": {
+  "dllPopBack_h0": [
+   "object demo1-o1",
+   "object demo2-o3",
+   "object demo3-o6"
+  ],
+  "dllPopBack_h1": [
+   "object demo1-o2",
+   "object demo2-o4",
+   "object demo3-o7"
+  ]
+ },
+ "code": [
+  "dllPopBack_h0() { return (((this).val >= 0)) ? (this) : ((((((this).val + 1) + 1) === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (((((0 + 1) + 1) + 1) + 1) + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }",
+  "dllPopBack_h1(hole0) { return (hole0).next; }"
+ ],
+ "composed_method_code": "dllPopBack() {\n    const hole0 = this.dllPopBack_h0();\n    const hole1 = this.dllPopBack_h1(hole0);\n    hole0.next = null;\n    hole1.prev = null;\n}",
+ "individual_codes": [
+  "dllPopBack_h0: dllPopBack_h0() { return (((this).val >= 0)) ? (this) : ((((((this).val + 1) + 1) === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (((((0 + 1) + 1) + 1) + 1) + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }",
+  "dllPopBack_h1: dllPopBack_h1(hole0) { return (hole0).next; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllPopBack_1795047704_887461000_p52767_0.json",
+ "escher_results": [
+  {
+   "name": "dllPopBack_h0",
+   "success": true,
+   "rendered": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isNonNeg(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then @thisRef else if isZero(inc(inc(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))",
+   "error": null
+  },
+  {
+   "name": "dllPopBack_h1",
+   "success": true,
+   "rendered": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

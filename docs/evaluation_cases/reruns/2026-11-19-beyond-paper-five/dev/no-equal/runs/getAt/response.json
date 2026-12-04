@@ -1,0 +1,47 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "getAt_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o2\"), Object(\"demo3-o7\")] })\nReturn(0)",
+ "hole_information": {
+  "getAt_h0": [
+   "object demo1-o1",
+   "object demo2-o2",
+   "object demo3-o7"
+  ]
+ },
+ "code": [
+  "getAt_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }"
+ ],
+ "composed_method_code": "getAt(i) {\n    const hole0 = this.getAt_h0(i);\n    return hole0;\n}",
+ "individual_codes": [
+  "getAt_h0: getAt_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/getAt_1795047694_788507000_p52620_0.json",
+ "escher_results": [
+  {
+   "name": "getAt_h0",
+   "success": true,
+   "rendered": "getAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  }
+ ]
+}

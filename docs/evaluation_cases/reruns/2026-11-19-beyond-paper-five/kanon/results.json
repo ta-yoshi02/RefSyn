@@ -1,0 +1,351 @@
+{
+ "pinned": {
+  "run_payload_unchanged": true,
+  "server_unchanged_after_kanon": true,
+  "adapter_unchanged": true,
+  "escher_dist_all_files_unchanged": true
+ },
+ "runs": {
+  "insertBeforeLast-main": {
+   "calls": 3,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "edit_endpoints_same_as_generated": [
+    false,
+    false,
+    false
+   ],
+   "arguments_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "self_loop_edges_in_kanon_request": [
+    1,
+    1,
+    1
+   ],
+   "duplicate_ids_in_kanon_validation_cases": [
+    [],
+    [
+     "__temp1"
+    ],
+    [
+     "__temp1",
+     "__temp3"
+    ]
+   ],
+   "kanon": {
+    "http_status": 400,
+    "validation": "unavailable",
+    "info": "demonstration 2: object __temp1 appears twice",
+    "holes": [],
+    "same_code_as_kanon_response": true,
+    "evaluation": null
+   },
+   "generated": {
+    "http_status": 200,
+    "validation": "passed",
+    "holes": [
+     {
+      "name": "insertBeforeLast_h0",
+      "success": true,
+      "term": "insertBeforeLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x"
+     },
+     {
+      "name": "insertBeforeLast_h1",
+      "success": true,
+      "term": "insertBeforeLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNonNeg(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if isZero(inc(inc(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(inc(zero()))))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+     },
+     {
+      "name": "insertBeforeLast_h2",
+      "success": true,
+      "term": "insertBeforeLast_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  if equal(@hole1, nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if isNonNeg(loadInt(@valHeap, valOf(@hole1, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero()))))))"
+     }
+    ],
+    "evaluation": {
+     "cases": 27,
+     "match": 3,
+     "mismatch_cases": [
+      "head, length 3, args [803]",
+      "interior, length 3, args [804]",
+      "shared, length 3, args [805]",
+      "head, length 4, args [806]",
+      "interior, length 4, args [807]",
+      "shared, length 4, args [808]",
+      "head, length 5, args [809]",
+      "interior, length 5, args [810]",
+      "shared, length 5, args [811]",
+      "head, length 6, args [812]",
+      "interior, length 6, args [813]",
+      "shared, length 6, args [814]",
+      "head, length 7, args [815]",
+      "interior, length 7, args [816]",
+      "shared, length 7, args [817]",
+      "head, length 8, args [818]",
+      "interior, length 8, args [819]",
+      "shared, length 8, args [820]",
+      "head, length 9, args [821]",
+      "interior, length 9, args [822]",
+      "shared, length 9, args [823]",
+      "head, length 10, args [824]",
+      "interior, length 10, args [825]",
+      "shared, length 10, args [826]"
+     ]
+    }
+   },
+   "same_code_kanon_vs_generated": null
+  },
+  "insertBeforeLast-positive": {
+   "calls": 3,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "edit_endpoints_same_as_generated": [
+    false,
+    false,
+    false
+   ],
+   "arguments_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "self_loop_edges_in_kanon_request": [
+    1,
+    1,
+    1
+   ],
+   "duplicate_ids_in_kanon_validation_cases": [
+    [],
+    [
+     "__temp1"
+    ],
+    [
+     "__temp1",
+     "__temp3"
+    ]
+   ],
+   "kanon": {
+    "http_status": 400,
+    "validation": "unavailable",
+    "info": "demonstration 2: object __temp1 appears twice",
+    "holes": [],
+    "same_code_as_kanon_response": true,
+    "evaluation": null
+   },
+   "generated": {
+    "http_status": 200,
+    "validation": "passed",
+    "holes": [
+     {
+      "name": "insertBeforeLast_h0",
+      "success": true,
+      "term": "insertBeforeLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x"
+     },
+     {
+      "name": "insertBeforeLast_h1",
+      "success": true,
+      "term": "insertBeforeLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else insertBeforeLast_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+     },
+     {
+      "name": "insertBeforeLast_h2",
+      "success": true,
+      "term": "insertBeforeLast_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  if equal(@hole1, nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else insertBeforeLast_h2(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x, @hole1)"
+     }
+    ],
+    "evaluation": {
+     "cases": 27,
+     "match": 27,
+     "mismatch_cases": []
+    }
+   },
+   "same_code_kanon_vs_generated": null
+  },
+  "dllPopBack-main": {
+   "calls": 3,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "edit_endpoints_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "arguments_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "self_loop_edges_in_kanon_request": [
+    0,
+    0,
+    0
+   ],
+   "duplicate_ids_in_kanon_validation_cases": [
+    [],
+    [],
+    []
+   ],
+   "kanon": {
+    "http_status": 200,
+    "validation": "passed",
+    "info": "escher-ts task JSON saved: target/escher/ts/dllPopBack_1795101391_652714000_p4956_0.json",
+    "holes": [
+     {
+      "name": "dllPopBack_h0",
+      "success": true,
+      "term": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isNonNeg(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then @thisRef else if isZero(inc(inc(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+     },
+     {
+      "name": "dllPopBack_h1",
+      "success": true,
+      "term": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)"
+     }
+    ],
+    "same_code_as_kanon_response": true,
+    "evaluation": {
+     "cases": 18,
+     "match": 2,
+     "mismatch_cases": [
+      "head, length 3, args []",
+      "interior, length 3, args []",
+      "head, length 4, args []",
+      "interior, length 4, args []",
+      "head, length 5, args []",
+      "interior, length 5, args []",
+      "head, length 6, args []",
+      "interior, length 6, args []",
+      "head, length 7, args []",
+      "interior, length 7, args []",
+      "head, length 8, args []",
+      "interior, length 8, args []",
+      "head, length 9, args []",
+      "interior, length 9, args []",
+      "head, length 10, args []",
+      "interior, length 10, args []"
+     ]
+    }
+   },
+   "generated": {
+    "http_status": 200,
+    "validation": "passed",
+    "holes": [
+     {
+      "name": "dllPopBack_h0",
+      "success": true,
+      "term": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isNonNeg(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then @thisRef else if isZero(inc(inc(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+     },
+     {
+      "name": "dllPopBack_h1",
+      "success": true,
+      "term": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)"
+     }
+    ],
+    "evaluation": {
+     "cases": 18,
+     "match": 2,
+     "mismatch_cases": [
+      "head, length 3, args []",
+      "interior, length 3, args []",
+      "head, length 4, args []",
+      "interior, length 4, args []",
+      "head, length 5, args []",
+      "interior, length 5, args []",
+      "head, length 6, args []",
+      "interior, length 6, args []",
+      "head, length 7, args []",
+      "interior, length 7, args []",
+      "head, length 8, args []",
+      "interior, length 8, args []",
+      "head, length 9, args []",
+      "interior, length 9, args []",
+      "head, length 10, args []",
+      "interior, length 10, args []"
+     ]
+    }
+   },
+   "same_code_kanon_vs_generated": true
+  },
+  "dllPopBack-positive": {
+   "calls": 3,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "edit_endpoints_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "arguments_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "self_loop_edges_in_kanon_request": [
+    0,
+    0,
+    0
+   ],
+   "duplicate_ids_in_kanon_validation_cases": [
+    [],
+    [],
+    []
+   ],
+   "kanon": {
+    "http_status": 200,
+    "validation": "passed",
+    "info": "escher-ts task JSON saved: target/escher/ts/dllPopBack_1795101392_123513000_p4970_0.json",
+    "holes": [
+     {
+      "name": "dllPopBack_h0",
+      "success": true,
+      "term": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else dllPopBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap)"
+     },
+     {
+      "name": "dllPopBack_h1",
+      "success": true,
+      "term": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)"
+     }
+    ],
+    "same_code_as_kanon_response": true,
+    "evaluation": {
+     "cases": 18,
+     "match": 18,
+     "mismatch_cases": []
+    }
+   },
+   "generated": {
+    "http_status": 200,
+    "validation": "passed",
+    "holes": [
+     {
+      "name": "dllPopBack_h0",
+      "success": true,
+      "term": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else dllPopBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap)"
+     },
+     {
+      "name": "dllPopBack_h1",
+      "success": true,
+      "term": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)"
+     }
+    ],
+    "evaluation": {
+     "cases": 18,
+     "match": 18,
+     "mismatch_cases": []
+    }
+   },
+   "same_code_kanon_vs_generated": true
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "dllInsertAfter_h0",
+   "expected": [
+    400,
+    401,
+    402
+   ]
+  },
+  {
+   "helper": "dllInsertAfter_h1",
+   "expected": [
+    {
+     "ref": "demo1-o2"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  },
+  {
+   "helper": "dllInsertAfter_h2",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o6"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"DNode\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(400))), Constant(Number(Number(401))), Constant(Number(Number(402)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"DNode\"), examples: [Object(\"demo1-o2\"), Object(\"demo2-o3\"), Object(\"demo3-o7\")] })\nBindHole(2, Hole { vertex: 3, ty: Object(\"DNode\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o2\"), Object(\"demo3-o6\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 0, field: \"next\", to: 2 })\nWrite(Write { from: 0, field: \"prev\", to: 3 })\nWrite(Write { from: 3, field: \"next\", to: 0 })\nWrite(Write { from: 2, field: \"prev\", to: 0 })",
+ "hole_information": {
+  "dllInsertAfter_h1": [
+   "object demo1-o2",
+   "object demo2-o3",
+   "object demo3-o7"
+  ],
+  "dllInsertAfter_h0": [
+   "Number(Number(400))",
+   "Number(Number(401))",
+   "Number(Number(402))"
+  ],
+  "dllInsertAfter_h2": [
+   "object demo1-o1",
+   "object demo2-o2",
+   "object demo3-o6"
+  ]
+ },
+ "code": [
+  "dllInsertAfter_h0(i, x, created0) { return x; }",
+  "dllInsertAfter_h1(i, x, created0, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1)); }",
+  "dllInsertAfter_h2(i, x, created0, hole0, hole1) { return (hole1).prev; }"
+ ],
+ "composed_method_code": "dllInsertAfter(i, x) {\n    const created0 = new DNode();\n    const hole0 = this.dllInsertAfter_h0(i, x, created0);\n    const hole1 = this.dllInsertAfter_h1(i, x, created0, hole0);\n    const hole2 = this.dllInsertAfter_h2(i, x, created0, hole0, hole1);\n    created0.val = hole0;\n    created0.next = hole1;\n    created0.prev = hole2;\n    hole2.next = created0;\n    hole1.prev = created0;\n}",
+ "individual_codes": [
+  "dllInsertAfter_h0: dllInsertAfter_h0(i, x, created0) { return x; }",
+  "dllInsertAfter_h1: dllInsertAfter_h1(i, x, created0, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1)); }",
+  "dllInsertAfter_h2: dllInsertAfter_h2(i, x, created0, hole0, hole1) { return (hole1).prev; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllInsertAfter_1795047716_316207000_p52996_0.json",
+ "escher_results": [
+  {
+   "name": "dllInsertAfter_h0",
+   "success": true,
+   "rendered": "dllInsertAfter_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "dllInsertAfter_h1",
+   "success": true,
+   "rendered": "dllInsertAfter_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+   "error": null
+  },
+  {
+   "name": "dllInsertAfter_h2",
+   "success": true,
+   "rendered": "dllInsertAfter_h2(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int, @hole1: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  prevOf(@hole1, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

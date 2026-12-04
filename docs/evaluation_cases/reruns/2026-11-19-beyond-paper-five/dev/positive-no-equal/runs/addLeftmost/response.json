@@ -1,0 +1,68 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "addLeftmost_h0",
+   "expected": [
+    500,
+    501,
+    502
+   ]
+  },
+  {
+   "helper": "addLeftmost_h1",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o6"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"TNode\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(500))), Constant(Number(Number(501))), Constant(Number(Number(502)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"TNode\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o3\"), Object(\"demo3-o6\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 2, field: \"left\", to: 0 })",
+ "hole_information": {
+  "addLeftmost_h0": [
+   "Number(Number(500))",
+   "Number(Number(501))",
+   "Number(Number(502))"
+  ],
+  "addLeftmost_h1": [
+   "object demo1-o1",
+   "object demo2-o3",
+   "object demo3-o6"
+  ]
+ },
+ "code": [
+  "addLeftmost_h0(x, created0) { return x; }",
+  "addLeftmost_h1(x, created0, hole0) { return (((this).left === null)) ? (this) : (((((this).right).right !== null)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).left; __refsynSteps -= 1; } return __refsynCur; })(this, (((((0 + 1) + 1) + 1) + 1) + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).left; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }"
+ ],
+ "composed_method_code": "addLeftmost(x) {\n    const created0 = new TNode();\n    const hole0 = this.addLeftmost_h0(x, created0);\n    const hole1 = this.addLeftmost_h1(x, created0, hole0);\n    created0.val = hole0;\n    hole1.left = created0;\n}",
+ "individual_codes": [
+  "addLeftmost_h0: addLeftmost_h0(x, created0) { return x; }",
+  "addLeftmost_h1: addLeftmost_h1(x, created0, hole0) { return (((this).left === null)) ? (this) : (((((this).right).right !== null)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).left; __refsynSteps -= 1; } return __refsynCur; })(this, (((((0 + 1) + 1) + 1) + 1) + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).left; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/addLeftmost_1795047726_984102000_p53289_0.json",
+ "escher_results": [
+  {
+   "name": "addLeftmost_h0",
+   "success": true,
+   "rendered": "addLeftmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "addLeftmost_h1",
+   "success": true,
+   "rendered": "addLeftmost_h1(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>], @hole0: Int): Ref[Object<TNode>] =\n  if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasRight(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))",
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "validation": {
+  "status": "failed",
+  "checked_demonstrations": 0,
+  "error": "A hole failed synthesis or translation"
+ },
+ "hole_checks": [
+  {
+   "helper": "setFirstWith_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  },
+  {
+   "helper": "setFirstWith_h1",
+   "expected": [
+    900,
+    901,
+    902
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o2\"), Object(\"demo3-o7\")] })\nBindHole(1, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(900))), Constant(Number(Number(901))), Constant(Number(Number(902)))] })\nWrite(Write { from: 0, field: \"val\", to: 1 })",
+ "hole_information": {
+  "setFirstWith_h0": [
+   "object demo1-o1",
+   "object demo2-o2",
+   "object demo3-o7"
+  ],
+  "setFirstWith_h1": [
+   "Number(Number(900))",
+   "Number(Number(901))",
+   "Number(Number(902))"
+  ]
+ },
+ "code": [],
+ "individual_codes": [
+  "setFirstWith_h0: ERROR Maximum call stack size exceeded",
+  "setFirstWith_h1: setFirstWith_h1(t, v, hole0) { return v; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/setFirstWith_1795047754_665800000_p53398_0.json",
+ "escher_results": [
+  {
+   "name": "setFirstWith_h0",
+   "success": false,
+   "rendered": null,
+   "error": "Maximum call stack size exceeded"
+  },
+  {
+   "name": "setFirstWith_h1",
+   "success": true,
+   "rendered": "setFirstWith_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @t: Int, @v: Int, @hole0: Ref[Object<Node>]): Int =\n  @v",
+   "error": null
+  }
+ ]
+}

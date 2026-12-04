@@ -1,0 +1,307 @@
+[
+ {
+  "program": "getAt",
+  "seconds": 0.11,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "getAt_h0",
+    "success": true,
+    "term": "getAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   }
+  ],
+  "heldout": "165/165",
+  "mismatches": []
+ },
+ {
+  "program": "setLast",
+  "seconds": 0.32,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "setLast_h0",
+    "success": true,
+    "term": "setLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @v: Int): Ref[Object<Node>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else setLast_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @v)"
+   },
+   {
+    "name": "setLast_h1",
+    "success": true,
+    "term": "setLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @v: Int, @hole0: Ref[Object<Node>]): Int =\n  @v"
+   }
+  ],
+  "heldout": "30/30",
+  "mismatches": []
+ },
+ {
+  "program": "removeAfter",
+  "seconds": 0.13,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "removeAfter_h0",
+    "success": true,
+    "term": "removeAfter_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   {
+    "name": "removeAfter_h1",
+    "success": true,
+    "term": "removeAfter_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(@i)))"
+   }
+  ],
+  "heldout": "108/108",
+  "mismatches": []
+ },
+ {
+  "program": "popFront",
+  "seconds": 0.1,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "popFront_h0",
+    "success": true,
+    "term": "popFront_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef"
+   },
+   {
+    "name": "popFront_h1",
+    "success": true,
+    "term": "popFront_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "27/27",
+  "mismatches": []
+ },
+ {
+  "program": "insertBeforeLast",
+  "seconds": 4.48,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "insertBeforeLast_h0",
+    "success": true,
+    "term": "insertBeforeLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x"
+   },
+   {
+    "name": "insertBeforeLast_h1",
+    "success": true,
+    "term": "insertBeforeLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else insertBeforeLast_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   {
+    "name": "insertBeforeLast_h2",
+    "success": true,
+    "term": "insertBeforeLast_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else insertBeforeLast_h2(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x, @thisRef)"
+   }
+  ],
+  "heldout": "27/27",
+  "mismatches": []
+ },
+ {
+  "program": "setFirstWith",
+  "seconds": 0.04,
+  "validation": "unavailable",
+  "validation_error": "No composed method to validate",
+  "info": "demonstration 3: the operation graph is not isomorphic to the first one (0 vertices and 0 writes vs 2 and 1)",
+  "holes": []
+ },
+ {
+  "program": "swapFirstTwo",
+  "seconds": 0.12,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "swapFirstTwo_h0",
+    "success": true,
+    "term": "swapFirstTwo_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef"
+   },
+   {
+    "name": "swapFirstTwo_h1",
+    "success": true,
+    "term": "swapFirstTwo_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   {
+    "name": "swapFirstTwo_h2",
+    "success": true,
+    "term": "swapFirstTwo_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "24/24",
+  "mismatches": []
+ },
+ {
+  "program": "dllPushBack",
+  "seconds": 2.57,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "dllPushBack_h0",
+    "success": true,
+    "term": "dllPushBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x"
+   },
+   {
+    "name": "dllPushBack_h1",
+    "success": true,
+    "term": "dllPushBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)"
+   }
+  ],
+  "heldout": "20/20",
+  "mismatches": []
+ },
+ {
+  "program": "dllInsertAfter",
+  "seconds": 0.13,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "dllInsertAfter_h0",
+    "success": true,
+    "term": "dllInsertAfter_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x"
+   },
+   {
+    "name": "dllInsertAfter_h1",
+    "success": true,
+    "term": "dllInsertAfter_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))"
+   },
+   {
+    "name": "dllInsertAfter_h2",
+    "success": true,
+    "term": "dllInsertAfter_h2(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int, @hole1: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  prevOf(@hole1, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "90/90",
+  "mismatches": []
+ },
+ {
+  "program": "dllPopBack",
+  "seconds": 0.18,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "dllPopBack_h0",
+    "success": true,
+    "term": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else dllPopBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap)"
+   },
+   {
+    "name": "dllPopBack_h1",
+    "success": true,
+    "term": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "18/18",
+  "mismatches": []
+ },
+ {
+  "program": "dllPopFront",
+  "seconds": 0.11,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "dllPopFront_h0",
+    "success": true,
+    "term": "dllPopFront_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  @thisRef"
+   },
+   {
+    "name": "dllPopFront_h1",
+    "success": true,
+    "term": "dllPopFront_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   }
+  ],
+  "heldout": "18/18",
+  "mismatches": []
+ },
+ {
+  "program": "addLeftmost",
+  "seconds": 1.05,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "addLeftmost_h0",
+    "success": true,
+    "term": "addLeftmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x"
+   },
+   {
+    "name": "addLeftmost_h1",
+    "success": true,
+    "term": "addLeftmost_h1(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>], @hole0: Int): Ref[Object<TNode>] =\n  if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasRight(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))"
+   }
+  ],
+  "heldout": "18/30",
+  "mismatches": [
+   "tree 0, size 6, args [500]",
+   "tree 1, size 8, args [501]",
+   "tree 5, size 3, args [505]",
+   "tree 6, size 3, args [506]",
+   "tree 7, size 6, args [507]",
+   "tree 9, size 5, args [509]",
+   "tree 17, size 6, args [517]",
+   "tree 18, size 10, args [518]",
+   "tree 20, size 3, args [520]",
+   "tree 27, size 5, args [527]",
+   "tree 28, size 5, args [528]",
+   "tree 29, size 2, args [529]"
+  ]
+ },
+ {
+  "program": "addRightmost",
+  "seconds": 1.12,
+  "validation": "passed",
+  "validation_error": null,
+  "info": null,
+  "holes": [
+   {
+    "name": "addRightmost_h0",
+    "success": true,
+    "term": "addRightmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x"
+   },
+   {
+    "name": "addRightmost_h1",
+    "success": true,
+    "term": "addRightmost_h1(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>], @hole0: Int): Ref[Object<TNode>] =\n  if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasLeft(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(zero())))"
+   }
+  ],
+  "heldout": "9/30",
+  "mismatches": [
+   "tree 1, size 8, args [601]",
+   "tree 4, size 8, args [604]",
+   "tree 5, size 3, args [605]",
+   "tree 6, size 3, args [606]",
+   "tree 7, size 6, args [607]",
+   "tree 10, size 9, args [610]",
+   "tree 11, size 2, args [611]",
+   "tree 13, size 6, args [613]",
+   "tree 14, size 2, args [614]",
+   "tree 15, size 6, args [615]",
+   "tree 16, size 3, args [616]",
+   "tree 17, size 6, args [617]",
+   "tree 18, size 10, args [618]",
+   "tree 20, size 3, args [620]",
+   "tree 22, size 3, args [622]",
+   "tree 23, size 8, args [623]",
+   "tree 24, size 3, args [624]",
+   "tree 25, size 3, args [625]",
+   "tree 27, size 5, args [627]",
+   "tree 28, size 5, args [628]",
+   "tree 29, size 2, args [629]"
+  ]
+ }
+]

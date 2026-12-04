@@ -1,0 +1,68 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "setFirstWith_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  },
+  {
+   "helper": "setFirstWith_h1",
+   "expected": [
+    900,
+    901,
+    902
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o2\"), Object(\"demo3-o7\")] })\nBindHole(1, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(900))), Constant(Number(Number(901))), Constant(Number(Number(902)))] })\nWrite(Write { from: 0, field: \"val\", to: 1 })",
+ "hole_information": {
+  "setFirstWith_h0": [
+   "object demo1-o1",
+   "object demo2-o2",
+   "object demo3-o7"
+  ],
+  "setFirstWith_h1": [
+   "Number(Number(900))",
+   "Number(Number(901))",
+   "Number(Number(902))"
+  ]
+ },
+ "code": [
+  "setFirstWith_h0(t, v) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, t, v) => (((__refsynSelf).next === null)) ? (__refsynSelf) : (((t >= 0)) ? ((__refsynSelf).next) : (((__refsynNext, __refsynArg0, __refsynArg1) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: setFirstWith_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1); })((__refsynSelf).next, t, t))); return __refsynRec(this, t, v); }",
+  "setFirstWith_h1(t, v, hole0) { return v; }"
+ ],
+ "composed_method_code": "setFirstWith(t, v) {\n    const hole0 = this.setFirstWith_h0(t, v);\n    const hole1 = this.setFirstWith_h1(t, v, hole0);\n    hole0.val = hole1;\n}",
+ "individual_codes": [
+  "setFirstWith_h0: setFirstWith_h0(t, v) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, t, v) => (((__refsynSelf).next === null)) ? (__refsynSelf) : (((t >= 0)) ? ((__refsynSelf).next) : (((__refsynNext, __refsynArg0, __refsynArg1) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: setFirstWith_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1); })((__refsynSelf).next, t, t))); return __refsynRec(this, t, v); }",
+  "setFirstWith_h1: setFirstWith_h1(t, v, hole0) { return v; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/setFirstWith_1795047601_618218000_p52343_0.json",
+ "escher_results": [
+  {
+   "name": "setFirstWith_h0",
+   "success": true,
+   "rendered": "setFirstWith_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @t: Int, @v: Int): Ref[Object<Node>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if isNonNeg(@t) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else setFirstWith_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @t, @t)",
+   "error": null
+  },
+  {
+   "name": "setFirstWith_h1",
+   "success": true,
+   "rendered": "setFirstWith_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @t: Int, @v: Int, @hole0: Ref[Object<Node>]): Int =\n  @v",
+   "error": null
+  }
+ ]
+}
