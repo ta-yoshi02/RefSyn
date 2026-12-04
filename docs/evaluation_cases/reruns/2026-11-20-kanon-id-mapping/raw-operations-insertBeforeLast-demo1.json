@@ -1,0 +1,34 @@
+[
+ {
+  "editType": "addNode",
+  "id": "__temp1",
+  "label": "Node",
+  "isLiteral": false
+ },
+ {
+  "editType": "addNode",
+  "id": "__temp2",
+  "label": "800",
+  "isLiteral": true,
+  "type": "number"
+ },
+ {
+  "editType": "addEdge",
+  "from": "__temp1",
+  "to": "__temp2",
+  "label": "val"
+ },
+ {
+  "editType": "addEdge",
+  "from": "__temp1",
+  "to": "main-call2-FunctionDeclaration1-new1",
+  "label": "next"
+ },
+ {
+  "editType": "editEdgeReference",
+  "from": "main-call1-FunctionDeclaration1-new1",
+  "oldTo": "main-call2-FunctionDeclaration1-new1",
+  "newTo": "__temp1",
+  "label": "next"
+ }
+]

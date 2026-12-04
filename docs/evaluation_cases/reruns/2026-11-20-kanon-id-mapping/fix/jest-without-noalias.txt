@@ -1,0 +1,219 @@
+FAIL tests/testize-id-mapping.test.js
+  synthesis request IDs when a demonstration inserts into existing structure
+    ✓ 1. existing helper-built objects keep their ids and references (empty method) (6 ms)
+    ✕ 2. call-scoped and top-level ids give the same request up to renaming (10 ms)
+    ✕ 3 and 4. after the code is applied, existing objects stay and created objects map to their __temp ids (2 ms)
+    ✕ 3. a stale precondition graph does not tie an existing object to a created one (2 ms)
+  cases that already worked keep working
+    ✓ 6. appending after the tail (empty method and applied code) (5 ms)
+    ✓ 6. the recorded insertAfter of 2026-11-05 (doubly linked, top-level ids) keeps its operations (4 ms)
+
+  ● synthesis request IDs when a demonstration inserts into existing structure › 2. call-scoped and top-level ids give the same request up to renaming
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 10
+    + Received  + 10
+
+    @@ -36,18 +36,18 @@
+              },
+              Object {
+                "editType": "addEdge",
+                "from": "__temp1",
+                "label": "next",
+    -           "to": "main-new2",
+    +           "to": "__temp1",
+              },
+              Object {
+                "editType": "editEdgeReference",
+                "from": "main-new1",
+                "label": "next",
+                "newTo": "__temp1",
+    -           "oldTo": "main-new2",
+    +           "oldTo": "__temp1",
+              },
+            ],
+            "receiverClassName": "Node",
+            "receiverObject": "main-new1",
+          },
+    @@ -87,18 +87,18 @@
+              },
+              Object {
+                "editType": "addEdge",
+                "from": "__temp3",
+                "label": "next",
+    -           "to": "main-new4",
+    +           "to": "__temp3",
+              },
+              Object {
+                "editType": "editEdgeReference",
+                "from": "main-new3",
+                "label": "next",
+                "newTo": "__temp3",
+    -           "oldTo": "main-new4",
+    +           "oldTo": "__temp3",
+              },
+            ],
+            "receiverClassName": "Node",
+            "receiverObject": "main-new3",
+          },
+    @@ -114,11 +114,11 @@
+              "objects": Array [
+                Object {
+                  "className": "Node",
+                  "fields": Object {
+                    "next": Object {
+    -                 "ref": "main-new2",
+    +                 "ref": "__temp1",
+                    },
+                    "val": 5,
+                  },
+                  "id": "main-new1",
+                },
+    @@ -126,11 +126,11 @@
+                  "className": "Node",
+                  "fields": Object {
+                    "next": null,
+                    "val": -13,
+                  },
+    -             "id": "main-new2",
+    +             "id": "__temp1",
+                },
+              ],
+              "values": Object {},
+            },
+            Object {
+    @@ -142,11 +142,11 @@
+              "objects": Array [
+                Object {
+                  "className": "Node",
+                  "fields": Object {
+                    "next": Object {
+    -                 "ref": "main-new4",
+    +                 "ref": "__temp3",
+                    },
+                    "val": -40,
+                  },
+                  "id": "main-new3",
+                },
+    @@ -154,11 +154,11 @@
+                  "className": "Node",
+                  "fields": Object {
+                    "next": null,
+                    "val": 60,
+                  },
+    -             "id": "main-new4",
+    +             "id": "__temp3",
+                },
+                Object {
+                  "className": "Node",
+                  "fields": Object {
+                    "next": Object {
+    @@ -172,17 +172,17 @@
+                  "className": "Node",
+                  "fields": Object {
+                    "next": null,
+                    "val": -13,
+                  },
+    -             "id": "main-new2",
+    +             "id": "__temp1",
+                },
+                Object {
+                  "className": "Node",
+                  "fields": Object {
+                    "next": Object {
+    -                 "ref": "main-new2",
+    +                 "ref": "__temp1",
+                    },
+                    "val": 800,
+                  },
+                  "id": "__temp1",
+                },
+
+      169 |             const withNew = JSON.stringify(buildRequest(twoDemonstrations(NEW_IDS, { applied })));
+      170 |             const strip = (s) => { const p = JSON.parse(s); p.method_calls.forEach((m) => { delete m.actualGraph; delete m.precondGraph; }); delete p.vis_graph; return p; };
+    > 171 |             expect(strip(withCall)).toEqual(strip(withNew));
+          |                                     ^
+      172 |         }
+      173 |     });
+      174 |
+
+      at Object.toEqual (tests/testize-id-mapping.test.js:171:37)
+
+  ● synthesis request IDs when a demonstration inserts into existing structure › 3 and 4. after the code is applied, existing objects stay and created objects map to their __temp ids
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+        Array [
+          "addEdge",
+          "__temp1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          null,
+          "next",
+        ],
+        Array [
+          "editEdgeReference",
+          "main-call1-FunctionDeclaration1-new1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          "__temp1",
+          "next",
+        ],
+      ]
+
+      180 |         expect(m2.idMapping).toEqual({ __temp3: R2, __temp4: `${R2}-val` });
+      181 |         // 3. the existing tail B is not tied to the new node, so the edits keep their endpoints.
+    > 182 |         expect(endpoints(m1.operations).slice(3)).toEqual([
+          |                                                   ^
+      183 |             ['addEdge', '__temp1', CALL_IDS.B, null, 'next'],
+      184 |             ['editEdgeReference', CALL_IDS.A, CALL_IDS.B, '__temp1', 'next'],
+      185 |         ]);
+
+      at Object.toEqual (tests/testize-id-mapping.test.js:182:51)
+
+  ● synthesis request IDs when a demonstration inserts into existing structure › 3. a stale precondition graph does not tie an existing object to a created one
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+        Array [
+          "addEdge",
+          "__temp1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          null,
+          "next",
+        ],
+        Array [
+          "editEdgeReference",
+          "main-call1-FunctionDeclaration1-new1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          "__temp1",
+          "next",
+        ],
+      ]
+
+      205 |         expect(payload.method_calls[0].idMapping).toEqual({ __temp1: R1, __temp2: `${R1}-val` });
+      206 |         // The recorded id of the tail resolves to the tail of the latest pre-call heap, not to R1.
+    > 207 |         expect(endpoints(payload.method_calls[0].operations).slice(3)).toEqual([
+          |                                                                        ^
+      208 |             ['addEdge', '__temp1', CALL_IDS.B, null, 'next'],
+      209 |             ['editEdgeReference', CALL_IDS.A, CALL_IDS.B, '__temp1', 'next'],
+      210 |         ]);
+
+      at Object.toEqual (tests/testize-id-mapping.test.js:207:72)
+
+Test Suites: 1 failed, 1 total
+Tests:       3 failed, 3 passed, 6 total
+Snapshots:   0 total
+Time:        0.148 s, estimated 1 s
+Ran all test suites matching /tests\/testize-id-mapping.test.js/i.

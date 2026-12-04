@@ -1,0 +1,274 @@
+{
+ "call": "call3",
+ "shownGraph": {
+  "nodes": [
+   {
+    "id": "main-call2-FunctionDeclaration1-new1",
+    "label": "Node"
+   },
+   {
+    "id": "main-call2-FunctionDeclaration1-new1-val",
+    "label": "-13"
+   },
+   {
+    "id": "main-call1-FunctionDeclaration1-new1",
+    "label": "Node"
+   },
+   {
+    "id": "main-call1-FunctionDeclaration1-new1-val",
+    "label": "5"
+   },
+   {
+    "id": "__Variable-r1",
+    "label": "r1"
+   },
+   {
+    "id": "__RectForVariable__",
+    "label": "def var"
+   },
+   {
+    "id": "__temp1",
+    "label": "Node"
+   },
+   {
+    "id": "__temp2",
+    "label": "800"
+   }
+  ],
+  "edges": [
+   {
+    "from": "main-call2-FunctionDeclaration1-new1",
+    "label": "val",
+    "to": "main-call2-FunctionDeclaration1-new1-val"
+   },
+   {
+    "from": "main-call1-FunctionDeclaration1-new1",
+    "label": "val",
+    "to": "main-call1-FunctionDeclaration1-new1-val"
+   },
+   {
+    "from": "__Variable-r1",
+    "label": "r1",
+    "to": "main-call1-FunctionDeclaration1-new1"
+   },
+   {
+    "from": "__temp1",
+    "label": "val",
+    "to": "__temp2"
+   },
+   {
+    "from": "__temp1",
+    "label": "next",
+    "to": "main-call2-FunctionDeclaration1-new1"
+   },
+   {
+    "from": "main-call1-FunctionDeclaration1-new1",
+    "label": "next",
+    "to": "__temp1"
+   }
+  ]
+ },
+ "focusedOperations": [
+  {
+   "editType": "addNode",
+   "id": "__temp1",
+   "label": "Node",
+   "isLiteral": false
+  },
+  {
+   "editType": "addNode",
+   "id": "__temp2",
+   "label": "800",
+   "isLiteral": true,
+   "type": "number"
+  },
+  {
+   "editType": "addEdge",
+   "from": "__temp1",
+   "to": "__temp2",
+   "label": "val"
+  },
+  {
+   "editType": "addEdge",
+   "from": "__temp1",
+   "to": "main-call2-FunctionDeclaration1-new1",
+   "label": "next"
+  },
+  {
+   "editType": "editEdgeReference",
+   "from": "main-call1-FunctionDeclaration1-new1",
+   "oldTo": "main-call2-FunctionDeclaration1-new1",
+   "newTo": "__temp1",
+   "label": "next"
+  }
+ ],
+ "stored": null,
+ "storedActualGraph": {
+  "nodes": [
+   {
+    "color": "skyblue",
+    "id": "main-call2-FunctionDeclaration1-new1",
+    "label": "Node",
+    "shape": "ellipse",
+    "fixed": true,
+    "value": 15,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 15,
+      "max": 15
+     }
+    }
+   },
+   {
+    "color": {
+     "border": "white",
+     "background": "white",
+     "highlight": {
+      "border": "white",
+      "background": "white"
+     },
+     "hover": {
+      "border": "white",
+      "background": "white"
+     }
+    },
+    "id": "main-call2-FunctionDeclaration1-new1-val",
+    "label": "-13",
+    "type": "number",
+    "isLiteral": true,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 10,
+      "max": 10
+     }
+    },
+    "fixed": true,
+    "value": 10
+   },
+   {
+    "color": "skyblue",
+    "id": "main-call1-FunctionDeclaration1-new1",
+    "label": "Node",
+    "shape": "ellipse",
+    "fixed": true,
+    "value": 15,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 15,
+      "max": 15
+     }
+    }
+   },
+   {
+    "color": {
+     "border": "white",
+     "background": "white",
+     "highlight": {
+      "border": "white",
+      "background": "white"
+     },
+     "hover": {
+      "border": "white",
+      "background": "white"
+     }
+    },
+    "id": "main-call1-FunctionDeclaration1-new1-val",
+    "label": "5",
+    "type": "number",
+    "isLiteral": true,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 10,
+      "max": 10
+     }
+    },
+    "fixed": true,
+    "value": 10
+   },
+   {
+    "hidden": true,
+    "id": "__Variable-r1",
+    "label": "r1"
+   }
+  ],
+  "edges": [
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-call2-FunctionDeclaration1-new1",
+    "to": "main-call2-FunctionDeclaration1-new1-val",
+    "label": "val",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    }
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-call1-FunctionDeclaration1-new1",
+    "to": "main-call2-FunctionDeclaration1-new1",
+    "label": "next",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    }
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-call1-FunctionDeclaration1-new1",
+    "to": "main-call1-FunctionDeclaration1-new1-val",
+    "label": "val",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    }
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "__Variable-r1",
+    "to": "main-call1-FunctionDeclaration1-new1",
+    "label": "r1",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "color": "seagreen"
+   }
+  ]
+ }
+}

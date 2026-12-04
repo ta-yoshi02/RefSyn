@@ -1,0 +1,10 @@
+PASS src/js/test/use-jest.test.js
+FAIL tests/testize-id-mapping.test.js
+PASS src/js/test/testize-receiver-capture.test.js
+PASS src/js/test/testize-graph-matching.test.js
+FAIL src/js/test/testize-argument-overlay.test.js
+PASS src/js/test/testize-fallback-override.test.js
+PASS src/js/test/instrumentation-import.test.js
+PASS src/js/test/testize-whole-method-validation.test.js
+PASS src/js/test/instrumentation.test.js (13.248 s)
+Tests:       11 failed, 4 skipped, 262 passed, 277 total

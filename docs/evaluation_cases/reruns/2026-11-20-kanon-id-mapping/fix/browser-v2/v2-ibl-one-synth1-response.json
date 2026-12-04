@@ -1,0 +1,75 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 1,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "insertBeforeLast_h0",
+   "expected": [
+    800
+   ]
+  },
+  {
+   "helper": "insertBeforeLast_h1",
+   "expected": [
+    {
+     "ref": "main-call2-FunctionDeclaration1-new1"
+    }
+   ]
+  },
+  {
+   "helper": "insertBeforeLast_h2",
+   "expected": [
+    {
+     "ref": "main-call1-FunctionDeclaration1-new1"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"Node\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(800)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"main-call2-FunctionDeclaration1-new1\")] })\nBindHole(2, Hole { vertex: 3, ty: Object(\"Node\"), examples: [Object(\"main-call1-FunctionDeclaration1-new1\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 0, field: \"next\", to: 2 })\nWrite(Write { from: 3, field: \"next\", to: 0 })",
+ "hole_information": {
+  "insertBeforeLast_h0": [
+   "Number(Number(800))"
+  ],
+  "insertBeforeLast_h2": [
+   "object main-call1-FunctionDeclaration1-new1"
+  ],
+  "insertBeforeLast_h1": [
+   "object main-call2-FunctionDeclaration1-new1"
+  ]
+ },
+ "code": [
+  "insertBeforeLast_h0(x, created0) { return x; }",
+  "insertBeforeLast_h1(x, created0, hole0) { return (this).next; }",
+  "insertBeforeLast_h2(x, created0, hole0, hole1) { return this; }"
+ ],
+ "composed_method_code": "insertBeforeLast(x) {\n    const created0 = new Node();\n    const hole0 = this.insertBeforeLast_h0(x, created0);\n    const hole1 = this.insertBeforeLast_h1(x, created0, hole0);\n    const hole2 = this.insertBeforeLast_h2(x, created0, hole0, hole1);\n    created0.val = hole0;\n    created0.next = hole1;\n    hole2.next = created0;\n}",
+ "individual_codes": [
+  "insertBeforeLast_h0: insertBeforeLast_h0(x, created0) { return x; }",
+  "insertBeforeLast_h1: insertBeforeLast_h1(x, created0, hole0) { return (this).next; }",
+  "insertBeforeLast_h2: insertBeforeLast_h2(x, created0, hole0, hole1) { return this; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/insertBeforeLast_1795140717_627804000_p15908_0.json",
+ "escher_results": [
+  {
+   "name": "insertBeforeLast_h0",
+   "success": true,
+   "rendered": "insertBeforeLast_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "insertBeforeLast_h1",
+   "success": true,
+   "rendered": "insertBeforeLast_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+   "error": null
+  },
+  {
+   "name": "insertBeforeLast_h2",
+   "success": true,
+   "rendered": "insertBeforeLast_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  @thisRef",
+   "error": null
+  }
+ ]
+}

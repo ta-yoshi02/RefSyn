@@ -1,0 +1,83 @@
+diff --git a/src/js/testize.js b/src/js/testize.js
+index dac0e10..9a31447 100644
+--- a/src/js/testize.js
++++ b/src/js/testize.js
+@@ -28,6 +28,8 @@ __$__.Testize = {
+     fallbackReflection: undefined,
+     storedtext: [],
+     storedActualGraph: {},
++    // Heap just before each call with a test, from the latest run (see checkPrecondGraph).
++    storedPreCallGraph: {},
+     window: {},
+     network: {
+         options: {
+@@ -207,6 +209,8 @@ __$__.Testize = {
+         __$__.Testize.callParenthesisPos = {};
+         __$__.Testize.callMethodNameByLabel = {};
+         __$__.Testize.storedCallArguments = {};
++        // Only the latest run's pre-call heaps may decide which objects existed before a call.
++        __$__.Testize.storedPreCallGraph = {};
+         __$__.Testize.fallbackReflection = undefined;
+     },
+ 
+@@ -919,6 +923,16 @@ __$__.Testize = {
+         return Object.keys(filtered).length > 0 ? filtered : null;
+     },
+ 
++    // Drops pairs whose runtime object is in preCallGraph, the graph Kanon recorded just before the
++    // call: a __temp node is added by the demonstrated call, so it never denotes an object already
++    // there. Objects missing from that graph are not shown to be new. Without the graph, no pair is kept.
++    excludePreCallTargets(idMapping, preCallGraph) {
++        if (!idMapping) return idMapping;
++        if (!preCallGraph || !Array.isArray(preCallGraph.nodes)) return null;
++        const existing = new Set(preCallGraph.nodes.map((node) => node.id));
++        return Object.fromEntries(Object.entries(idMapping).filter(([, runtimeId]) => !existing.has(runtimeId)));
++    },
++
+     normalizeOperationsWithRuntimeMap(operations, runtimeToTempMap, runtimeAliasMap = undefined) {
+         if (!Array.isArray(operations)) return [];
+         const idKeys = ['id', 'from', 'to', 'oldTo', 'newTo', 'old_to', 'new_to'];
+@@ -1196,8 +1210,21 @@ __$__.Testize = {
+                 const expectedGraphPayload = test.testData
+                     ? __$__.Testize.toPlainVisGraph(test.testData)
+                     : null;
+-                const runtimeAlias = (actualGraphPayload && precondGraphPayload)
+-                    ? __$__.Testize.buildRuntimeAliasMapping(actualGraphPayload, precondGraphPayload)
++                // The heap just before this call in the latest run, in the same IDs as actualGraph.
++                // test.precond keeps the IDs of the run it was recorded in while its shape still matches,
++                // so it is never used in its place: without the latest pre-call heap, no ID is rewritten.
++                const preCallGraphSource = __$__.Testize.storedPreCallGraph[callLabel]
++                    && __$__.Testize.storedPreCallGraph[callLabel][contextID];
++                const preCallGraphPayload = preCallGraphSource
++                    ? __$__.Testize.toPlainVisGraph(preCallGraphSource)
++                    : null;
++                if (!preCallGraphPayload) {
++                    console.warn(`[Testize] ${callLabel}/${contextID} was not reached in the latest run; its IDs are sent as recorded`);
++                }
++                // Recorded IDs are aliased to the latest run's IDs by position before the call; after
++                // the call, an edited position holds a different object.
++                const runtimeAlias = (preCallGraphPayload && precondGraphPayload)
++                    ? __$__.Testize.buildRuntimeAliasMapping(preCallGraphPayload, precondGraphPayload)
+                     : null;
+                 if (runtimeAlias && Object.keys(runtimeAlias).length > 0) {
+                     __$__.Testize.mergeRuntimeAliasMapping(runtimeAliasMap, runtimeAlias);
+@@ -1216,7 +1243,9 @@ __$__.Testize = {
+                         );
+                     }
+                     let bestScore = -1;
+-                    mappingCandidates.forEach((candidate) => {
++                    mappingCandidates.forEach((rawCandidate) => {
++                        // A node the demonstration adds is never an object recorded before this call.
++                        const candidate = __$__.Testize.excludePreCallTargets(rawCandidate, preCallGraphPayload);
+                         if (!candidate) return;
+                         const score = Object.keys(candidate).filter((key) => key.slice(0, 6) === '__temp').length;
+                         if (score > bestScore) {
+@@ -2236,6 +2265,8 @@ __$__.Testize = {
+         if (__$__.Testize.storedTest[callLabel] && __$__.Testize.storedTest[callLabel][context_sensitiveID]) {
+             let testInfo = __$__.Testize.storedTest[callLabel][context_sensitiveID];
+             let newPrecond = __$__.Traverse.traverse(objects, probe).generateVisjsGraph();
++            if (!__$__.Testize.storedPreCallGraph[callLabel]) __$__.Testize.storedPreCallGraph[callLabel] = {};
++            __$__.Testize.storedPreCallGraph[callLabel][context_sensitiveID] = newPrecond;
+             if (testInfo.precond) {
+                 if (!__$__.Testize.matching(newPrecond, testInfo.precond)) {
+                     testInfo.precond = newPrecond;

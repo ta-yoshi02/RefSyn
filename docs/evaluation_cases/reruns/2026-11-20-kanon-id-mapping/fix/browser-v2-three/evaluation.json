@@ -1,0 +1,18 @@
+{
+ "kanon_testize_sha256_prefix": "72b99bc0bd25df0e",
+ "kanon_validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "resend_validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "same_code_kanon_vs_resend": true,
+ "same_code_as_generated_positive": true,
+ "same_code_as_v1_kanon": true,
+ "heldout": "27/27",
+ "mismatches": []
+}

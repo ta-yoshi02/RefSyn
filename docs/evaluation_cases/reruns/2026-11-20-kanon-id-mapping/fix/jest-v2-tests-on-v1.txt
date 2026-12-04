@@ -1,0 +1,57 @@
+FAIL src/js/test/testize-id-mapping.test.js
+  synthesis request IDs when a demonstration inserts into existing structure
+    ✓ 1. existing helper-built objects keep their ids and references (empty method) (6 ms)
+    ✓ 2. call-scoped and top-level ids give the same request up to renaming (8 ms)
+    ✓ 3 and 4. after the code is applied, existing objects stay and created objects map to their __temp ids (2 ms)
+    ✓ 3. a stale precondition graph does not tie an existing object to a created one (1 ms)
+  cases that already worked keep working
+    ✓ 6. appending after the tail (empty method and applied code) (4 ms)
+    ✓ 6. the recorded insertAfter of 2026-11-05 (doubly linked, top-level ids) keeps its operations (4 ms)
+  the pre-call heap Kanon records for each run
+    ✓ 7. a re-run with the same shape and new ids refreshes the pre-call heap, and the request uses it (1 ms)
+    ✕ 7. a call not reached in the latest run has no pre-call heap, and no stale state rewrites its ids (2 ms)
+    ✕ 7. without any pre-call heap, an old stored precondition is not used in its place (2 ms)
+
+  ● the pre-call heap Kanon records for each run › 7. a call not reached in the latest run has no pre-call heap, and no stale state rewrites its ids
+
+    expect(received).toBeUndefined()
+
+    Received: {"main": {"edges": [{"from": "main-call21-FunctionDeclaration1-new1", "label": "val", "to": "main-call21-FunctionDeclaration1-new1-val"}, {"from": "main-call21-FunctionDeclaration1-new1", "label": "next", "to": "main-call22-FunctionDeclaration1-new1"}, {"from": "main-call22-FunctionDeclaration1-new1", "label": "val", "to": "main-call22-FunctionDeclaration1-new1-val"}, {"from": "__Variable-r1", "label": "r1", "to": "main-call21-FunctionDeclaration1-new1"}], "nodes": [{"color": {"background": "skyblue"}, "id": "main-call21-FunctionDeclaration1-new1", "label": "Node"}, {"color": {"background": "white"}, "id": "main-call21-FunctionDeclaration1-new1-val", "isLiteral": true, "label": "5", "type": "number"}, {"color": {"background": "skyblue"}, "id": "main-call22-FunctionDeclaration1-new1", "label": "Node"}, {"color": {"background": "white"}, "id": "main-call22-FunctionDeclaration1-new1-val", "isLiteral": true, "label": "-13", "type": "number"}, {"id": "__Variable-r1", "label": "r1"}]}}
+
+      342 |         reachInLatestRun(T, second);
+      343 |         T.callParenthesisPos.call3 = { methodName: 'insertBeforeLast' };
+    > 344 |         expect(T.storedPreCallGraph.call3).toBeUndefined();
+          |                                            ^
+      345 |         T.synthesize();
+      346 |         const [m1, m2] = sent.payload.method_calls;
+      347 |         // Nothing shows which objects existed before call3, so nothing is tied and nothing is rewritten.
+
+      at Object.toBeUndefined (src/js/test/testize-id-mapping.test.js:344:44)
+
+  ● the pre-call heap Kanon records for each run › 7. without any pre-call heap, an old stored precondition is not used in its place
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Object {}
+    + Object {
+    +   "__temp1": "main-call22-FunctionDeclaration1-new1",
+    + }
+
+      368 |         T.synthesize();
+      369 |         const [m] = sent.payload.method_calls;
+    > 370 |         expect(m.idMapping).toEqual({});
+          |                             ^
+      371 |         expect(m.operations).toEqual(first.operations);
+      372 |     });
+      373 | });
+
+      at Object.toEqual (src/js/test/testize-id-mapping.test.js:370:29)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 7 passed, 9 total
+Snapshots:   0 total
+Time:        0.154 s, estimated 1 s
+Ran all test suites matching /testize-id-mapping/i.

@@ -1,0 +1,307 @@
+{
+ "E1_insertBeforeLast_saved": {
+  "note": "saved request, demonstration 1",
+  "input_operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 800",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-call2 next",
+   "editEdgeReference main-call1 main-call2 __temp1 next"
+  ],
+  "runtimeAlias": {},
+  "candidates": [
+   {
+    "against": "precond",
+    "matched": true,
+    "returned": {},
+    "score": 0
+   },
+   {
+    "against": "expected",
+    "matched": false,
+    "returned": {
+     "__temp1": "main-call2"
+    },
+    "score": 1
+   }
+  ],
+  "chosen": {
+   "__temp1": "main-call2"
+  },
+  "sanitized": {
+   "__temp1": "main-call2"
+  },
+  "runtimeToTempMap": {
+   "main-call2-FunctionDeclaration1-new1": "__temp1"
+  },
+  "receiver": "main-call1",
+  "operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 800",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 __temp1 next",
+   "editEdgeReference main-call1 __temp1 __temp1 next"
+  ],
+  "same_as_sent": true
+ },
+ "E2_insertAfter_saved": {
+  "note": "saved request of 2026-11-05, demonstration 1 (ids main-newK)",
+  "input_operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 15",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-new1 prev",
+   "addEdge __temp1 main-new2 next",
+   "editEdgeReference main-new2 main-new1 __temp1 prev",
+   "editEdgeReference main-new1 main-new2 __temp1 next"
+  ],
+  "runtimeAlias": {},
+  "candidates": [
+   {
+    "against": "precond",
+    "matched": true,
+    "returned": {},
+    "score": 0
+   },
+   {
+    "against": "expected",
+    "matched": false,
+    "returned": {
+     "__temp1": "main-new2"
+    },
+    "score": 1
+   }
+  ],
+  "chosen": {
+   "__temp1": "main-new2"
+  },
+  "sanitized": null,
+  "runtimeToTempMap": {},
+  "receiver": "main-new1",
+  "operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 15",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-new1 prev",
+   "addEdge __temp1 main-new2 next",
+   "editEdgeReference main-new2 main-new1 __temp1 prev",
+   "editEdgeReference main-new1 main-new2 __temp1 next"
+  ]
+ },
+ "E3_insertAfter_callScopedIds": {
+  "note": "E2 with main-newK renamed to main-callK-FunctionDeclaration1-new1",
+  "input_operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 15",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-call1 prev",
+   "addEdge __temp1 main-call2 next",
+   "editEdgeReference main-call2 main-call1 __temp1 prev",
+   "editEdgeReference main-call1 main-call2 __temp1 next"
+  ],
+  "runtimeAlias": {},
+  "candidates": [
+   {
+    "against": "precond",
+    "matched": true,
+    "returned": {},
+    "score": 0
+   },
+   {
+    "against": "expected",
+    "matched": false,
+    "returned": {
+     "__temp1": "main-call2"
+    },
+    "score": 1
+   }
+  ],
+  "chosen": {
+   "__temp1": "main-call2"
+  },
+  "sanitized": {
+   "__temp1": "main-call2"
+  },
+  "runtimeToTempMap": {
+   "main-call2-FunctionDeclaration1-new1": "__temp1"
+  },
+  "receiver": "main-call1",
+  "operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 15",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-call1 prev",
+   "addEdge __temp1 __temp1 next",
+   "editEdgeReference __temp1 main-call1 __temp1 prev",
+   "editEdgeReference main-call1 __temp1 __temp1 next"
+  ]
+ },
+ "E4_insertBeforeLast_topLevelIds": {
+  "note": "E1 with main-callK-FunctionDeclaration1-new1 renamed to main-newK",
+  "input_operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 800",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-new2 next",
+   "editEdgeReference main-new1 main-new2 __temp1 next"
+  ],
+  "runtimeAlias": {},
+  "candidates": [
+   {
+    "against": "precond",
+    "matched": true,
+    "returned": {},
+    "score": 0
+   },
+   {
+    "against": "expected",
+    "matched": false,
+    "returned": {
+     "__temp1": "main-new2"
+    },
+    "score": 1
+   }
+  ],
+  "chosen": {
+   "__temp1": "main-new2"
+  },
+  "sanitized": null,
+  "runtimeToTempMap": {},
+  "receiver": "main-new1",
+  "operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 800",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-new2 next",
+   "editEdgeReference main-new1 main-new2 __temp1 next"
+  ]
+ },
+ "E5a_minimal_insert_emptyMethod": {
+  "note": "r->A->B, new N between A and B; actual = state after the empty method",
+  "input_operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 9",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-call2 next",
+   "editEdgeReference main-call1 main-call2 __temp1 next"
+  ],
+  "runtimeAlias": {},
+  "candidates": [
+   {
+    "against": "precond",
+    "matched": true,
+    "returned": {},
+    "score": 0
+   },
+   {
+    "against": "expected",
+    "matched": false,
+    "returned": {
+     "__temp1": "main-call2"
+    },
+    "score": 1
+   }
+  ],
+  "chosen": {
+   "__temp1": "main-call2"
+  },
+  "sanitized": {
+   "__temp1": "main-call2"
+  },
+  "runtimeToTempMap": {
+   "main-call2-FunctionDeclaration1-new1": "__temp1"
+  },
+  "receiver": "main-call1",
+  "operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 9",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 __temp1 next",
+   "editEdgeReference main-call1 __temp1 __temp1 next"
+  ]
+ },
+ "E5b_minimal_append_emptyMethod": {
+  "note": "r->A->B, new N after B; actual = state after the empty method",
+  "input_operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 9",
+   "addEdge __temp1 __temp2 val",
+   "addEdge main-call2 __temp1 next"
+  ],
+  "runtimeAlias": {},
+  "candidates": [
+   {
+    "against": "precond",
+    "matched": true,
+    "returned": {},
+    "score": 0
+   },
+   {
+    "against": "expected",
+    "matched": false,
+    "returned": null,
+    "score": null
+   }
+  ],
+  "chosen": {},
+  "sanitized": null,
+  "runtimeToTempMap": {},
+  "receiver": "main-call1",
+  "operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 9",
+   "addEdge __temp1 __temp2 val",
+   "addEdge main-call2 __temp1 next"
+  ]
+ },
+ "E5c_minimal_insert_afterCorrectCode": {
+  "note": "same edit; actual = state after code that inserts N (runtime id)",
+  "input_operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 9",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 main-call2 next",
+   "editEdgeReference main-call1 main-call2 __temp1 next"
+  ],
+  "runtimeAlias": {
+   "main-call2-FunctionDeclaration1-new1": "main-call3-FE4-new4"
+  },
+  "candidates": [
+   {
+    "against": "precond",
+    "matched": false,
+    "returned": null,
+    "score": null
+   },
+   {
+    "against": "expected",
+    "matched": true,
+    "returned": {
+     "__temp1": "main-call3-FE4-new4",
+     "__temp2": "main-call3-FE4-new4-val"
+    },
+    "score": 2
+   }
+  ],
+  "chosen": {
+   "__temp1": "main-call3-FE4-new4",
+   "__temp2": "main-call3-FE4-new4-val"
+  },
+  "sanitized": {
+   "__temp1": "main-call3-FE4-new4",
+   "__temp2": "main-call3-FE4-new4-val"
+  },
+  "runtimeToTempMap": {
+   "main-call3-FunctionExpression4-new4": "__temp1",
+   "main-call3-FunctionExpression4-new4-val": "__temp2"
+  },
+  "receiver": "main-call1",
+  "operations": [
+   "addNode __temp1 Node",
+   "addNode __temp2 9",
+   "addEdge __temp1 __temp2 val",
+   "addEdge __temp1 __temp1 next",
+   "editEdgeReference main-call1 __temp1 __temp1 next"
+  ]
+ }
+}

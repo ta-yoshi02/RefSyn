@@ -1,0 +1,187 @@
+PASS src/js/test/instrumentation-import.test.js
+PASS src/js/test/testize-receiver-capture.test.js
+PASS src/js/test/testize-graph-matching.test.js
+PASS src/js/test/use-jest.test.js
+FAIL src/js/test/testize-argument-overlay.test.js
+  ● Testize argument overlay helpers › storeCallArguments encodes Int/Ptr arguments
+
+    Property `inferMethodParamNamesForCall` does not exist in the provided object
+
+      51 |         __$__.Testize.storedActualGraph = {};
+      52 |         inferSpy = jest
+    > 53 |             .spyOn(__$__.Testize, "inferMethodParamNamesForCall")
+         |              ^
+      54 |             .mockImplementation((_callLabel, _ctx, count) =>
+      55 |                 Array.from({ length: count }, (_, idx) => `arg${idx}`));
+      56 |     });
+
+      at ModuleMocker.spyOn (node_modules/jest-mock/build/index.js:731:13)
+      at Object.spyOn (src/js/test/testize-argument-overlay.test.js:53:14)
+
+  ● Testize argument overlay helpers › insertArgumentLiteralNode adds literal node and addNode operation
+
+    Property `inferMethodParamNamesForCall` does not exist in the provided object
+
+      51 |         __$__.Testize.storedActualGraph = {};
+      52 |         inferSpy = jest
+    > 53 |             .spyOn(__$__.Testize, "inferMethodParamNamesForCall")
+         |              ^
+      54 |             .mockImplementation((_callLabel, _ctx, count) =>
+      55 |                 Array.from({ length: count }, (_, idx) => `arg${idx}`));
+      56 |     });
+
+      at ModuleMocker.spyOn (node_modules/jest-mock/build/index.js:731:13)
+      at Object.spyOn (src/js/test/testize-argument-overlay.test.js:53:14)
+
+  ● Testize argument overlay helpers › insertArgumentLiteralNode ignores non-Int argument
+
+    Property `inferMethodParamNamesForCall` does not exist in the provided object
+
+      51 |         __$__.Testize.storedActualGraph = {};
+      52 |         inferSpy = jest
+    > 53 |             .spyOn(__$__.Testize, "inferMethodParamNamesForCall")
+         |              ^
+      54 |             .mockImplementation((_callLabel, _ctx, count) =>
+      55 |                 Array.from({ length: count }, (_, idx) => `arg${idx}`));
+      56 |     });
+
+      at ModuleMocker.spyOn (node_modules/jest-mock/build/index.js:731:13)
+      at Object.spyOn (src/js/test/testize-argument-overlay.test.js:53:14)
+
+  ● Testize argument overlay helpers › resolveCallArgumentsForOverlay reports Ptr reference and display name
+
+    Property `inferMethodParamNamesForCall` does not exist in the provided object
+
+      51 |         __$__.Testize.storedActualGraph = {};
+      52 |         inferSpy = jest
+    > 53 |             .spyOn(__$__.Testize, "inferMethodParamNamesForCall")
+         |              ^
+      54 |             .mockImplementation((_callLabel, _ctx, count) =>
+      55 |                 Array.from({ length: count }, (_, idx) => `arg${idx}`));
+      56 |     });
+
+      at ModuleMocker.spyOn (node_modules/jest-mock/build/index.js:731:13)
+      at Object.spyOn (src/js/test/testize-argument-overlay.test.js:53:14)
+
+  ● Testize argument overlay helpers › insertArgumentVariableReferenceNode creates addVariable operation
+
+    Property `inferMethodParamNamesForCall` does not exist in the provided object
+
+      51 |         __$__.Testize.storedActualGraph = {};
+      52 |         inferSpy = jest
+    > 53 |             .spyOn(__$__.Testize, "inferMethodParamNamesForCall")
+         |              ^
+      54 |             .mockImplementation((_callLabel, _ctx, count) =>
+      55 |                 Array.from({ length: count }, (_, idx) => `arg${idx}`));
+      56 |     });
+
+      at ModuleMocker.spyOn (node_modules/jest-mock/build/index.js:731:13)
+      at Object.spyOn (src/js/test/testize-argument-overlay.test.js:53:14)
+
+  ● Testize argument overlay helpers › insertArgumentVariableReferenceNode updates existing variable reference
+
+    Property `inferMethodParamNamesForCall` does not exist in the provided object
+
+      51 |         __$__.Testize.storedActualGraph = {};
+      52 |         inferSpy = jest
+    > 53 |             .spyOn(__$__.Testize, "inferMethodParamNamesForCall")
+         |              ^
+      54 |             .mockImplementation((_callLabel, _ctx, count) =>
+      55 |                 Array.from({ length: count }, (_, idx) => `arg${idx}`));
+      56 |     });
+
+      at ModuleMocker.spyOn (node_modules/jest-mock/build/index.js:731:13)
+      at Object.spyOn (src/js/test/testize-argument-overlay.test.js:53:14)
+
+  ● Testize argument overlay helpers › ensureArgumentReferenceVisualization materializes argument references in graph
+
+    Property `inferMethodParamNamesForCall` does not exist in the provided object
+
+      51 |         __$__.Testize.storedActualGraph = {};
+      52 |         inferSpy = jest
+    > 53 |             .spyOn(__$__.Testize, "inferMethodParamNamesForCall")
+         |              ^
+      54 |             .mockImplementation((_callLabel, _ctx, count) =>
+      55 |                 Array.from({ length: count }, (_, idx) => `arg${idx}`));
+      56 |     });
+
+      at ModuleMocker.spyOn (node_modules/jest-mock/build/index.js:731:13)
+      at Object.spyOn (src/js/test/testize-argument-overlay.test.js:53:14)
+
+PASS src/js/test/testize-fallback-override.test.js
+PASS src/js/test/testize-whole-method-validation.test.js
+  ● Console
+
+    console.log
+      合成結果: []
+
+      at log (src/js/testize.js:1376:25)
+
+    console.log
+      合成結果: [ 'cutTarget() { return null; }' ]
+
+      at log (src/js/testize.js:1376:25)
+
+    console.log
+      合成結果: [ 'cutTarget() { return null; }' ]
+
+      at log (src/js/testize.js:1376:25)
+
+    console.log
+      合成結果: []
+
+      at log (src/js/testize.js:1376:25)
+
+    console.warn
+      [Testize] call/later was not reached in the latest run; its IDs are sent as recorded
+
+      1220 |                     : null;
+      1221 |                 if (!preCallGraphPayload) {
+    > 1222 |                     console.warn(`[Testize] ${callLabel}/${contextID} was not reached in the latest run; its IDs are sent as recorded`);
+           |                             ^
+      1223 |                 }
+      1224 |                 // Recorded IDs are aliased to the latest run's IDs by position before the call; after
+      1225 |                 // the call, an edited position holds a different object.
+
+      at warn (src/js/testize.js:1222:29)
+      at Object._loop3 [as synthesize] (src/js/testize.js:1160:72)
+      at synthesize (src/js/test/testize-whole-method-validation.test.js:329:23)
+      at call (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at Generator.tryCatch (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at Generator._invoke [as next] (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at asyncGeneratorStep (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at asyncGeneratorStep (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at _next (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at src/js/test/testize-whole-method-validation.test.js:2:1
+      at apply (src/js/test/testize-whole-method-validation.test.js:333:6)
+      at apply (src/js/test/testize-whole-method-validation.test.js:327:30)
+      at requestFor (src/js/test/testize-whole-method-validation.test.js:362:23)
+      at call (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at Generator.tryCatch (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at Generator._invoke [as next] (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at asyncGeneratorStep (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at asyncGeneratorStep (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at _next (src/js/test/testize-whole-method-validation.test.js:2:1)
+      at Object.<anonymous> (src/js/test/testize-whole-method-validation.test.js:2:1)
+
+    console.warn
+      合成結果なし
+
+      1360 |             if (!data) {
+      1361 |                 record(false, 'no response');
+    > 1362 |                 console.warn("合成結果なし");
+           |                         ^
+      1363 |                 return;
+      1364 |             }
+      1365 |
+
+      at warn (src/js/testize.js:1362:25)
+
+PASS src/js/test/testize-id-mapping.test.js
+PASS src/js/test/instrumentation.test.js (12.602 s)
+
+Test Suites: 1 failed, 8 passed, 9 total
+Tests:       7 failed, 4 skipped, 269 passed, 280 total
+Snapshots:   0 total
+Time:        12.735 s
+Ran all test suites.

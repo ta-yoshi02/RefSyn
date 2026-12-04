@@ -1,0 +1,15 @@
+PASS tests/testize-id-mapping.test.js
+  synthesis request IDs when a demonstration inserts into existing structure
+    ✓ 1. existing helper-built objects keep their ids and references (empty method) (5 ms)
+    ✓ 2. call-scoped and top-level ids give the same request up to renaming (7 ms)
+    ✓ 3 and 4. after the code is applied, existing objects stay and created objects map to their __temp ids (2 ms)
+    ✓ 3. a stale precondition graph does not tie an existing object to a created one (1 ms)
+  cases that already worked keep working
+    ✓ 6. appending after the tail (empty method and applied code) (4 ms)
+    ✓ 6. the recorded insertAfter of 2026-11-05 (doubly linked, top-level ids) keeps its operations (3 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        0.128 s, estimated 1 s
+Ran all test suites matching /tests\/testize-id-mapping.test.js/i.

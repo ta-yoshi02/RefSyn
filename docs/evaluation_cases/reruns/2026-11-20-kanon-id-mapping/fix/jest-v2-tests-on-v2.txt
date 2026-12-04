@@ -1,0 +1,19 @@
+PASS src/js/test/testize-id-mapping.test.js
+  synthesis request IDs when a demonstration inserts into existing structure
+    ✓ 1. existing helper-built objects keep their ids and references (empty method) (6 ms)
+    ✓ 2. call-scoped and top-level ids give the same request up to renaming (9 ms)
+    ✓ 3 and 4. after the code is applied, existing objects stay and created objects map to their __temp ids (2 ms)
+    ✓ 3. a stale precondition graph does not tie an existing object to a created one (1 ms)
+  cases that already worked keep working
+    ✓ 6. appending after the tail (empty method and applied code) (4 ms)
+    ✓ 6. the recorded insertAfter of 2026-11-05 (doubly linked, top-level ids) keeps its operations (3 ms)
+  the pre-call heap Kanon records for each run
+    ✓ 7. a re-run with the same shape and new ids refreshes the pre-call heap, and the request uses it (2 ms)
+    ✓ 7. a call not reached in the latest run has no pre-call heap, and no stale state rewrites its ids (1 ms)
+    ✓ 7. without any pre-call heap, an old stored precondition is not used in its place (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        0.133 s, estimated 1 s
+Ran all test suites matching /testize-id-mapping/i.

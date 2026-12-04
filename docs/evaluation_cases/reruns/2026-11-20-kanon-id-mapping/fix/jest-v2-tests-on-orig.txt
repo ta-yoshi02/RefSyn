@@ -1,0 +1,255 @@
+FAIL src/js/test/testize-id-mapping.test.js
+  synthesis request IDs when a demonstration inserts into existing structure
+    ✕ 1. existing helper-built objects keep their ids and references (empty method) (6 ms)
+    ✕ 2. call-scoped and top-level ids give the same request up to renaming (6 ms)
+    ✕ 3 and 4. after the code is applied, existing objects stay and created objects map to their __temp ids (2 ms)
+    ✕ 3. a stale precondition graph does not tie an existing object to a created one (1 ms)
+  cases that already worked keep working
+    ✓ 6. appending after the tail (empty method and applied code) (4 ms)
+    ✓ 6. the recorded insertAfter of 2026-11-05 (doubly linked, top-level ids) keeps its operations (3 ms)
+  the pre-call heap Kanon records for each run
+    ✕ 7. a re-run with the same shape and new ids refreshes the pre-call heap, and the request uses it (1 ms)
+    ✕ 7. a call not reached in the latest run has no pre-call heap, and no stale state rewrites its ids (1 ms)
+    ✕ 7. without any pre-call heap, an old stored precondition is not used in its place (1 ms)
+
+  ● synthesis request IDs when a demonstration inserts into existing structure › 1. existing helper-built objects keep their ids and references (empty method)
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Object {}
+    + Object {
+    +   "__temp1": "main-call2-FunctionDeclaration1-new1",
+    + }
+
+      174 |         const payload = buildRequest(twoDemonstrations(CALL_IDS, { applied: false }));
+      175 |         const [m1, m2] = payload.method_calls;
+    > 176 |         expect(m1.idMapping).toEqual({});
+          |                              ^
+      177 |         expect(endpoints(m1.operations)).toEqual([
+      178 |             ['addNode', '__temp1', null, null, 'Node'],
+      179 |             ['addNode', '__temp2', null, null, '800'],
+
+      at Object.toEqual (src/js/test/testize-id-mapping.test.js:176:30)
+
+  ● synthesis request IDs when a demonstration inserts into existing structure › 2. call-scoped and top-level ids give the same request up to renaming
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 7
+    + Received  + 9
+
+    @@ -7,11 +7,13 @@
+            "arguments": Array [
+              800,
+            ],
+            "callLabel": "call3",
+            "contextSensitiveID": "main",
+    -       "idMapping": Object {},
+    +       "idMapping": Object {
+    +         "__temp1": "main-new2",
+    +       },
+            "methodName": "insertBeforeLast",
+            "operations": Array [
+              Object {
+                "editType": "addNode",
+                "id": "__temp1",
+    @@ -33,18 +35,18 @@
+              },
+              Object {
+                "editType": "addEdge",
+                "from": "__temp1",
+                "label": "next",
+    -           "to": "main-new2",
+    +           "to": "__temp1",
+              },
+              Object {
+                "editType": "editEdgeReference",
+                "from": "main-new1",
+                "label": "next",
+                "newTo": "__temp1",
+    -           "oldTo": "main-new2",
+    +           "oldTo": "__temp1",
+              },
+            ],
+            "receiverClassName": "Node",
+            "receiverObject": "main-new1",
+          },
+    @@ -108,11 +110,11 @@
+              "objects": Array [
+                Object {
+                  "className": "Node",
+                  "fields": Object {
+                    "next": Object {
+    -                 "ref": "main-new2",
+    +                 "ref": "__temp1",
+                    },
+                    "val": 5,
+                  },
+                  "id": "main-new1",
+                },
+    @@ -120,11 +122,11 @@
+                  "className": "Node",
+                  "fields": Object {
+                    "next": null,
+                    "val": -13,
+                  },
+    -             "id": "main-new2",
+    +             "id": "__temp1",
+                },
+              ],
+              "values": Object {},
+            },
+            Object {
+    @@ -166,17 +168,17 @@
+                  "className": "Node",
+                  "fields": Object {
+                    "next": null,
+                    "val": -13,
+                  },
+    -             "id": "main-new2",
+    +             "id": "__temp1",
+                },
+                Object {
+                  "className": "Node",
+                  "fields": Object {
+                    "next": Object {
+    -                 "ref": "main-new2",
+    +                 "ref": "__temp1",
+                    },
+                    "val": 800,
+                  },
+                  "id": "__temp1",
+                },
+
+      202 |             const withNew = JSON.stringify(buildRequest(twoDemonstrations(NEW_IDS, { applied })));
+      203 |             const strip = (s) => { const p = JSON.parse(s); p.method_calls.forEach((m) => { delete m.actualGraph; delete m.precondGraph; }); delete p.vis_graph; return p; };
+    > 204 |             expect(strip(withCall)).toEqual(strip(withNew));
+          |                                     ^
+      205 |         }
+      206 |     });
+      207 |
+
+      at Object.toEqual (src/js/test/testize-id-mapping.test.js:204:37)
+
+  ● synthesis request IDs when a demonstration inserts into existing structure › 3 and 4. after the code is applied, existing objects stay and created objects map to their __temp ids
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+        Array [
+          "addEdge",
+          "__temp1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          null,
+          "next",
+        ],
+        Array [
+          "editEdgeReference",
+          "main-call1-FunctionDeclaration1-new1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          "__temp1",
+          "next",
+        ],
+      ]
+
+      213 |         expect(m2.idMapping).toEqual({ __temp3: R2, __temp4: `${R2}-val` });
+      214 |         // 3. the existing tail B is not tied to the new node, so the edits keep their endpoints.
+    > 215 |         expect(endpoints(m1.operations).slice(3)).toEqual([
+          |                                                   ^
+      216 |             ['addEdge', '__temp1', CALL_IDS.B, null, 'next'],
+      217 |             ['editEdgeReference', CALL_IDS.A, CALL_IDS.B, '__temp1', 'next'],
+      218 |         ]);
+
+      at Object.toEqual (src/js/test/testize-id-mapping.test.js:215:51)
+
+  ● synthesis request IDs when a demonstration inserts into existing structure › 3. a stale precondition graph does not tie an existing object to a created one
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+        Array [
+          "addEdge",
+          "__temp1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          null,
+          "next",
+        ],
+        Array [
+          "editEdgeReference",
+          "main-call1-FunctionDeclaration1-new1",
+    -     "main-call2-FunctionDeclaration1-new1",
+    +     "__temp1",
+          "__temp1",
+          "next",
+        ],
+      ]
+
+      238 |         expect(payload.method_calls[0].idMapping).toEqual({ __temp1: R1, __temp2: `${R1}-val` });
+      239 |         // The recorded id of the tail resolves to the tail of the latest pre-call heap, not to R1.
+    > 240 |         expect(endpoints(payload.method_calls[0].operations).slice(3)).toEqual([
+          |                                                                        ^
+      241 |             ['addEdge', '__temp1', CALL_IDS.B, null, 'next'],
+      242 |             ['editEdgeReference', CALL_IDS.A, CALL_IDS.B, '__temp1', 'next'],
+      243 |         ]);
+
+      at Object.toEqual (src/js/test/testize-id-mapping.test.js:240:72)
+
+  ● the pre-call heap Kanon records for each run › 7. a re-run with the same shape and new ids refreshes the pre-call heap, and the request uses it
+
+    TypeError: Cannot read properties of undefined (reading 'call3')
+
+      306 |         heapAtCheckpoint = recorded.pre;
+      307 |         T.checkPrecondGraph([], {}, 'call3', 'main');
+    > 308 |         expect(nodeIds(T.storedPreCallGraph.call3.main)).toContain(CALL_IDS.B);
+          |                                             ^
+      309 |         // Latest run: same shape, new ids, code applied (the method creates R1).
+      310 |         const [latest] = twoDemonstrations(RERUN_IDS, { applied: true });
+      311 |         T.initialize();
+
+      at Object.call3 (src/js/test/testize-id-mapping.test.js:308:45)
+
+  ● the pre-call heap Kanon records for each run › 7. a call not reached in the latest run has no pre-call heap, and no stale state rewrites its ids
+
+    TypeError: Cannot read properties of undefined (reading 'call3')
+
+      342 |         reachInLatestRun(T, second);
+      343 |         T.callParenthesisPos.call3 = { methodName: 'insertBeforeLast' };
+    > 344 |         expect(T.storedPreCallGraph.call3).toBeUndefined();
+          |                                     ^
+      345 |         T.synthesize();
+      346 |         const [m1, m2] = sent.payload.method_calls;
+      347 |         // Nothing shows which objects existed before call3, so nothing is tied and nothing is rewritten.
+
+      at Object.call3 (src/js/test/testize-id-mapping.test.js:344:37)
+
+  ● the pre-call heap Kanon records for each run › 7. without any pre-call heap, an old stored precondition is not used in its place
+
+    TypeError: Cannot read properties of undefined (reading 'call3')
+
+      365 |         T.initialize();
+      366 |         storeDemonstration(T, first);
+    > 367 |         expect(T.storedPreCallGraph.call3).toBeUndefined();
+          |                                     ^
+      368 |         T.synthesize();
+      369 |         const [m] = sent.payload.method_calls;
+      370 |         expect(m.idMapping).toEqual({});
+
+      at Object.call3 (src/js/test/testize-id-mapping.test.js:367:37)
+
+Test Suites: 1 failed, 1 total
+Tests:       7 failed, 2 passed, 9 total
+Snapshots:   0 total
+Time:        0.338 s, estimated 1 s
+Ran all test suites matching /testize-id-mapping/i.
