@@ -1,0 +1,186 @@
+{
+ "found": [
+  {
+   "run": "field-readers",
+   "budget": "a,b",
+   "method": "setAt",
+   "term": "pairHeap(storeAtRef(@fHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), @arg1), @gHeap)",
+   "returnTerm": null,
+   "agree": 132,
+   "cases": 132,
+   "failures": []
+  },
+  {
+   "run": "field-readers",
+   "budget": "a,b",
+   "method": "prepend",
+   "term": "pairHeap(insert(@fHeap, @arg0, @arg0), insert(@gHeap, @arg0, @thisRef))",
+   "returnTerm": "freshRefFromHeap(@nodeHeap)",
+   "agree": 19,
+   "cases": 24,
+   "failures": [
+    "head, length 1, args [0]",
+    "shared, length 2, args [0]",
+    "interior, length 4, args [0]",
+    "head, length 7, args [0]",
+    "shared, length 9, args [0]"
+   ]
+  },
+  {
+   "run": "field-readers",
+   "budget": "a,b",
+   "method": "popBack",
+   "term": "if isNull(head(tail(tail(@gHeap)))) then pairHeap(@fHeap, storeAtRef(@gHeap, head(@gHeap), head(tail(tail(@gHeap))))) else pairHeap(@fHeap, storeAtRef(@gHeap, head(tail(@gHeap)), gOf(@thisRef, @nodeHeap, nil())))",
+   "returnTerm": null,
+   "agree": 6,
+   "cases": 21,
+   "failures": [
+    "head, length 2, args []",
+    "interior, length 2, args []",
+    "shared, length 2, args []",
+    "head, length 6, args []",
+    "interior, length 6, args []"
+   ]
+  },
+  {
+   "run": "previous",
+   "budget": "b",
+   "method": "popBack",
+   "term": "if isNull(head(tail(tail(@gHeap)))) then pairHeap(@fHeap, storeAtRef(@gHeap, head(@gHeap), head(tail(tail(@gHeap))))) else pairHeap(@fHeap, storeAtRef(@gHeap, head(tail(@gHeap)), head(tail(tail(tail(@gHeap))))))",
+   "returnTerm": null,
+   "agree": 6,
+   "cases": 21,
+   "failures": [
+    "head, length 2, args []",
+    "interior, length 2, args []",
+    "shared, length 2, args []",
+    "head, length 6, args []",
+    "interior, length 6, args []"
+   ]
+  },
+  {
+   "run": "field-readers",
+   "budget": "a,b",
+   "method": "popFront",
+   "term": "pairHeap(@fHeap, tail(tail(tail(concat(@gHeap, tail(@gHeap))))))",
+   "returnTerm": "head(@gHeap)",
+   "agree": 1,
+   "cases": 21,
+   "failures": [
+    "head, length 2, args []",
+    "interior, length 2, args []",
+    "shared, length 2, args []",
+    "head, length 3, args []",
+    "interior, length 3, args []"
+   ]
+  },
+  {
+   "run": "field-readers",
+   "budget": "a,b",
+   "method": "concat",
+   "term": "pairHeap(@fHeap, tail(storeAtRef(cons(@thisRef, @gHeap), @arg0, @arg0)))",
+   "returnTerm": null,
+   "agree": 72,
+   "cases": 72,
+   "failures": []
+  }
+ ],
+ "witnesses": [
+  {
+   "method": "setAt",
+   "label": "general",
+   "term": "pairHeap(storeAtRef(@fHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), @arg1), @gHeap)",
+   "returnTerm": null,
+   "agree": 132,
+   "cases": 132,
+   "failures": []
+  },
+  {
+   "method": "prepend",
+   "label": "general",
+   "term": "pairHeap(insert(@fHeap, length(@fHeap), @arg0), insert(@gHeap, length(@gHeap), @thisRef))",
+   "returnTerm": "freshRefFromHeap(@nodeHeap)",
+   "agree": 24,
+   "cases": 24,
+   "failures": []
+  },
+  {
+   "method": "insert",
+   "label": "general",
+   "term": "pairHeap(insert(@fHeap, length(@fHeap), @arg1), insert(storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), freshRefFromHeap(@nodeHeap)), length(@gHeap), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(@arg0))))",
+   "returnTerm": null,
+   "agree": 132,
+   "cases": 132,
+   "failures": []
+  },
+  {
+   "method": "append",
+   "label": "general",
+   "term": "if isNull(gOf(@thisRef, @nodeHeap, @gHeap)) then pairHeap(insert(@fHeap, length(@fHeap), @arg0), insert(storeAtRef(@gHeap, @thisRef, freshRefFromHeap(@nodeHeap)), length(@gHeap), gOf(@thisRef, @nodeHeap, @gHeap))) else append-fixed-env-pair(gOf(@thisRef, @nodeHeap, @gHeap), @nodeHeap, @fHeap, @gHeap, @arg0)",
+   "returnTerm": null,
+   "agree": 24,
+   "cases": 24,
+   "failures": []
+  },
+  {
+   "method": "append",
+   "label": "closed-heap (expected to fail on some inputs)",
+   "term": "pairHeap(insert(@fHeap, length(@fHeap), @arg0), insert(storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, dec(length(@nodeHeap))), freshRefFromHeap(@nodeHeap)), length(@gHeap), nthNextRef(@thisRef, @nodeHeap, @gHeap, length(@nodeHeap))))",
+   "returnTerm": null,
+   "agree": 8,
+   "cases": 24,
+   "failures": [
+    "interior, length 1, args [301]",
+    "shared, length 1, args [302]",
+    "interior, length 2, args [304]",
+    "shared, length 2, args [0]",
+    "interior, length 3, args [307]"
+   ]
+  },
+  {
+   "method": "popBack",
+   "label": "general",
+   "term": "if isNull(gOf(gOf(@thisRef, @nodeHeap, @gHeap), @nodeHeap, @gHeap)) then pairHeap(@fHeap, storeAtRef(@gHeap, @thisRef, gOf(gOf(@thisRef, @nodeHeap, @gHeap), @nodeHeap, @gHeap))) else popBack-fixed-env-pair(gOf(@thisRef, @nodeHeap, @gHeap), @nodeHeap, @fHeap, @gHeap)",
+   "returnTerm": null,
+   "agree": 21,
+   "cases": 21,
+   "failures": []
+  },
+  {
+   "method": "popFront",
+   "label": "general",
+   "term": "pairHeap(@fHeap, storeAtRef(@gHeap, @thisRef, nthNextRef(@thisRef, @nodeHeap, @gHeap, length(@nodeHeap))))",
+   "returnTerm": "gOf(@thisRef, @nodeHeap, @gHeap)",
+   "agree": 21,
+   "cases": 21,
+   "failures": []
+  },
+  {
+   "method": "removeAfter",
+   "label": "general",
+   "term": "pairHeap(@fHeap, storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(@arg0)))))",
+   "returnTerm": null,
+   "agree": 87,
+   "cases": 87,
+   "failures": []
+  },
+  {
+   "method": "concat",
+   "label": "general",
+   "term": "if isNull(gOf(@thisRef, @nodeHeap, @gHeap)) then pairHeap(@fHeap, storeAtRef(@gHeap, @thisRef, @arg0)) else concat-env-pair(gOf(@thisRef, @nodeHeap, @gHeap), @nodeHeap, @fHeap, @gHeap, @arg0)",
+   "returnTerm": null,
+   "agree": 72,
+   "cases": 72,
+   "failures": []
+  },
+  {
+   "method": "swapAfter",
+   "label": "general",
+   "term": "pairHeap(@fHeap, storeAtRef(storeAtRef(storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(@arg0)))), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(@arg0)), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(inc(@arg0))))), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(@arg0))), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(@arg0))))",
+   "returnTerm": null,
+   "agree": 87,
+   "cases": 87,
+   "failures": []
+  }
+ ]
+}
