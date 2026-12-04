@@ -1,0 +1,524 @@
+{
+ "a/W/setAt": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 2001.4,
+  "min_ms": 2000.8,
+  "max_ms": 2001.6,
+  "median_wall_ms": 2045.8,
+  "terms": [
+   "setAt-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "setAt-fixed-env-pair: timeout"
+  ],
+  "load1_range": [
+   2.37,
+   5.5
+  ]
+ },
+ "a/W/append": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 2001.5,
+  "min_ms": 2000.8,
+  "max_ms": 2001.9,
+  "median_wall_ms": 2045.0,
+  "terms": [
+   "append-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "append-fixed-env-pair: timeout"
+  ],
+  "load1_range": [
+   2.34,
+   5.38
+  ]
+ },
+ "a/W/prepend": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 261.4,
+  "min_ms": 245.1,
+  "max_ms": 452.8,
+  "median_wall_ms": 301.8,
+  "terms": [
+   "prepend-fixed-env-pair: pairHeap(insert(@fHeap, @arg0, @arg0), insert(@gHeap, @arg0, @thisRef)) ; prepend-fixed-returnRef: freshRefFromHeap(@nodeHeap)"
+  ],
+  "statuses": [
+   "prepend-fixed-env-pair: success ; prepend-fixed-returnRef: success"
+  ],
+  "load1_range": [
+   2.34,
+   5.38
+  ]
+ },
+ "a/W/insert": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 2001.3,
+  "min_ms": 2000.9,
+  "max_ms": 2005.7,
+  "median_wall_ms": 2046.3,
+  "terms": [
+   "insert-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "insert-fixed-env-pair: timeout"
+  ],
+  "load1_range": [
+   2.34,
+   5.38
+  ]
+ },
+ "a/W/popBack": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 2001.3,
+  "min_ms": 2001.0,
+  "max_ms": 2005.2,
+  "median_wall_ms": 2045.9,
+  "terms": [
+   "popBack-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "popBack-fixed-env-pair: timeout"
+  ],
+  "load1_range": [
+   2.4,
+   5.19
+  ]
+ },
+ "a/WR/setAt": {
+  "trials": 10,
+  "success": 1,
+  "median_ms": 4001.1,
+  "min_ms": 3794.6,
+  "max_ms": 4006.7,
+  "median_wall_ms": 4052.6,
+  "terms": [
+   "setAt-fixed-env-pair: None",
+   "setAt-fixed-env-pair: pairHeap(storeAtRef(@fHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), @arg1), @gHeap)"
+  ],
+  "statuses": [
+   "setAt-fixed-env-pair: success/success",
+   "setAt-fixed-env-pair: timeout/timeout"
+  ],
+  "load1_range": [
+   2.4,
+   5.19
+  ]
+ },
+ "a/WR/append": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 4001.6,
+  "min_ms": 4000.9,
+  "max_ms": 4005.6,
+  "median_wall_ms": 4049.0,
+  "terms": [
+   "append-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "append-fixed-env-pair: timeout/timeout"
+  ],
+  "load1_range": [
+   2.52,
+   5.09
+  ]
+ },
+ "a/WR/prepend": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 481.3,
+  "min_ms": 433.3,
+  "max_ms": 554.5,
+  "median_wall_ms": 526.2,
+  "terms": [
+   "prepend-fixed-env-pair: pairHeap(insert(@fHeap, @arg0, @arg0), insert(@gHeap, @arg0, @thisRef)) ; prepend-fixed-returnRef: freshRefFromHeap(@nodeHeap)"
+  ],
+  "statuses": [
+   "prepend-fixed-env-pair: success/success ; prepend-fixed-returnRef: success/success"
+  ],
+  "load1_range": [
+   2.48,
+   5.16
+  ]
+ },
+ "a/WR/insert": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 4001.5,
+  "min_ms": 4000.7,
+  "max_ms": 4011.6,
+  "median_wall_ms": 4050.4,
+  "terms": [
+   "insert-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "insert-fixed-env-pair: timeout/timeout"
+  ],
+  "load1_range": [
+   2.48,
+   5.16
+  ]
+ },
+ "a/WR/popBack": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 2001.4,
+  "min_ms": 2000.7,
+  "max_ms": 2005.3,
+  "median_wall_ms": 2046.0,
+  "terms": [
+   "popBack-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "popBack-fixed-env-pair: timeout"
+  ],
+  "load1_range": [
+   2.44,
+   4.99
+  ]
+ },
+ "a/MOLD/setAt": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 14.7,
+  "min_ms": 13.4,
+  "max_ms": 27.5,
+  "median_wall_ms": 132.6,
+  "terms": [
+   "setAt_h0: nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a) ; setAt_h1: @b"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.37,
+   4.99
+  ]
+ },
+ "a/MOLD/append": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 245.6,
+  "min_ms": 224.0,
+  "max_ms": 286.3,
+  "median_wall_ms": 353.1,
+  "terms": [
+   "append_h0: @x ; append_h1: if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.37,
+   4.99
+  ]
+ },
+ "a/MOLD/prepend": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 4.6,
+  "min_ms": 4.4,
+  "max_ms": 5.5,
+  "median_wall_ms": 106.2,
+  "terms": [
+   "prepend_h0: @x ; prepend_h1: @thisRef"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.37,
+   4.99
+  ]
+ },
+ "a/MOLD/insert": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 28.6,
+  "min_ms": 24.0,
+  "max_ms": 33.1,
+  "median_wall_ms": 146.3,
+  "terms": [
+   "insert_h0: @arg ; insert_h1: nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i)) ; insert_h2: nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.37,
+   4.99
+  ]
+ },
+ "a/MOLD/popBack": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 19.9,
+  "min_ms": 18.4,
+  "max_ms": 43.4,
+  "median_wall_ms": 131.4,
+  "terms": [
+   "popBack_h0: if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.37,
+   4.99
+  ]
+ },
+ "b/W/setAt": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 2584.2,
+  "min_ms": 1925.5,
+  "max_ms": 3009.1,
+  "median_wall_ms": 2628.1,
+  "terms": [
+   "setAt-fixed-env-pair: pairHeap(storeAtRef(@fHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), @arg1), @gHeap)"
+  ],
+  "statuses": [
+   "setAt-fixed-env-pair: success"
+  ],
+  "load1_range": [
+   2.44,
+   4.99
+  ]
+ },
+ "b/W/append": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 15002.2,
+  "min_ms": 15001.0,
+  "max_ms": 15006.4,
+  "median_wall_ms": 15056.0,
+  "terms": [
+   "append-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "append-fixed-env-pair: timeout"
+  ],
+  "load1_range": [
+   2.41,
+   6.19
+  ]
+ },
+ "b/W/prepend": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 252.1,
+  "min_ms": 237.8,
+  "max_ms": 273.6,
+  "median_wall_ms": 293.2,
+  "terms": [
+   "prepend-fixed-env-pair: pairHeap(insert(@fHeap, @arg0, @arg0), insert(@gHeap, @arg0, @thisRef)) ; prepend-fixed-returnRef: freshRefFromHeap(@nodeHeap)"
+  ],
+  "statuses": [
+   "prepend-fixed-env-pair: success ; prepend-fixed-returnRef: success"
+  ],
+  "load1_range": [
+   2.25,
+   5.48
+  ]
+ },
+ "b/W/insert": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 15001.5,
+  "min_ms": 15001.2,
+  "max_ms": 15017.9,
+  "median_wall_ms": 15055.5,
+  "terms": [
+   "insert-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "insert-fixed-env-pair: timeout"
+  ],
+  "load1_range": [
+   2.25,
+   5.48
+  ]
+ },
+ "b/W/popBack": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 3981.4,
+  "min_ms": 3757.1,
+  "max_ms": 4959.7,
+  "median_wall_ms": 4034.9,
+  "terms": [
+   "popBack-fixed-env-pair: if isNull(head(tail(tail(@gHeap)))) then pairHeap(@fHeap, storeAtRef(@gHeap, head(@gHeap), head(tail(tail(@gHeap))))) else pairHeap(@fHeap, storeAtRef(@gHeap, head(tail(@gHeap)), head(tail(tail(tail(@gHeap))))))"
+  ],
+  "statuses": [
+   "popBack-fixed-env-pair: success"
+  ],
+  "load1_range": [
+   2.21,
+   4.87
+  ]
+ },
+ "b/WR/setAt": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 5343.5,
+  "min_ms": 4552.9,
+  "max_ms": 6616.0,
+  "median_wall_ms": 5392.3,
+  "terms": [
+   "setAt-fixed-env-pair: pairHeap(storeAtRef(@fHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), @arg1), @gHeap)"
+  ],
+  "statuses": [
+   "setAt-fixed-env-pair: success/success"
+  ],
+  "load1_range": [
+   2.21,
+   4.64
+  ]
+ },
+ "b/WR/append": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 30004.0,
+  "min_ms": 30001.9,
+  "max_ms": 30009.3,
+  "median_wall_ms": 30057.3,
+  "terms": [
+   "append-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "append-fixed-env-pair: timeout/timeout"
+  ],
+  "load1_range": [
+   2.83,
+   4.57
+  ]
+ },
+ "b/WR/prepend": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 456.6,
+  "min_ms": 406.8,
+  "max_ms": 727.9,
+  "median_wall_ms": 497.9,
+  "terms": [
+   "prepend-fixed-env-pair: pairHeap(insert(@fHeap, @arg0, @arg0), insert(@gHeap, @arg0, @thisRef)) ; prepend-fixed-returnRef: freshRefFromHeap(@nodeHeap)"
+  ],
+  "statuses": [
+   "prepend-fixed-env-pair: success/success ; prepend-fixed-returnRef: success/success"
+  ],
+  "load1_range": [
+   2.7,
+   7.93
+  ]
+ },
+ "b/WR/insert": {
+  "trials": 10,
+  "success": 0,
+  "median_ms": 30001.7,
+  "min_ms": 30001.0,
+  "max_ms": 30024.3,
+  "median_wall_ms": 30063.8,
+  "terms": [
+   "insert-fixed-env-pair: None"
+  ],
+  "statuses": [
+   "insert-fixed-env-pair: timeout/timeout"
+  ],
+  "load1_range": [
+   2.95,
+   7.93
+  ]
+ },
+ "b/WR/popBack": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 4247.5,
+  "min_ms": 3903.2,
+  "max_ms": 4916.2,
+  "median_wall_ms": 4310.0,
+  "terms": [
+   "popBack-fixed-env-pair: if isNull(head(tail(tail(@gHeap)))) then pairHeap(@fHeap, storeAtRef(@gHeap, head(@gHeap), head(tail(tail(@gHeap))))) else pairHeap(@fHeap, storeAtRef(@gHeap, head(tail(@gHeap)), head(tail(tail(tail(@gHeap))))))"
+  ],
+  "statuses": [
+   "popBack-fixed-env-pair: success"
+  ],
+  "load1_range": [
+   2.65,
+   5.72
+  ]
+ },
+ "b/MOLD/setAt": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 14.0,
+  "min_ms": 13.6,
+  "max_ms": 16.3,
+  "median_wall_ms": 121.6,
+  "terms": [
+   "setAt_h0: nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a) ; setAt_h1: @b"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.44,
+   4.62
+  ]
+ },
+ "b/MOLD/append": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 242.2,
+  "min_ms": 224.8,
+  "max_ms": 267.4,
+  "median_wall_ms": 351.2,
+  "terms": [
+   "append_h0: @x ; append_h1: if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.44,
+   4.62
+  ]
+ },
+ "b/MOLD/prepend": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 4.7,
+  "min_ms": 4.4,
+  "max_ms": 4.9,
+  "median_wall_ms": 105.0,
+  "terms": [
+   "prepend_h0: @x ; prepend_h1: @thisRef"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.44,
+   4.62
+  ]
+ },
+ "b/MOLD/insert": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 26.7,
+  "min_ms": 24.3,
+  "max_ms": 30.8,
+  "median_wall_ms": 138.6,
+  "terms": [
+   "insert_h0: @arg ; insert_h1: nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i)) ; insert_h2: nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.44,
+   4.62
+  ]
+ },
+ "b/MOLD/popBack": {
+  "trials": 10,
+  "success": 10,
+  "median_ms": 19.0,
+  "min_ms": 18.2,
+  "max_ms": 25.2,
+  "median_wall_ms": 122.3,
+  "terms": [
+   "popBack_h0: if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+  ],
+  "statuses": [],
+  "load1_range": [
+   2.44,
+   4.62
+  ]
+ }
+}
