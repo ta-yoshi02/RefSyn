@@ -1,0 +1,74 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 4,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "dllPushBack_h0",
+   "expected": [
+    300,
+    301,
+    302,
+    303
+   ]
+  },
+  {
+   "helper": "dllPushBack_h1",
+   "expected": [
+    {
+     "ref": "main-call1-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call4-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call9-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call17-FunctionDeclaration1-new1"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"DNode\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(300))), Constant(Number(Number(301))), Constant(Number(Number(302))), Constant(Number(Number(303)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"DNode\"), examples: [Object(\"main-call1-FunctionDeclaration1-new1\"), Object(\"main-call4-FunctionDeclaration1-new1\"), Object(\"main-call9-FunctionDeclaration1-new1\"), Object(\"main-call17-FunctionDeclaration1-new1\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 0, field: \"prev\", to: 2 })\nWrite(Write { from: 2, field: \"next\", to: 0 })",
+ "hole_information": {
+  "dllPushBack_h0": [
+   "Number(Number(300))",
+   "Number(Number(301))",
+   "Number(Number(302))",
+   "Number(Number(303))"
+  ],
+  "dllPushBack_h1": [
+   "object main-call1-FunctionDeclaration1-new1",
+   "object main-call4-FunctionDeclaration1-new1",
+   "object main-call9-FunctionDeclaration1-new1",
+   "object main-call17-FunctionDeclaration1-new1"
+  ]
+ },
+ "code": [
+  "dllPushBack_h0(x, created0) { return x; }",
+  "dllPushBack_h1(x, created0, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0) => (((__refsynSelf).next === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: dllPushBack_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2); })((__refsynSelf).next, x, __refsynSelf, x)); return __refsynRec(this, x, created0, hole0); }"
+ ],
+ "composed_method_code": "dllPushBack(x) {\n    const created0 = new DNode();\n    const hole0 = this.dllPushBack_h0(x, created0);\n    const hole1 = this.dllPushBack_h1(x, created0, hole0);\n    created0.val = hole0;\n    created0.prev = hole1;\n    hole1.next = created0;\n}",
+ "individual_codes": [
+  "dllPushBack_h0: dllPushBack_h0(x, created0) { return x; }",
+  "dllPushBack_h1: dllPushBack_h1(x, created0, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0) => (((__refsynSelf).next === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: dllPushBack_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2); })((__refsynSelf).next, x, __refsynSelf, x)); return __refsynRec(this, x, created0, hole0); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllPushBack_1795098586_207359000_p499_0.json",
+ "escher_results": [
+  {
+   "name": "dllPushBack_h0",
+   "success": true,
+   "rendered": "dllPushBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "dllPushBack_h1",
+   "success": true,
+   "rendered": "dllPushBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)",
+   "error": null
+  }
+ ]
+}

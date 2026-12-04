@@ -1,0 +1,91 @@
+{
+ "pinned": {
+  "run_payload_unchanged": true,
+  "server_unchanged_after_kanon": true,
+  "adapter_unchanged": true,
+  "escher_dist_all_files_unchanged": true
+ },
+ "tasks": {
+  "dllPushBack": {
+   "kanon_calls": 4,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "arguments_same_as_generated": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 4,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_D": true,
+   "evaluation": {
+    "cases": 96,
+    "match": 96,
+    "mismatch_cases": []
+   }
+  },
+  "addLeftmost": {
+   "kanon_calls": 4,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "arguments_same_as_generated": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 4,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_D": true,
+   "evaluation": {
+    "cases": 591,
+    "match": 591,
+    "mismatch_cases": []
+   }
+  },
+  "addRightmost": {
+   "kanon_calls": 4,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "arguments_same_as_generated": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 4,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_D": true,
+   "evaluation": {
+    "cases": 549,
+    "match": 549,
+    "mismatch_cases": []
+   }
+  }
+ }
+}

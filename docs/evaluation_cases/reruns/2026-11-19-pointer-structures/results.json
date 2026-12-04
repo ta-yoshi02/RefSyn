@@ -1,0 +1,867 @@
+{
+ "pinned": {
+  "run_payload_unchanged": true,
+  "adapter_unchanged": true,
+  "escher_dist_all_files_unchanged": true
+ },
+ "runs": {
+  "O-dllPushBack": {
+   "distinct_codes": 1,
+   "runs": [
+    {
+     "rep": 1,
+     "seconds": 2.04,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "dllPushBack_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "dllPushBack_h1",
+       "success": true,
+       "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 96,
+      "match": 96,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 2,
+     "seconds": 2.013,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "dllPushBack_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "dllPushBack_h1",
+       "success": true,
+       "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 96,
+      "match": 96,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 3,
+     "seconds": 2.058,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "dllPushBack_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "dllPushBack_h1",
+       "success": true,
+       "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 96,
+      "match": 96,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    }
+   ]
+  },
+  "O-addLeftmost": {
+   "distinct_codes": 1,
+   "runs": [
+    {
+     "rep": 1,
+     "seconds": 1.315,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addLeftmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addLeftmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasRight(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 591,
+      "match": 327,
+      "mismatch": 24,
+      "exception": 240,
+      "timeout": 0,
+      "mismatch_cases": [
+       "tree 0, node 1, inner, base",
+       "tree 0, node 1, inner, shared",
+       "tree 0, node 1, inner, aliased",
+       "tree 1, node 10, inner, base",
+       "tree 1, node 10, inner, shared",
+       "tree 1, node 10, inner, aliased",
+       "tree 1, node 13, inner, base",
+       "tree 1, node 13, inner, shared",
+       "tree 1, node 13, inner, aliased",
+       "tree 2, node 1, inner, base",
+       "tree 2, node 1, inner, shared",
+       "tree 2, node 1, inner, aliased",
+       "tree 2, node 10, inner, base",
+       "tree 2, node 10, inner, shared",
+       "tree 2, node 10, inner, aliased",
+       "tree 3, node 21, inner, base",
+       "tree 3, node 21, inner, shared",
+       "tree 3, node 21, inner, aliased",
+       "tree 4, node 1, inner, base",
+       "tree 4, node 1, inner, shared",
+       "tree 4, node 1, inner, aliased",
+       "tree 4, node 0, root, base",
+       "tree 4, node 0, root, shared",
+       "tree 4, node 0, root, aliased",
+       "tree 5, node 1, inner, base",
+       "tree 5, node 1, inner, shared",
+       "tree 5, node 1, inner, aliased",
+       "tree 5, node 0, root, base",
+       "tree 5, node 0, root, shared",
+       "tree 5, node 0, root, aliased",
+       "tree 5, node 19, inner, base",
+       "tree 5, node 19, inner, shared",
+       "tree 5, node 19, inner, aliased",
+       "tree 6, node 0, root, base",
+       "tree 6, node 0, root, shared",
+       "tree 6, node 0, root, aliased",
+       "tree 7, node 2, inner, base",
+       "tree 7, node 2, inner, shared",
+       "tree 7, node 2, inner, aliased",
+       "tree 7, node 1, inner, base",
+       "tree 7, node 1, inner, shared",
+       "tree 7, node 1, inner, aliased",
+       "tree 7, node 3, inner, base",
+       "tree 7, node 3, inner, shared",
+       "tree 7, node 3, inner, aliased",
+       "tree 8, node 1, inner, base",
+       "tree 8, node 1, inner, shared",
+       "tree 8, node 1, inner, aliased",
+       "tree 9, node 16, inner, base",
+       "tree 9, node 16, inner, shared"
+      ]
+     }
+    },
+    {
+     "rep": 2,
+     "seconds": 1.314,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addLeftmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addLeftmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasRight(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 591,
+      "match": 327,
+      "mismatch": 24,
+      "exception": 240,
+      "timeout": 0,
+      "mismatch_cases": [
+       "tree 0, node 1, inner, base",
+       "tree 0, node 1, inner, shared",
+       "tree 0, node 1, inner, aliased",
+       "tree 1, node 10, inner, base",
+       "tree 1, node 10, inner, shared",
+       "tree 1, node 10, inner, aliased",
+       "tree 1, node 13, inner, base",
+       "tree 1, node 13, inner, shared",
+       "tree 1, node 13, inner, aliased",
+       "tree 2, node 1, inner, base",
+       "tree 2, node 1, inner, shared",
+       "tree 2, node 1, inner, aliased",
+       "tree 2, node 10, inner, base",
+       "tree 2, node 10, inner, shared",
+       "tree 2, node 10, inner, aliased",
+       "tree 3, node 21, inner, base",
+       "tree 3, node 21, inner, shared",
+       "tree 3, node 21, inner, aliased",
+       "tree 4, node 1, inner, base",
+       "tree 4, node 1, inner, shared",
+       "tree 4, node 1, inner, aliased",
+       "tree 4, node 0, root, base",
+       "tree 4, node 0, root, shared",
+       "tree 4, node 0, root, aliased",
+       "tree 5, node 1, inner, base",
+       "tree 5, node 1, inner, shared",
+       "tree 5, node 1, inner, aliased",
+       "tree 5, node 0, root, base",
+       "tree 5, node 0, root, shared",
+       "tree 5, node 0, root, aliased",
+       "tree 5, node 19, inner, base",
+       "tree 5, node 19, inner, shared",
+       "tree 5, node 19, inner, aliased",
+       "tree 6, node 0, root, base",
+       "tree 6, node 0, root, shared",
+       "tree 6, node 0, root, aliased",
+       "tree 7, node 2, inner, base",
+       "tree 7, node 2, inner, shared",
+       "tree 7, node 2, inner, aliased",
+       "tree 7, node 1, inner, base",
+       "tree 7, node 1, inner, shared",
+       "tree 7, node 1, inner, aliased",
+       "tree 7, node 3, inner, base",
+       "tree 7, node 3, inner, shared",
+       "tree 7, node 3, inner, aliased",
+       "tree 8, node 1, inner, base",
+       "tree 8, node 1, inner, shared",
+       "tree 8, node 1, inner, aliased",
+       "tree 9, node 16, inner, base",
+       "tree 9, node 16, inner, shared"
+      ]
+     }
+    },
+    {
+     "rep": 3,
+     "seconds": 1.311,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addLeftmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addLeftmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasRight(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 591,
+      "match": 327,
+      "mismatch": 24,
+      "exception": 240,
+      "timeout": 0,
+      "mismatch_cases": [
+       "tree 0, node 1, inner, base",
+       "tree 0, node 1, inner, shared",
+       "tree 0, node 1, inner, aliased",
+       "tree 1, node 10, inner, base",
+       "tree 1, node 10, inner, shared",
+       "tree 1, node 10, inner, aliased",
+       "tree 1, node 13, inner, base",
+       "tree 1, node 13, inner, shared",
+       "tree 1, node 13, inner, aliased",
+       "tree 2, node 1, inner, base",
+       "tree 2, node 1, inner, shared",
+       "tree 2, node 1, inner, aliased",
+       "tree 2, node 10, inner, base",
+       "tree 2, node 10, inner, shared",
+       "tree 2, node 10, inner, aliased",
+       "tree 3, node 21, inner, base",
+       "tree 3, node 21, inner, shared",
+       "tree 3, node 21, inner, aliased",
+       "tree 4, node 1, inner, base",
+       "tree 4, node 1, inner, shared",
+       "tree 4, node 1, inner, aliased",
+       "tree 4, node 0, root, base",
+       "tree 4, node 0, root, shared",
+       "tree 4, node 0, root, aliased",
+       "tree 5, node 1, inner, base",
+       "tree 5, node 1, inner, shared",
+       "tree 5, node 1, inner, aliased",
+       "tree 5, node 0, root, base",
+       "tree 5, node 0, root, shared",
+       "tree 5, node 0, root, aliased",
+       "tree 5, node 19, inner, base",
+       "tree 5, node 19, inner, shared",
+       "tree 5, node 19, inner, aliased",
+       "tree 6, node 0, root, base",
+       "tree 6, node 0, root, shared",
+       "tree 6, node 0, root, aliased",
+       "tree 7, node 2, inner, base",
+       "tree 7, node 2, inner, shared",
+       "tree 7, node 2, inner, aliased",
+       "tree 7, node 1, inner, base",
+       "tree 7, node 1, inner, shared",
+       "tree 7, node 1, inner, aliased",
+       "tree 7, node 3, inner, base",
+       "tree 7, node 3, inner, shared",
+       "tree 7, node 3, inner, aliased",
+       "tree 8, node 1, inner, base",
+       "tree 8, node 1, inner, shared",
+       "tree 8, node 1, inner, aliased",
+       "tree 9, node 16, inner, base",
+       "tree 9, node 16, inner, shared"
+      ]
+     }
+    }
+   ]
+  },
+  "O-addRightmost": {
+   "distinct_codes": 1,
+   "runs": [
+    {
+     "rep": 1,
+     "seconds": 1.513,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addRightmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addRightmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasLeft(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(zero())))",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 549,
+      "match": 231,
+      "mismatch": 99,
+      "exception": 219,
+      "timeout": 0,
+      "mismatch_cases": [
+       "tree 0, node 11, inner, base",
+       "tree 0, node 11, inner, shared",
+       "tree 0, node 11, inner, aliased",
+       "tree 0, node 23, inner, base",
+       "tree 0, node 23, inner, shared",
+       "tree 0, node 23, inner, aliased",
+       "tree 1, node 8, inner, base",
+       "tree 1, node 8, inner, shared",
+       "tree 1, node 8, inner, aliased",
+       "tree 1, node 5, inner, base",
+       "tree 1, node 5, inner, shared",
+       "tree 1, node 5, inner, aliased",
+       "tree 1, node 26, inner, base",
+       "tree 1, node 26, inner, shared",
+       "tree 1, node 26, inner, aliased",
+       "tree 1, node 3, inner, base",
+       "tree 1, node 3, inner, shared",
+       "tree 1, node 3, inner, aliased",
+       "tree 2, node 1, inner, base",
+       "tree 2, node 1, inner, shared",
+       "tree 2, node 1, inner, aliased",
+       "tree 2, node 11, inner, base",
+       "tree 2, node 11, inner, shared",
+       "tree 2, node 11, inner, aliased",
+       "tree 2, node 13, inner, base",
+       "tree 2, node 13, inner, shared",
+       "tree 2, node 13, inner, aliased",
+       "tree 2, node 26, inner, base",
+       "tree 2, node 26, inner, shared",
+       "tree 2, node 26, inner, aliased",
+       "tree 2, node 23, inner, base",
+       "tree 2, node 23, inner, shared",
+       "tree 2, node 23, inner, aliased",
+       "tree 3, node 0, root, base",
+       "tree 3, node 0, root, shared",
+       "tree 3, node 0, root, aliased",
+       "tree 3, node 2, inner, base",
+       "tree 3, node 2, inner, shared",
+       "tree 3, node 2, inner, aliased",
+       "tree 3, node 1, inner, base",
+       "tree 3, node 1, inner, shared",
+       "tree 3, node 1, inner, aliased",
+       "tree 4, node 2, inner, base",
+       "tree 4, node 2, inner, shared",
+       "tree 4, node 2, inner, aliased",
+       "tree 4, node 1, inner, base",
+       "tree 4, node 1, inner, shared",
+       "tree 4, node 1, inner, aliased",
+       "tree 4, node 0, root, base",
+       "tree 4, node 0, root, shared"
+      ]
+     }
+    },
+    {
+     "rep": 2,
+     "seconds": 1.513,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addRightmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addRightmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasLeft(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(zero())))",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 549,
+      "match": 231,
+      "mismatch": 99,
+      "exception": 219,
+      "timeout": 0,
+      "mismatch_cases": [
+       "tree 0, node 11, inner, base",
+       "tree 0, node 11, inner, shared",
+       "tree 0, node 11, inner, aliased",
+       "tree 0, node 23, inner, base",
+       "tree 0, node 23, inner, shared",
+       "tree 0, node 23, inner, aliased",
+       "tree 1, node 8, inner, base",
+       "tree 1, node 8, inner, shared",
+       "tree 1, node 8, inner, aliased",
+       "tree 1, node 5, inner, base",
+       "tree 1, node 5, inner, shared",
+       "tree 1, node 5, inner, aliased",
+       "tree 1, node 26, inner, base",
+       "tree 1, node 26, inner, shared",
+       "tree 1, node 26, inner, aliased",
+       "tree 1, node 3, inner, base",
+       "tree 1, node 3, inner, shared",
+       "tree 1, node 3, inner, aliased",
+       "tree 2, node 1, inner, base",
+       "tree 2, node 1, inner, shared",
+       "tree 2, node 1, inner, aliased",
+       "tree 2, node 11, inner, base",
+       "tree 2, node 11, inner, shared",
+       "tree 2, node 11, inner, aliased",
+       "tree 2, node 13, inner, base",
+       "tree 2, node 13, inner, shared",
+       "tree 2, node 13, inner, aliased",
+       "tree 2, node 26, inner, base",
+       "tree 2, node 26, inner, shared",
+       "tree 2, node 26, inner, aliased",
+       "tree 2, node 23, inner, base",
+       "tree 2, node 23, inner, shared",
+       "tree 2, node 23, inner, aliased",
+       "tree 3, node 0, root, base",
+       "tree 3, node 0, root, shared",
+       "tree 3, node 0, root, aliased",
+       "tree 3, node 2, inner, base",
+       "tree 3, node 2, inner, shared",
+       "tree 3, node 2, inner, aliased",
+       "tree 3, node 1, inner, base",
+       "tree 3, node 1, inner, shared",
+       "tree 3, node 1, inner, aliased",
+       "tree 4, node 2, inner, base",
+       "tree 4, node 2, inner, shared",
+       "tree 4, node 2, inner, aliased",
+       "tree 4, node 1, inner, base",
+       "tree 4, node 1, inner, shared",
+       "tree 4, node 1, inner, aliased",
+       "tree 4, node 0, root, base",
+       "tree 4, node 0, root, shared"
+      ]
+     }
+    },
+    {
+     "rep": 3,
+     "seconds": 1.507,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addRightmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addRightmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasLeft(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(zero())))",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 549,
+      "match": 231,
+      "mismatch": 99,
+      "exception": 219,
+      "timeout": 0,
+      "mismatch_cases": [
+       "tree 0, node 11, inner, base",
+       "tree 0, node 11, inner, shared",
+       "tree 0, node 11, inner, aliased",
+       "tree 0, node 23, inner, base",
+       "tree 0, node 23, inner, shared",
+       "tree 0, node 23, inner, aliased",
+       "tree 1, node 8, inner, base",
+       "tree 1, node 8, inner, shared",
+       "tree 1, node 8, inner, aliased",
+       "tree 1, node 5, inner, base",
+       "tree 1, node 5, inner, shared",
+       "tree 1, node 5, inner, aliased",
+       "tree 1, node 26, inner, base",
+       "tree 1, node 26, inner, shared",
+       "tree 1, node 26, inner, aliased",
+       "tree 1, node 3, inner, base",
+       "tree 1, node 3, inner, shared",
+       "tree 1, node 3, inner, aliased",
+       "tree 2, node 1, inner, base",
+       "tree 2, node 1, inner, shared",
+       "tree 2, node 1, inner, aliased",
+       "tree 2, node 11, inner, base",
+       "tree 2, node 11, inner, shared",
+       "tree 2, node 11, inner, aliased",
+       "tree 2, node 13, inner, base",
+       "tree 2, node 13, inner, shared",
+       "tree 2, node 13, inner, aliased",
+       "tree 2, node 26, inner, base",
+       "tree 2, node 26, inner, shared",
+       "tree 2, node 26, inner, aliased",
+       "tree 2, node 23, inner, base",
+       "tree 2, node 23, inner, shared",
+       "tree 2, node 23, inner, aliased",
+       "tree 3, node 0, root, base",
+       "tree 3, node 0, root, shared",
+       "tree 3, node 0, root, aliased",
+       "tree 3, node 2, inner, base",
+       "tree 3, node 2, inner, shared",
+       "tree 3, node 2, inner, aliased",
+       "tree 3, node 1, inner, base",
+       "tree 3, node 1, inner, shared",
+       "tree 3, node 1, inner, aliased",
+       "tree 4, node 2, inner, base",
+       "tree 4, node 2, inner, shared",
+       "tree 4, node 2, inner, aliased",
+       "tree 4, node 1, inner, base",
+       "tree 4, node 1, inner, shared",
+       "tree 4, node 1, inner, aliased",
+       "tree 4, node 0, root, base",
+       "tree 4, node 0, root, shared"
+      ]
+     }
+    }
+   ]
+  },
+  "D-dllPushBack": {
+   "distinct_codes": 1,
+   "runs": [
+    {
+     "rep": 1,
+     "seconds": 6.274,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "dllPushBack_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "dllPushBack_h1",
+       "success": true,
+       "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 96,
+      "match": 96,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 2,
+     "seconds": 6.269,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "dllPushBack_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "dllPushBack_h1",
+       "success": true,
+       "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 96,
+      "match": 96,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 3,
+     "seconds": 6.275,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "dllPushBack_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "dllPushBack_h1",
+       "success": true,
+       "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else dllPushBack_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @prevHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 96,
+      "match": 96,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    }
+   ]
+  },
+  "D-addLeftmost": {
+   "distinct_codes": 1,
+   "runs": [
+    {
+     "rep": 1,
+     "seconds": 4.359,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addLeftmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addLeftmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else addLeftmost_h1(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 591,
+      "match": 591,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 2,
+     "seconds": 4.33,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addLeftmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addLeftmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else addLeftmost_h1(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 591,
+      "match": 591,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 3,
+     "seconds": 4.315,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addLeftmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addLeftmost_h1",
+       "success": true,
+       "term": "if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else addLeftmost_h1(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 591,
+      "match": 591,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    }
+   ]
+  },
+  "D-addRightmost": {
+   "distinct_codes": 1,
+   "runs": [
+    {
+     "rep": 1,
+     "seconds": 4.349,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addRightmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addRightmost_h1",
+       "success": true,
+       "term": "if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else addRightmost_h1(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 549,
+      "match": 549,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 2,
+     "seconds": 4.363,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addRightmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addRightmost_h1",
+       "success": true,
+       "term": "if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else addRightmost_h1(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 549,
+      "match": 549,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    },
+    {
+     "rep": 3,
+     "seconds": 4.371,
+     "http": 200,
+     "validation": "passed",
+     "holes": [
+      {
+       "name": "addRightmost_h0",
+       "success": true,
+       "term": "@x",
+       "error": null
+      },
+      {
+       "name": "addRightmost_h1",
+       "success": true,
+       "term": "if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else addRightmost_h1(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @x, @thisRef, @x)",
+       "error": null
+      }
+     ],
+     "code_key": 0,
+     "evaluation": {
+      "cases": 549,
+      "match": 549,
+      "mismatch": 0,
+      "exception": 0,
+      "timeout": 0,
+      "mismatch_cases": []
+     }
+    }
+   ]
+  }
+ }
+}

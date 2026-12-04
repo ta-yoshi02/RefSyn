@@ -1,0 +1,68 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "addRightmost_h0",
+   "expected": [
+    600,
+    601,
+    602
+   ]
+  },
+  {
+   "helper": "addRightmost_h1",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o5"
+    },
+    {
+     "ref": "demo3-o11"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"TNode\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(600))), Constant(Number(Number(601))), Constant(Number(Number(602)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"TNode\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o5\"), Object(\"demo3-o11\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 2, field: \"right\", to: 0 })",
+ "hole_information": {
+  "addRightmost_h0": [
+   "Number(Number(600))",
+   "Number(Number(601))",
+   "Number(Number(602))"
+  ],
+  "addRightmost_h1": [
+   "object demo1-o1",
+   "object demo2-o5",
+   "object demo3-o11"
+  ]
+ },
+ "code": [
+  "addRightmost_h0(x, created0) { return x; }",
+  "addRightmost_h1(x, created0, hole0) { return (((this).left === null)) ? (this) : (((((this).left).left !== null)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).right; __refsynSteps -= 1; } return __refsynCur; })(this, (((((0 + 1) + 1) + 1) + 1) + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).right; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }"
+ ],
+ "composed_method_code": "addRightmost(x) {\n    const created0 = new TNode();\n    const hole0 = this.addRightmost_h0(x, created0);\n    const hole1 = this.addRightmost_h1(x, created0, hole0);\n    created0.val = hole0;\n    hole1.right = created0;\n}",
+ "individual_codes": [
+  "addRightmost_h0: addRightmost_h0(x, created0) { return x; }",
+  "addRightmost_h1: addRightmost_h1(x, created0, hole0) { return (((this).left === null)) ? (this) : (((((this).left).left !== null)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).right; __refsynSteps -= 1; } return __refsynCur; })(this, (((((0 + 1) + 1) + 1) + 1) + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).right; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)))); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/addRightmost_1795097134_642072000_p99549_0.json",
+ "escher_results": [
+  {
+   "name": "addRightmost_h0",
+   "success": true,
+   "rendered": "addRightmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "addRightmost_h1",
+   "success": true,
+   "rendered": "addRightmost_h1(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>], @hole0: Int): Ref[Object<TNode>] =\n  if isNull(leftOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else if hasLeft(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(zero())))",
+   "error": null
+  }
+ ]
+}

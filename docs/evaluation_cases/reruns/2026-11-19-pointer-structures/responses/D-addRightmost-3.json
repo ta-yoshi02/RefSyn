@@ -1,0 +1,74 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 4,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "addRightmost_h0",
+   "expected": [
+    600,
+    601,
+    602,
+    603
+   ]
+  },
+  {
+   "helper": "addRightmost_h1",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o4"
+    },
+    {
+     "ref": "demo4-o6"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"TNode\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(600))), Constant(Number(Number(601))), Constant(Number(Number(602))), Constant(Number(Number(603)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"TNode\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o2\"), Object(\"demo3-o4\"), Object(\"demo4-o6\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 2, field: \"right\", to: 0 })",
+ "hole_information": {
+  "addRightmost_h0": [
+   "Number(Number(600))",
+   "Number(Number(601))",
+   "Number(Number(602))",
+   "Number(Number(603))"
+  ],
+  "addRightmost_h1": [
+   "object demo1-o1",
+   "object demo2-o2",
+   "object demo3-o4",
+   "object demo4-o6"
+  ]
+ },
+ "code": [
+  "addRightmost_h0(x, created0) { return x; }",
+  "addRightmost_h1(x, created0, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).right); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0) => (((__refsynSelf).right === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: addRightmost_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2); })((__refsynSelf).right, x, __refsynSelf, x)); return __refsynRec(this, x, created0, hole0); }"
+ ],
+ "composed_method_code": "addRightmost(x) {\n    const created0 = new TNode();\n    const hole0 = this.addRightmost_h0(x, created0);\n    const hole1 = this.addRightmost_h1(x, created0, hole0);\n    created0.val = hole0;\n    hole1.right = created0;\n}",
+ "individual_codes": [
+  "addRightmost_h0: addRightmost_h0(x, created0) { return x; }",
+  "addRightmost_h1: addRightmost_h1(x, created0, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).right); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, x, created0, hole0) => (((__refsynSelf).right === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: addRightmost_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2); })((__refsynSelf).right, x, __refsynSelf, x)); return __refsynRec(this, x, created0, hole0); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/addRightmost_1795097179_014991000_p99695_0.json",
+ "escher_results": [
+  {
+   "name": "addRightmost_h0",
+   "success": true,
+   "rendered": "addRightmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "addRightmost_h1",
+   "success": true,
+   "rendered": "addRightmost_h1(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>], @hole0: Int): Ref[Object<TNode>] =\n  if isNull(rightOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else addRightmost_h1(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @x, @thisRef, @x)",
+   "error": null
+  }
+ ]
+}

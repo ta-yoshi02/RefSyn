@@ -1,0 +1,35 @@
+{
+ "dllPushBack": {
+  "cases": 96,
+  "reference_threw": 0,
+  "by": {
+   "alone": 32,
+   "inner": 32,
+   "aliased": 32
+  }
+ },
+ "addLeftmost": {
+  "cases": 591,
+  "reference_threw": 0,
+  "by": {
+   "inner/base": 185,
+   "inner/shared": 185,
+   "inner/aliased": 185,
+   "root/base": 12,
+   "root/shared": 12,
+   "root/aliased": 12
+  }
+ },
+ "addRightmost": {
+  "cases": 549,
+  "reference_threw": 0,
+  "by": {
+   "inner/base": 167,
+   "inner/shared": 167,
+   "inner/aliased": 167,
+   "root/base": 16,
+   "root/shared": 16,
+   "root/aliased": 16
+  }
+ }
+}
