@@ -1,0 +1,31 @@
+{
+ "append": {
+  "recorded_calls_same_operations_as_tests_recordings": [
+   true,
+   true,
+   true
+  ],
+  "kanon_calls": 4,
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 4,
+   "error": null
+  },
+  "held_out": "15/15",
+  "resend_same_code": true
+ },
+ "popBack": {
+  "recorded_calls_same_operations_as_tests_recordings": [
+   true,
+   true
+  ],
+  "kanon_calls": 3,
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 3,
+   "error": null
+  },
+  "held_out": "12/12",
+  "resend_same_code": true
+ }
+}

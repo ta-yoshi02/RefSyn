@@ -1,0 +1,41 @@
+{
+ "saved": "2026-11-19, after the Kanon runs; src/ and runtime/ were not changed between those runs and this snapshot",
+ "refsyn_base": "7fcebff07ae4da6180d6a94cd20e2dac072d352c",
+ "refsyn_uncommitted": "refsyn-tracked.diff (src, runtime, Cargo files against the base) and refsyn-untracked.diff (new runtime tests)",
+ "adapter_sha256": "53be39fed2a08caf060a9a68f46c393061e1fae83f4d8490df0912236bbc12aa",
+ "native_server_binary_sha256": "4a2669e17d9a2caf8426991da0d1e1c7009b1271245bdb3b1e6cc226abd1bc54",
+ "escher_ts_commit": "4e7c4bca45d98a0b5f2f76fd70486ed823c731f1",
+ "escher_ts_dist_index_sha256": "52750617c71692d7ac418a4af8b752d9847ab3f838985c1be57f258b5802babd",
+ "escher_ts_uncommitted": "escher-ts-uncommitted.diff / escher-ts-status.txt (README and web/ only; not part of dist, which was not rebuilt)",
+ "kanon_commit": "93e6ba7e4d29558486f520383d83e9141fe7352c",
+ "kanon_uncommitted": "none",
+ "search": {
+  "maxCost": 20,
+  "timeoutMs": 2000,
+  "searchSizeFactor": 3,
+  "note": "defaults of runtime/refsyn-escher-adapter.mjs; no ESCHER_ or REFSYN_ variable was set in the shell or in .claude/launch.json"
+ },
+ "components_of_a_popBack_task": [
+  "isNull",
+  "equal",
+  "and",
+  "or",
+  "not",
+  "isZero",
+  "isNonNeg",
+  "zero",
+  "inc",
+  "dec",
+  "nthNextRef"
+ ],
+ "task_flags": {
+  "exposeClassComponents": false,
+  "autoClassFieldComponents": true,
+  "strictFieldAccess": true
+ },
+ "node": "v22.17.0",
+ "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+ "os": "macOS-27.0.1-arm64-arm-64bit",
+ "native_server_binary_sha256_note": "hash of target/debug/refsyn when this snapshot was saved; cargo relinked it at 17:51, after the Kanon runs (17:34-17:41), with no change to src/, so it is not the hash of the binary that ran",
+ "components_note": "the library components of the task JSON; field reads (nextOf/gOf) are added by autoClassFieldComponents"
+}
