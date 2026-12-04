@@ -1,0 +1,2537 @@
+{
+ "pinned": {
+  "run_payload": "6c44dd5a0705db832f20e24b350f479fd321d4b69b6340a949132c70e5eaba20",
+  "adapter": "53be39fed2a08caf060a9a68f46c393061e1fae83f4d8490df0912236bbc12aa",
+  "escher_bridge.rs": "603eff61d581a86573aacd0ec490696d24e46678a8967df5ab3cab8d60c61339",
+  "run_escher.js": "66f65bce271c5d4473cd05749af0e2d96cbaa68f42d572aa0af63449f5612c29",
+  "compare_with_reference.mjs": "db6cd41873161ed000d10e9e0473a2e1870d608bcfad86669bc8fdd1820f75d0",
+  "whole-method-validation.mjs": "6f9ea58f8a6c1b3bfc3c774bfd31bf6e9a2eb0ab527cb834e8664b5e46aa6b41",
+  "escher-ts dist": "d95bb6e2d4789654314f94f1cb37fb4c397b555db581b0fbc66c1708a59bf530",
+  "escher-ts dist files": 120
+ },
+ "rows": [
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0
+   ],
+   "seconds": 0.14,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return this; }",
+    "swapAdjacent_h1(i, hole0) { return ((this).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (this).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (this).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  @thisRef",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "1 demonstrations",
+   "heldout": "21/108",
+   "mismatches": [
+    {
+     "case": "head, length 3, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 3, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 3, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [10]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [10]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [10]",
+     "kind": "state"
+    }
+   ],
+   "excluded": "3/24",
+   "excluded_mismatches": [
+    {
+     "case": "head, length 2, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 2, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 2, args [1]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [11]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [11]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [11]",
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    1
+   ],
+   "seconds": 0.14,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return (this).next; }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "1 demonstrations",
+   "heldout": "18/108",
+   "mismatches": [
+    {
+     "case": "head, length 2, args [0]",
+     "kind": "threw TypeError"
+    },
+    {
+     "case": "interior, length 2, args [0]",
+     "kind": "threw TypeError"
+    },
+    {
+     "case": "shared, length 2, args [0]",
+     "kind": "threw TypeError"
+    },
+    {
+     "case": "head, length 3, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 3, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 3, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [10]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [10]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [0]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [10]",
+     "kind": "state"
+    }
+   ],
+   "excluded": "6/24",
+   "excluded_mismatches": [
+    {
+     "case": "head, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [11]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [11]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [11]",
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    2
+   ],
+   "seconds": 0.15,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "1 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    3
+   ],
+   "seconds": 0.15,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "1 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    4
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "1 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    1
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((i === 0)) ? (this) : ((this).next); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  if isZero(@i) then @thisRef else nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "39/108",
+   "mismatches": [
+    {
+     "case": "head, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [10]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [10]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [4]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [7]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [9]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [10]",
+     "kind": "state"
+    }
+   ],
+   "excluded": "6/24",
+   "excluded_mismatches": [
+    {
+     "case": "head, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 3, args [2]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [3]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [5]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [6]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [8]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [11]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [11]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [11]",
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    2
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    3
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    4
+   ],
+   "seconds": 0.15,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    1,
+    2
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    1,
+    3
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    1,
+    4
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    2,
+    3
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    2,
+    4
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    3,
+    4
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "2 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    1,
+    3
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    1,
+    4
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    2,
+    3
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    2,
+    4
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    0,
+    3,
+    4
+   ],
+   "seconds": 0.16,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    1,
+    2,
+    4
+   ],
+   "seconds": 0.18,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    1,
+    3,
+    4
+   ],
+   "seconds": 0.17,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  },
+  {
+   "mode": "sweep",
+   "values": "alt",
+   "order": "ab",
+   "method": "swapAdjacent",
+   "items": [
+    2,
+    3,
+    4
+   ],
+   "seconds": 0.18,
+   "http": 200,
+   "code": [
+    "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+    "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+    "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+    "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+   ],
+   "composed": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+   "holes": [
+    {
+     "name": "swapAdjacent_h0",
+     "success": true,
+     "term": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h1",
+     "success": true,
+     "term": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h2",
+     "success": true,
+     "term": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+     "error": null
+    },
+    {
+     "name": "swapAdjacent_h3",
+     "success": true,
+     "term": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "validation": "3 demonstrations",
+   "heldout": "108/108",
+   "mismatches": [],
+   "excluded": "24/24",
+   "excluded_mismatches": []
+  }
+ ]
+}

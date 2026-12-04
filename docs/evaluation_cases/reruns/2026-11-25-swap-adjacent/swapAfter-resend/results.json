@@ -1,0 +1,15 @@
+{
+ "bin_sha256": "6c44dd5a0705db832f20e24b350f479fd321d4b69b6340a949132c70e5eaba20",
+ "request_sha256": "243da206af18f190a64df1d60f3d3dc79d5883a19298b37b34d8d58fb396d577",
+ "seconds": 0.146,
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "same_code_as_kanon_response": true,
+ "same_code_as_2026_11_24_resend": true,
+ "same_code_as_2026_11_24_generated_main": true,
+ "heldout": "87/87",
+ "excluded": "24/45"
+}

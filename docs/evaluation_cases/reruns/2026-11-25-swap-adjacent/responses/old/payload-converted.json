@@ -1,0 +1,41 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "swapAd_h0",
+   "success": true,
+   "rendered": "swapAd_h0(@thisRef: Ref[Object<Obj>], @nodeHeap: List[Object<Obj>], @fHeap: List[Int], @gHeap: List[Object<Obj>], @i: Int): Ref[Object<Obj>] =\n  nthNextRef(@thisRef, @nodeHeap, @gHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "swapAd_h1",
+   "success": true,
+   "rendered": "swapAd_h1(@thisRef: Ref[Object<Obj>], @nodeHeap: List[Object<Obj>], @fHeap: List[Int], @gHeap: List[Object<Obj>], @i: Int, @hole0: Ref[Object<Obj>]): Int =\n  loadInt(@fHeap, fOf(gOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @fHeap))",
+   "error": null
+  },
+  {
+   "name": "swapAd_h2",
+   "success": true,
+   "rendered": "swapAd_h2(@thisRef: Ref[Object<Obj>], @nodeHeap: List[Object<Obj>], @fHeap: List[Int], @gHeap: List[Object<Obj>], @i: Int, @hole0: Ref[Object<Obj>], @hole1: Int): Ref[Object<Obj>] =\n  gOf(@hole0, @nodeHeap, @nodeHeap)",
+   "error": null
+  },
+  {
+   "name": "swapAd_h3",
+   "success": true,
+   "rendered": "swapAd_h3(@thisRef: Ref[Object<Obj>], @nodeHeap: List[Object<Obj>], @fHeap: List[Int], @gHeap: List[Object<Obj>], @i: Int, @hole0: Ref[Object<Obj>], @hole1: Int, @hole2: Ref[Object<Obj>]): Int =\n  loadInt(@fHeap, fOf(@hole0, @nodeHeap, @fHeap))",
+   "error": null
+  }
+ ],
+ "code": [
+  "swapAd_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).g; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+  "swapAd_h1(i, hole0) { return ((hole0).g).f; }",
+  "swapAd_h2(i, hole0, hole1) { return (hole0).g; }",
+  "swapAd_h3(i, hole0, hole1, hole2) { return (hole0).f; }"
+ ],
+ "composed_method_code": "swapAd(i) {\n    const hole0 = this.swapAd_h0(i);\n    const hole1 = this.swapAd_h1(i, hole0);\n    const hole2 = this.swapAd_h2(i, hole0, hole1);\n    const hole3 = this.swapAd_h3(i, hole0, hole1, hole2);\n    hole0.f = hole1;\n    hole2.f = hole3;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/swapAd_1795586302_057713000_p54356_0.json"
+}

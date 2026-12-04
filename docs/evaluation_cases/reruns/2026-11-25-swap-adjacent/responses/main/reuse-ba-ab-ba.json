@@ -1,0 +1,41 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "swapAdjacent_h0",
+   "success": true,
+   "rendered": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  if isZero(dec(dec(dec(@i)))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+   "error": null
+  },
+  {
+   "name": "swapAdjacent_h1",
+   "success": true,
+   "rendered": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  if leInt(@i, inc(inc(zero()))) then loadInt(@valHeap, valOf(nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i), @nodeHeap, @valHeap)) else swapAdjacent_h1(@hole0, @nodeHeap, @nextHeap, @valHeap, inc(zero()), @thisRef)",
+   "error": null
+  },
+  {
+   "name": "swapAdjacent_h2",
+   "success": true,
+   "rendered": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  if isZero(dec(dec(dec(@i)))) then nextOf(@hole0, @nodeHeap, @nodeHeap) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "swapAdjacent_h3",
+   "success": true,
+   "rendered": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+   "error": null
+  }
+ ],
+ "code": [
+  "swapAdjacent_h0(i) { return (((((i - 1) - 1) - 1) === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i)) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1))); }",
+  "swapAdjacent_h1(i, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, i, hole0) => ((i <= ((0 + 1) + 1))) ? ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, i)).val) : (((__refsynNext, __refsynArg0, __refsynArg1) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: swapAdjacent_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1); })(hole0, (0 + 1), __refsynSelf)); return __refsynRec(this, i, hole0); }",
+  "swapAdjacent_h2(i, hole0, hole1) { return (((((i - 1) - 1) - 1) === 0)) ? ((hole0).next) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i)); }",
+  "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+ ],
+ "composed_method_code": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/swapAdjacent_1795586314_984414000_p54680_0.json"
+}

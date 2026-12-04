@@ -1,0 +1,14 @@
+{
+ "source": "class Node {\n    constructor() {\n        this.next = null;\n    }\n\n    // refsyn: generated helper\n    swapAdjacent_h0(i) { return (((((i - 1) - 1) - 1) === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i)); }\n    \n    // refsyn: generated helper\n    swapAdjacent_h1(i, hole0) { return (((((i - 1) - 1) - 1) === 0)) ? ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i)).val) : (((hole0).next).val); }\n    \n    // refsyn: generated helper\n    swapAdjacent_h2(i, hole0, hole1) { return (((((i - 1) - 1) - 1) === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i)) : ((hole0).next); }\n    \n    // refsyn: generated helper\n    swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }\n    \n    swapAdjacent(i) {\n        const hole0 = this.swapAdjacent_h0(i);\n        const hole1 = this.swapAdjacent_h1(i, hole0);\n        const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n        const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n        hole0.val = hole1;\n        hole2.val = hole3;\n    }\n}\n\nfunction cons(v, next) {\n    const n = new Node();\n    n.val = v;\n    n.next = next;\n    return n;\n}\n\nlet a = cons(39, cons(27, cons(53, cons(89, cons(46, cons(60, null))))));\na.swapAdjacent(1);\na.swapAdjacent(3);\na.swapAdjacent(2);\n",
+ "lastSynthesis": {
+  "applied": true,
+  "reason": null,
+  "demonstrations": 3,
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 3,
+   "error": null
+  }
+ },
+ "editor_annotations": []
+}

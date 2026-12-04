@@ -1,0 +1,327 @@
+{
+ "bin_sha256": "6c44dd5a0705db832f20e24b350f479fd321d4b69b6340a949132c70e5eaba20",
+ "state_before": {
+  "saved_at": "2026-11-25 15:00:29",
+  "purpose": "before starting the native server and Kanon to record swapAdjacent",
+  "refsyn_head": "7fcebff07ae4da6180d6a94cd20e2dac072d352c",
+  "refsyn_server_sha256": "010a120c666a688bd46c954eb786bbe629c06b33369bfa5a93907c6a5cbb83db",
+  "run_payload_sha256": "6c44dd5a0705db832f20e24b350f479fd321d4b69b6340a949132c70e5eaba20",
+  "tracked_diff_sha256": "306e10018aa16db9e83a1047db10b87b7ea8aace2f5b9f73b826de72e8a00b6e",
+  "adapter_sha256": "53be39fed2a08caf060a9a68f46c393061e1fae83f4d8490df0912236bbc12aa",
+  "escher_bridge_rs_sha256": "603eff61d581a86573aacd0ec490696d24e46678a8967df5ab3cab8d60c61339",
+  "run_escher_js_sha256": "66f65bce271c5d4473cd05749af0e2d96cbaa68f42d572aa0af63449f5612c29",
+  "compare_with_reference_sha256": "db6cd41873161ed000d10e9e0473a2e1870d608bcfad86669bc8fdd1820f75d0",
+  "whole_method_validation_sha256": "6f9ea58f8a6c1b3bfc3c774bfd31bf6e9a2eb0ab527cb834e8664b5e46aa6b41",
+  "escher_ts_dist_listing_same_as_2026_11_24": true,
+  "kanon_commit": "93e6ba7e4d29558486f520383d83e9141fe7352c",
+  "kanon_status": [
+   " M src/js/testize.js",
+   "?? src/js/test/fixtures/",
+   "?? src/js/test/testize-id-mapping.test.js"
+  ],
+  "kanon_testize_diff_sha256": "e49f3b9c808147c0bb53247bd7633e35ca8815a7fb6f5dadf72c2ef84e999e46",
+  "kanon_id_mapping_fix_applied": true
+ },
+ "tasks": {
+  "K1": {
+   "variant": "new-ab-ab-ab",
+   "seconds": 0.184,
+   "kanon_lastSynthesis": {
+    "applied": true,
+    "reason": null,
+    "demonstrations": 3,
+    "validation": {
+     "status": "passed",
+     "checked_demonstrations": 3,
+     "error": null
+    }
+   },
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_variant": true,
+   "edits_receivers_args_same_as_generated": true,
+   "pre_states_same_as_generated_as_sets": true,
+   "kanon_edits": [
+    [
+     [
+      "editEdgeReference",
+      "main-new2",
+      "main-new2-val",
+      "literal 53",
+      "val"
+     ],
+     [
+      "editEdgeReference",
+      "main-new3",
+      "main-new3-val",
+      "literal 27",
+      "val"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      "main-new4",
+      "main-new4-val",
+      "literal 46",
+      "val"
+     ],
+     [
+      "editEdgeReference",
+      "main-new5",
+      "main-new5-val",
+      "literal 89",
+      "val"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      "main-new3",
+      "main-new3-val",
+      "literal 46",
+      "val"
+     ],
+     [
+      "editEdgeReference",
+      "main-new4",
+      "main-new4-val",
+      "literal 27",
+      "val"
+     ]
+    ]
+   ],
+   "end_of_program": {
+    "reference": {
+     "main-new1": [
+      39,
+      "main-new2"
+     ],
+     "main-new2": [
+      53,
+      "main-new3"
+     ],
+     "main-new3": [
+      46,
+      "main-new4"
+     ],
+     "main-new4": [
+      27,
+      "main-new5"
+     ],
+     "main-new5": [
+      89,
+      "main-new6"
+     ],
+     "main-new6": [
+      60,
+      null
+     ]
+    },
+    "kanon_shown": {
+     "main-new1": [
+      39,
+      "main-new2"
+     ],
+     "main-new2": [
+      53,
+      "main-new3"
+     ],
+     "main-new3": [
+      46,
+      "main-new4"
+     ],
+     "main-new4": [
+      27,
+      "main-new5"
+     ],
+     "main-new5": [
+      89,
+      "main-new6"
+     ],
+     "main-new6": [
+      60,
+      null
+     ]
+    },
+    "tests_passed": {
+     "call7": {
+      "main": true
+     },
+     "call8": {
+      "main": true
+     },
+     "call9": {
+      "main": true
+     }
+    },
+    "variable_a": "var a -a-> main-call1-FunctionDeclaration1-new1(Node)",
+    "match": true
+   },
+   "heldout": {
+    "cases": 108,
+    "match": 108,
+    "mismatch_cases": []
+   },
+   "excluded": {
+    "cases": 24,
+    "match": 24,
+    "mismatch_cases": []
+   }
+  },
+  "K2": {
+   "variant": "new-ab-ba-ab",
+   "seconds": 0.26,
+   "kanon_lastSynthesis": {
+    "applied": true,
+    "reason": null,
+    "demonstrations": 3,
+    "validation": {
+     "status": "passed",
+     "checked_demonstrations": 3,
+     "error": null
+    }
+   },
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_variant": true,
+   "edits_receivers_args_same_as_generated": true,
+   "pre_states_same_as_generated_as_sets": true,
+   "kanon_edits": [
+    [
+     [
+      "editEdgeReference",
+      "main-new2",
+      "main-new2-val",
+      "literal 53",
+      "val"
+     ],
+     [
+      "editEdgeReference",
+      "main-new3",
+      "main-new3-val",
+      "literal 27",
+      "val"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      "main-new5",
+      "main-new5-val",
+      "literal 89",
+      "val"
+     ],
+     [
+      "editEdgeReference",
+      "main-new4",
+      "main-new4-val",
+      "literal 46",
+      "val"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      "main-new3",
+      "main-new3-val",
+      "literal 46",
+      "val"
+     ],
+     [
+      "editEdgeReference",
+      "main-new4",
+      "main-new4-val",
+      "literal 27",
+      "val"
+     ]
+    ]
+   ],
+   "end_of_program": {
+    "reference": {
+     "main-new1": [
+      39,
+      "main-new2"
+     ],
+     "main-new2": [
+      53,
+      "main-new3"
+     ],
+     "main-new3": [
+      46,
+      "main-new4"
+     ],
+     "main-new4": [
+      27,
+      "main-new5"
+     ],
+     "main-new5": [
+      89,
+      "main-new6"
+     ],
+     "main-new6": [
+      60,
+      null
+     ]
+    },
+    "kanon_shown": {
+     "main-new1": [
+      39,
+      "main-new2"
+     ],
+     "main-new2": [
+      53,
+      "main-new3"
+     ],
+     "main-new3": [
+      46,
+      "main-new4"
+     ],
+     "main-new4": [
+      27,
+      "main-new5"
+     ],
+     "main-new5": [
+      89,
+      "main-new6"
+     ],
+     "main-new6": [
+      60,
+      null
+     ]
+    },
+    "tests_passed": {
+     "call7": {
+      "main": true
+     },
+     "call8": {
+      "main": true
+     },
+     "call9": {
+      "main": true
+     }
+    },
+    "variable_a": "var a -a-> main-call1-FunctionDeclaration1-new1(Node)",
+    "match": true
+   },
+   "heldout": {
+    "cases": 108,
+    "match": 108,
+    "mismatch_cases": []
+   },
+   "excluded": {
+    "cases": 24,
+    "match": 24,
+    "mismatch_cases": []
+   }
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 1,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "swapAdjacent_h0",
+   "success": true,
+   "rendered": "swapAdjacent_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "swapAdjacent_h1",
+   "success": true,
+   "rendered": "swapAdjacent_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(nextOf(@hole0, @nodeHeap, @nodeHeap), @nodeHeap, @valHeap))",
+   "error": null
+  },
+  {
+   "name": "swapAdjacent_h2",
+   "success": true,
+   "rendered": "swapAdjacent_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+   "error": null
+  },
+  {
+   "name": "swapAdjacent_h3",
+   "success": true,
+   "rendered": "swapAdjacent_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Int, @hole2: Ref[Object<Node>]): Int =\n  loadInt(@valHeap, valOf(@hole0, @nodeHeap, @valHeap))",
+   "error": null
+  }
+ ],
+ "code": [
+  "swapAdjacent_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+  "swapAdjacent_h1(i, hole0) { return ((hole0).next).val; }",
+  "swapAdjacent_h2(i, hole0, hole1) { return (hole0).next; }",
+  "swapAdjacent_h3(i, hole0, hole1, hole2) { return (hole0).val; }"
+ ],
+ "composed_method_code": "swapAdjacent(i) {\n    const hole0 = this.swapAdjacent_h0(i);\n    const hole1 = this.swapAdjacent_h1(i, hole0);\n    const hole2 = this.swapAdjacent_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacent_h3(i, hole0, hole1, hole2);\n    hole0.val = hole1;\n    hole2.val = hole3;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/swapAdjacent_1795586365_832404000_p56295_0.json"
+}
