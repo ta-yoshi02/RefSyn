@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 2,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "dllSetAt_h0",
+   "success": true,
+   "rendered": "dllSetAt_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int): Ref[Object<DNode>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "dllSetAt_h1",
+   "success": true,
+   "rendered": "dllSetAt_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @hole0: Ref[Object<DNode>]): Int =\n  @x",
+   "error": null
+  }
+ ],
+ "code": [
+  "dllSetAt_h0(i, x) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+  "dllSetAt_h1(i, x, hole0) { return x; }"
+ ],
+ "composed_method_code": "dllSetAt(i, x) {\n    const hole0 = this.dllSetAt_h0(i, x);\n    const hole1 = this.dllSetAt_h1(i, x, hole0);\n    hole0.val = hole1;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllSetAt_1795494301_028441000_p81258_0.json"
+}

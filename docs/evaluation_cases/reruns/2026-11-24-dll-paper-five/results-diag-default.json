@@ -1,0 +1,502 @@
+{
+ "pinned": {
+  "run_payload": "6c44dd5a0705db832f20e24b350f479fd321d4b69b6340a949132c70e5eaba20",
+  "adapter": "53be39fed2a08caf060a9a68f46c393061e1fae83f4d8490df0912236bbc12aa",
+  "escher_bridge.rs": "603eff61d581a86573aacd0ec490696d24e46678a8967df5ab3cab8d60c61339",
+  "run_escher.js": "66f65bce271c5d4473cd05749af0e2d96cbaa68f42d572aa0af63449f5612c29",
+  "compare_with_reference.mjs": "db6cd41873161ed000d10e9e0473a2e1870d608bcfad86669bc8fdd1820f75d0",
+  "escher-ts dist": "d95bb6e2d4789654314f94f1cb37fb4c397b555db581b0fbc66c1708a59bf530",
+  "escher-ts dist files": 120
+ },
+ "rows": [
+  {
+   "values": "default",
+   "method": "dllInsert",
+   "items": [
+    5
+   ],
+   "seconds": 0.12,
+   "http": 200,
+   "holes": [
+    {
+     "name": "dllInsert_h0",
+     "success": true,
+     "term": "dllInsert_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x",
+     "error": null
+    },
+    {
+     "name": "dllInsert_h1",
+     "success": true,
+     "term": "dllInsert_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+     "error": null
+    }
+   ],
+   "recursive": false,
+   "stage": "passed",
+   "heldout": "24/132",
+   "mismatches": [
+    {
+     "case": "head, length 2, args [0,203]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 2, args [0,205]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 2, args [0,207]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 3, args [0,209]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 3, args [1,209]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 3, args [0,212]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 3, args [1,212]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 3, args [0,215]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 3, args [1,215]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [0,218]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [1,218]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 4, args [2,218]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [0,222]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [1,222]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 4, args [2,222]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [0,226]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [1,226]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 4, args [2,226]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [0,230]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [1,230]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [2,230]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [3,230]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 6, args [4,230]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [0,236]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [1,236]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [2,236]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [3,236]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 6, args [4,236]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [0,242]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [1,242]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [2,242]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [3,242]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 6, args [4,242]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [0,248]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [1,248]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [2,248]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [3,248]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [4,248]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 7, args [5,248]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [0,255]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [1,255]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [2,255]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [3,255]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [4,255]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 7, args [5,255]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [0,262]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [1,262]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [2,262]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [3,262]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [4,262]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 7, args [5,262]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [0,269]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [1,269]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [2,269]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [3,269]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [4,269]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [5,269]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [6,269]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 9, args [7,269]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [0,278]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [1,278]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [2,278]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [3,278]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [4,278]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [5,278]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [6,278]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 9, args [7,278]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [0,287]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [1,287]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [2,287]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [3,287]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [4,287]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [5,287]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [6,287]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 9, args [7,287]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [0,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [1,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [2,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [3,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [4,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [5,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [6,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [7,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [8,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [9,296]",
+     "kind": "state"
+    },
+    {
+     "case": "head, length 12, args [10,296]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [0,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [1,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [2,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [3,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [4,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [5,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [6,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [7,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [8,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [9,308]",
+     "kind": "state"
+    },
+    {
+     "case": "interior, length 12, args [10,308]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [0,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [1,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [2,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [3,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [4,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [5,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [6,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [7,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [8,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [9,320]",
+     "kind": "state"
+    },
+    {
+     "case": "shared, length 12, args [10,320]",
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "values": "default",
+   "method": "dllInsert",
+   "items": [
+    2,
+    5
+   ],
+   "seconds": 0.04,
+   "http": 400,
+   "holes": [],
+   "recursive": false,
+   "stage": "rejected",
+   "error": null
+  },
+  {
+   "values": "default",
+   "method": "dllInsert",
+   "items": [
+    0,
+    3,
+    5
+   ],
+   "seconds": 0.04,
+   "http": 400,
+   "holes": [],
+   "recursive": false,
+   "stage": "rejected",
+   "error": null
+  }
+ ]
+}

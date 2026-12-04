@@ -1,0 +1,738 @@
+
+## values=default  pinned run_payload 6c44dd5a0705 adapter 53be39fed2a0
+
+### dllPushBack (default) stages {"passed":41}; correct by size 0/6 0/15 0/20
+correct: なし
+- {1} passed 3/24 {"state":21} 0.53s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = this
+- {2} passed 3/24 {"threw TypeError":3,"state":18} 0.11s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = this.next
+- {3} passed 3/24 {"threw TypeError":6,"state":15} 0.13s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, ((0 + 1) + 1))
+- {4} passed 3/24 {"threw TypeError":9,"state":12} 0.14s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, (((0 + 1) + 1) + 1))
+- {5} passed 0/24 {"threw TypeError":12,"state":12} 0.16s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, ((((0 + 1) + 1) + 1) + 1))
+- {6} passed 3/24 {"threw TypeError":12,"state":9} 0.18s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1))
+- {1,2} passed 6/24 {"state":18} 0.11s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? this.next : this)
+- {1,3} passed 6/24 {"threw TypeError":3,"state":15} 0.12s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, ((0 + 1) + 1)) : this)
+- {1,4} passed 6/24 {"threw TypeError":6,"state":12} 0.14s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, (((0 + 1) + 1) + 1)) : this)
+- {1,5} passed 3/24 {"threw TypeError":9,"state":12} 0.18s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this)
+- {1,6} passed 6/24 {"threw TypeError":9,"state":9} 0.18s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this)
+- {2,3} passed 4/24 {"threw TypeError":3,"state":17} 0.13s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((0 + 1) + 1)) : this.next)
+- {2,4} passed 3/24 {"threw TypeError":4,"state":17} 0.14s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((0 + 1) + 1) + 1)) : this.next)
+- {2,5} passed 3/24 {"threw TypeError":4,"state":17} 0.18s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this.next)
+- {2,6} passed 4/24 {"threw TypeError":4,"state":16} 0.2s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this.next)
+- {3,4} passed 2/24 {"threw TypeError":7,"state":15} 0.15s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((0 + 1) + 1) + 1)) : nthNext(this, ((0 + 1) + 1)))
+- {3,5} passed 2/24 {"threw TypeError":7,"state":15} 0.17s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : nthNext(this, ((0 + 1) + 1)))
+- {3,6} passed 3/24 {"threw TypeError":7,"state":14} 0.19s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : nthNext(this, ((0 + 1) + 1)))
+- {4,5} passed 3/24 {"threw TypeError":9,"state":12} 0.17s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : nthNext(this, (((0 + 1) + 1) + 1)))
+- {4,6} passed 4/24 {"threw TypeError":9,"state":11} 0.18s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : nthNext(this, (((0 + 1) + 1) + 1)))
+- {5,6} passed 1/24 {"threw TypeError":12,"state":11} 0.19s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : nthNext(this, ((((0 + 1) + 1) + 1) + 1)))
+- {1,2,3} passed 4/24 {"threw TypeError":4,"state":16} 0.19s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? this.next : ((this.next !== null) ? nthNext(this, ((0 + 1) + 1)) : this))
+- {1,2,4} passed 5/24 {"threw TypeError":6,"state":13} 0.18s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? this.next : ((this.next !== null) ? nthNext(this, (((0 + 1) + 1) + 1)) : this))
+- {1,2,5} passed 2/24 {"threw TypeError":9,"state":13} 0.18s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? this.next : ((this.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this))
+- {1,2,6} passed 4/24 {"threw TypeError":9,"state":11} 0.29s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? this.next : ((this.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this))
+- {1,3,4} passed 6/24 {"threw TypeError":6,"state":12} 0.25s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((0 + 1) + 1)) : ((this.next !== null) ? nthNext(this, (((0 + 1) + 1) + 1)) : this))
+- {1,3,5} passed 3/24 {"threw TypeError":9,"state":12} 0.24s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((0 + 1) + 1)) : ((this.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this))
+- {1,3,6} passed 5/24 {"threw TypeError":9,"state":10} 0.42s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((0 + 1) + 1)) : ((this.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this))
+- {1,4,5} passed 2/24 {"threw TypeError":10,"state":12} 0.46s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((0 + 1) + 1) + 1)) : ((this.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this))
+- {1,4,6} passed 4/24 {"threw TypeError":10,"state":10} 0.45s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, (((0 + 1) + 1) + 1)) : ((this.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this))
+- {1,5,6} passed 4/24 {"threw TypeError":10,"state":10} 0.42s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : ((this.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this))
+- {2,3,4} passed 21/24 {"threw TypeError":3} 1.54s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,3,5} passed 21/24 {"threw TypeError":3} 0.8s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,3,6} passed 21/24 {"threw TypeError":3} 1.63s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,4,5} passed 21/24 {"threw TypeError":3} 1.46s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,4,6} passed 21/24 {"threw TypeError":3} 1.48s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,5,6} passed 21/24 {"threw TypeError":3} 1.45s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {3,4,5} passed 18/24 {"threw TypeError":6} 1.66s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+- {3,4,6} passed 18/24 {"threw TypeError":6} 3.6s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+- {3,5,6} passed 18/24 {"threw TypeError":6} 3.67s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+- {4,5,6} passed 15/24 {"threw TypeError":9} 3.16s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, (((0 + 1) + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+
+### dllPopBack (default) stages {"passed":25}; correct by size 0/5 0/10 6/10
+correct: {2,3,4}、{2,3,5}、{2,3,6}、{2,4,5}、{2,4,6}、{2,5,6}
+- {2} passed 3/21 {"state":18} 0.1s 
+    dllPopBack_h0(this) = this | dllPopBack_h1(this, hole0) = this.next
+- {3} passed 3/21 {"threw TypeError":3,"state":15} 0.11s 
+    dllPopBack_h0(this) = this.next | dllPopBack_h1(this, hole0) = hole0.next
+- {4} passed 3/21 {"threw TypeError":6,"state":12} 0.13s 
+    dllPopBack_h0(this) = nthNext(this, ((0 + 1) + 1)) | dllPopBack_h1(this, hole0) = hole0.next
+- {5} passed 0/21 {"threw TypeError":9,"state":12} 0.13s 
+    dllPopBack_h0(this) = nthNext(this, (((0 + 1) + 1) + 1)) | dllPopBack_h1(this, hole0) = hole0.next
+- {6} passed 3/21 {"threw TypeError":9,"state":9} 0.15s 
+    dllPopBack_h0(this) = nthNext(this, ((((0 + 1) + 1) + 1) + 1)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3} passed 2/21 {"threw TypeError":1,"state":18} 0.13s 
+    dllPopBack_h0(this) = ((this.val === 0) ? this.next : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,4} passed 3/21 {"threw TypeError":1,"state":17} 0.12s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, ((0 + 1) + 1)) : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,5} passed 2/21 {"threw TypeError":2,"state":17} 0.18s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, (((0 + 1) + 1) + 1)) : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,6} passed 2/21 {"threw TypeError":2,"state":17} 0.14s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,4} passed 4/21 {"threw TypeError":3,"state":14} 0.13s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, ((0 + 1) + 1)) : this.next) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,5} passed 3/21 {"threw TypeError":4,"state":14} 0.17s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, (((0 + 1) + 1) + 1)) : this.next) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,6} passed 3/21 {"threw TypeError":4,"state":14} 0.16s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this.next) | dllPopBack_h1(this, hole0) = hole0.next
+- {4,5} passed 2/21 {"threw TypeError":7,"state":12} 0.13s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, (((0 + 1) + 1) + 1)) : nthNext(this, ((0 + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {4,6} passed 2/21 {"threw TypeError":7,"state":12} 0.14s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : nthNext(this, ((0 + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {5,6} passed 0/21 {"threw TypeError":9,"state":12} 0.14s 
+    dllPopBack_h0(this) = ((this.val === 0) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : nthNext(this, (((0 + 1) + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3,4} passed 21/21  0.14s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3,5} passed 21/21  0.16s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3,6} passed 21/21  0.16s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,4,5} passed 21/21  0.18s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,4,6} passed 21/21  0.17s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,5,6} passed 21/21  0.28s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,4,5} passed 18/21 {"threw TypeError":3} 0.21s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,4,6} passed 18/21 {"threw TypeError":3} 0.22s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,5,6} passed 18/21 {"threw TypeError":3} 0.25s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {4,5,6} passed 15/21 {"threw TypeError":6} 0.38s 
+    dllPopBack_h0(this) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+
+### dllSetAt (default) stages {"passed":41}; correct by size 4/6 14/15 20/20
+correct: {2}、{3}、{4}、{5}、{0,2}、{0,3}、{0,4}、{0,5}、{1,2}、{1,3}、{1,4}、{1,5}、{2,3}、{2,4}、{2,5}、{3,4}、{3,5}、{4,5}、{0,1,2}、{0,1,3}、{0,1,4}、{0,1,5}、{0,2,3}、{0,2,4}、{0,2,5}、{0,3,4}、{0,3,5}、{0,4,5}、{1,2,3}、{1,2,4}、{1,2,5}、{1,3,4}、{1,3,5}、{1,4,5}、{2,3,4}、{2,3,5}、{2,4,5}、{3,4,5}
+- {0} passed 24/132 {"state":108} 0.09s 
+    dllSetAt_h0(this, i, x) = this | dllSetAt_h1(this, i, x, hole0) = x
+- {1} passed 21/132 {"threw TypeError":3,"state":108} 0.11s 
+    dllSetAt_h0(this, i, x) = this.next | dllSetAt_h1(this, i, x, hole0) = x
+- {2} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1} passed 45/132 {"state":87} 0.11s 
+    dllSetAt_h0(this, i, x) = ((i === 0) ? this : this.next) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,3} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,4} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,3} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,4} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {4,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,2} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,4} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2,3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,3,4} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,3,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,4,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2,3} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2,4} passed 132/132  0.2s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,3,4} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,3,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,4,5} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,3,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,3,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,4,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3,4,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+
+### dllInsert (default) stages {"passed":25}; correct by size 0/5 0/10 0/10
+correct: なし
+correct excluding inserts after the last node: {2}、{3}、{4}、{0,1}、{0,2}、{0,3}、{0,4}、{1,2}、{1,3}、{1,4}、{2,3}、{2,4}、{3,4}、{0,1,2}、{0,1,3}、{0,1,4}、{0,2,3}、{0,2,4}、{0,3,4}、{1,2,3}、{1,2,4}、{1,3,4}、{2,3,4}
+- {0} passed 21/132 {"threw TypeError":3,"state":108} 0.11s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = this.next | dllInsert_h2(this, i, x, created0, hole0, hole1) = this
+- {1} passed 18/132 {"threw TypeError":24,"state":90} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = this.next
+- {2} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {3} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {4} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,2} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,3} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,4} passed 108/132 {"threw TypeError":24} 0.19s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,2} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,3} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,4} passed 108/132 {"threw TypeError":24} 0.16s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {2,3} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {2,4} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {3,4} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1,2} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1,3} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1,4} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,2,3} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,2,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,3,4} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,2,3} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,2,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,3,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {2,3,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+
+### dllPrepend (default) stages {"passed":41}; correct by size 6/6 15/15 20/20
+correct: {1}、{2}、{3}、{4}、{5}、{6}、{1,2}、{1,3}、{1,4}、{1,5}、{1,6}、{2,3}、{2,4}、{2,5}、{2,6}、{3,4}、{3,5}、{3,6}、{4,5}、{4,6}、{5,6}、{1,2,3}、{1,2,4}、{1,2,5}、{1,2,6}、{1,3,4}、{1,3,5}、{1,3,6}、{1,4,5}、{1,4,6}、{1,5,6}、{2,3,4}、{2,3,5}、{2,3,6}、{2,4,5}、{2,4,6}、{2,5,6}、{3,4,5}、{3,4,6}、{3,5,6}、{4,5,6}
+- {1} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {5} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,4} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,5} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,6} passed 24/24  0.12s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3} passed 24/24  0.12s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,4} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,4} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,5} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,6} passed 24/24  0.12s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4,5} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {5,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,3} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,4} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,6} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3,4} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,4,5} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,4,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,5,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3,4} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3,5} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,4,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,4,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,5,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,4,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,4,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,5,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4,5,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+
+### diagnostics (default)
+- dllInsert {5} passed 24/132 
+- dllInsert {2,5} rejected  
+- dllInsert {0,3,5} rejected  
+
+## values=alt  pinned run_payload 6c44dd5a0705 adapter 53be39fed2a0
+
+### dllPushBack (alt) stages {"passed":41}; correct by size 0/6 0/15 4/20
+correct: {1,3,6}、{1,4,5}、{1,4,6}、{1,5,6}
+- {1} passed 3/24 {"state":21} 0.09s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = this
+- {2} passed 3/24 {"threw TypeError":3,"state":18} 0.1s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = this.next
+- {3} passed 3/24 {"threw TypeError":6,"state":15} 0.13s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, ((0 + 1) + 1))
+- {4} passed 3/24 {"threw TypeError":9,"state":12} 0.13s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, (((0 + 1) + 1) + 1))
+- {5} passed 0/24 {"threw TypeError":12,"state":12} 0.15s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, ((((0 + 1) + 1) + 1) + 1))
+- {6} passed 3/24 {"threw TypeError":12,"state":9} 0.17s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1))
+- {1,2} passed 6/24 {"state":18} 0.11s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? this.next : this)
+- {1,3} passed 6/24 {"threw TypeError":3,"state":15} 0.14s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, ((0 + 1) + 1)) : this)
+- {1,4} passed 6/24 {"threw TypeError":6,"state":12} 0.14s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, (((0 + 1) + 1) + 1)) : this)
+- {1,5} passed 3/24 {"threw TypeError":9,"state":12} 0.15s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this)
+- {1,6} passed 6/24 {"threw TypeError":9,"state":9} 0.2s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this)
+- {2,3} passed 6/24 {"threw TypeError":3,"state":15} 0.14s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next.next !== null) ? nthNext(this, ((0 + 1) + 1)) : this.next)
+- {2,4} passed 6/24 {"threw TypeError":6,"state":12} 0.14s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next.next !== null) ? nthNext(this, (((0 + 1) + 1) + 1)) : this.next)
+- {2,5} passed 3/24 {"threw TypeError":9,"state":12} 0.16s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this.next)
+- {2,6} passed 6/24 {"threw TypeError":9,"state":9} 0.19s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this.next)
+- {3,4} passed 6/24 {"threw TypeError":6,"state":12} 0.19s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : nthNext(this, (((0 + 1) + 1) + 1)))
+- {3,5} passed 3/24 {"threw TypeError":9,"state":12} 0.17s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : nthNext(this, ((((0 + 1) + 1) + 1) + 1)))
+- {3,6} passed 6/24 {"threw TypeError":9,"state":9} 0.28s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)))
+- {4,5} passed 3/24 {"threw TypeError":9,"state":12} 0.24s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, (((0 + 1) + 1) + 1)) : nthNext(this, ((((0 + 1) + 1) + 1) + 1)))
+- {4,6} passed 6/24 {"threw TypeError":9,"state":9} 0.22s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, (((0 + 1) + 1) + 1)) : nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)))
+- {5,6} passed 3/24 {"threw TypeError":12,"state":9} 0.3s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) === null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)))
+- {1,2,3} passed 9/24 {"state":15} 0.22s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : ((this.next.next !== null) ? nthNext(this, ((0 + 1) + 1)) : this.next))
+- {1,2,4} passed 9/24 {"threw TypeError":3,"state":12} 0.2s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : ((this.next.next !== null) ? nthNext(this, (((0 + 1) + 1) + 1)) : this.next))
+- {1,2,5} passed 6/24 {"threw TypeError":6,"state":12} 0.22s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : ((this.next.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this.next))
+- {1,2,6} passed 9/24 {"threw TypeError":6,"state":9} 0.24s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : ((this.next.next !== null) ? nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) : this.next))
+- {1,3,4} passed 9/24 {"threw TypeError":3,"state":12} 0.38s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : nthNext(this, (((0 + 1) + 1) + 1))))
+- {1,3,5} passed 6/24 {"threw TypeError":6,"state":12} 0.36s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : nthNext(this, ((((0 + 1) + 1) + 1) + 1))))
+- {1,3,6} passed 24/24  0.69s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : dllPushBack_h1(this.next, x, this, x))
+- {1,4,5} passed 24/24  0.69s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : dllPushBack_h1(this.next, x, this, x))
+- {1,4,6} passed 24/24  0.72s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : dllPushBack_h1(this.next, x, this, x))
+- {1,5,6} passed 24/24  1.36s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((this.next === null) ? this : dllPushBack_h1(this.next, x, this, x))
+- {2,3,4} passed 21/24 {"threw TypeError":3} 0.67s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,3,5} passed 21/24 {"threw TypeError":3} 1.08s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,3,6} passed 21/24 {"threw TypeError":3} 1.64s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,4,5} passed 21/24 {"threw TypeError":3} 1.63s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,4,6} passed 21/24 {"threw TypeError":3} 1.77s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {2,5,6} passed 21/24 {"threw TypeError":3} 3.1s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this.next : dllPushBack_h1(this.next, x, this, x))
+- {3,4,5} passed 18/24 {"threw TypeError":6} 2.74s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+- {3,4,6} passed 18/24 {"threw TypeError":6} 3.53s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+- {3,5,6} passed 18/24 {"threw TypeError":6} 3.73s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+- {4,5,6} passed 15/24 {"threw TypeError":9} 3.74s 
+    dllPushBack_h0(this, x, created0) = x | dllPushBack_h1(this, x, created0, hole0) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, (((0 + 1) + 1) + 1)) : dllPushBack_h1(this.next, x, this, x))
+
+### dllPopBack (alt) stages {"passed":25}; correct by size 0/5 0/10 6/10
+correct: {2,3,4}、{2,3,5}、{2,3,6}、{2,4,5}、{2,4,6}、{2,5,6}
+- {2} passed 3/21 {"state":18} 0.1s 
+    dllPopBack_h0(this) = this | dllPopBack_h1(this, hole0) = this.next
+- {3} passed 3/21 {"threw TypeError":3,"state":15} 0.1s 
+    dllPopBack_h0(this) = this.next | dllPopBack_h1(this, hole0) = hole0.next
+- {4} passed 3/21 {"threw TypeError":6,"state":12} 0.13s 
+    dllPopBack_h0(this) = nthNext(this, ((0 + 1) + 1)) | dllPopBack_h1(this, hole0) = hole0.next
+- {5} passed 0/21 {"threw TypeError":9,"state":12} 0.14s 
+    dllPopBack_h0(this) = nthNext(this, (((0 + 1) + 1) + 1)) | dllPopBack_h1(this, hole0) = hole0.next
+- {6} passed 3/21 {"threw TypeError":9,"state":9} 0.14s 
+    dllPopBack_h0(this) = nthNext(this, ((((0 + 1) + 1) + 1) + 1)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3} passed 6/21 {"state":15} 0.13s 
+    dllPopBack_h0(this) = ((this.next.next !== null) ? this.next : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,4} passed 6/21 {"threw TypeError":3,"state":12} 0.13s 
+    dllPopBack_h0(this) = ((this.next.next !== null) ? nthNext(this, ((0 + 1) + 1)) : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,5} passed 3/21 {"threw TypeError":6,"state":12} 0.14s 
+    dllPopBack_h0(this) = ((this.next.next !== null) ? nthNext(this, (((0 + 1) + 1) + 1)) : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,6} passed 6/21 {"threw TypeError":6,"state":9} 0.15s 
+    dllPopBack_h0(this) = ((this.next.next !== null) ? nthNext(this, ((((0 + 1) + 1) + 1) + 1)) : this) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,4} passed 6/21 {"threw TypeError":3,"state":12} 0.16s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : nthNext(this, ((0 + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,5} passed 3/21 {"threw TypeError":6,"state":12} 0.17s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : nthNext(this, (((0 + 1) + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,6} passed 6/21 {"threw TypeError":6,"state":9} 0.15s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : nthNext(this, ((((0 + 1) + 1) + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {4,5} passed 3/21 {"threw TypeError":6,"state":12} 0.16s 
+    dllPopBack_h0(this) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : nthNext(this, (((0 + 1) + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {4,6} passed 6/21 {"threw TypeError":6,"state":9} 0.15s 
+    dllPopBack_h0(this) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : nthNext(this, ((((0 + 1) + 1) + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {5,6} passed 3/21 {"threw TypeError":9,"state":9} 0.17s 
+    dllPopBack_h0(this) = ((nthNext(this, (((((0 + 1) + 1) + 1) + 1) + 1)) === null) ? nthNext(this, (((0 + 1) + 1) + 1)) : nthNext(this, ((((0 + 1) + 1) + 1) + 1))) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3,4} passed 21/21  0.16s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3,5} passed 21/21  0.17s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,3,6} passed 21/21  0.15s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,4,5} passed 21/21  0.16s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,4,6} passed 21/21  0.19s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {2,5,6} passed 21/21  0.19s 
+    dllPopBack_h0(this) = ((nthNext(this, ((0 + 1) + 1)) === null) ? this : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,4,5} passed 18/21 {"threw TypeError":3} 0.2s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,4,6} passed 18/21 {"threw TypeError":3} 0.2s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {3,5,6} passed 18/21 {"threw TypeError":3} 0.32s 
+    dllPopBack_h0(this) = ((nthNext(this, (((0 + 1) + 1) + 1)) === null) ? this.next : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+- {4,5,6} passed 15/21 {"threw TypeError":6} 0.58s 
+    dllPopBack_h0(this) = ((nthNext(this, ((((0 + 1) + 1) + 1) + 1)) === null) ? nthNext(this, ((0 + 1) + 1)) : dllPopBack_h0(this.next)) | dllPopBack_h1(this, hole0) = hole0.next
+
+### dllSetAt (alt) stages {"passed":41}; correct by size 4/6 14/15 20/20
+correct: {2}、{3}、{4}、{5}、{0,2}、{0,3}、{0,4}、{0,5}、{1,2}、{1,3}、{1,4}、{1,5}、{2,3}、{2,4}、{2,5}、{3,4}、{3,5}、{4,5}、{0,1,2}、{0,1,3}、{0,1,4}、{0,1,5}、{0,2,3}、{0,2,4}、{0,2,5}、{0,3,4}、{0,3,5}、{0,4,5}、{1,2,3}、{1,2,4}、{1,2,5}、{1,3,4}、{1,3,5}、{1,4,5}、{2,3,4}、{2,3,5}、{2,4,5}、{3,4,5}
+- {0} passed 24/132 {"state":108} 0.09s 
+    dllSetAt_h0(this, i, x) = this | dllSetAt_h1(this, i, x, hole0) = x
+- {1} passed 21/132 {"threw TypeError":3,"state":108} 0.1s 
+    dllSetAt_h0(this, i, x) = this.next | dllSetAt_h1(this, i, x, hole0) = x
+- {2} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1} passed 45/132 {"state":87} 0.11s 
+    dllSetAt_h0(this, i, x) = ((i === 0) ? this : this.next) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,3} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,5} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,3} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3,5} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {4,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,2} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,4} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,1,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2,3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,2,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,3,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,3,5} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {0,4,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2,3} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,2,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,3,4} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,3,5} passed 132/132  0.13s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {1,4,5} passed 132/132  0.12s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,3,4} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,3,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {2,4,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+- {3,4,5} passed 132/132  0.14s 
+    dllSetAt_h0(this, i, x) = nthNext(this, i) | dllSetAt_h1(this, i, x, hole0) = x
+
+### dllInsert (alt) stages {"passed":25}; correct by size 0/5 0/10 0/10
+correct: なし
+correct excluding inserts after the last node: {2}、{3}、{4}、{0,1}、{0,2}、{0,3}、{0,4}、{1,2}、{1,3}、{1,4}、{2,3}、{2,4}、{3,4}、{0,1,2}、{0,1,3}、{0,1,4}、{0,2,3}、{0,2,4}、{0,3,4}、{1,2,3}、{1,2,4}、{1,3,4}、{2,3,4}
+- {0} passed 21/132 {"threw TypeError":3,"state":108} 0.11s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = this.next | dllInsert_h2(this, i, x, created0, hole0, hole1) = this
+- {1} passed 18/132 {"threw TypeError":24,"state":90} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = this.next
+- {2} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {3} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {4} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,2} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,3} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,4} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,2} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,3} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,4} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {2,3} passed 108/132 {"threw TypeError":24} 0.13s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {2,4} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {3,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1,2} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1,3} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,1,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,2,3} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,2,4} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {0,3,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,2,3} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,2,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {1,3,4} passed 108/132 {"threw TypeError":24} 0.14s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+- {2,3,4} passed 108/132 {"threw TypeError":24} 0.15s 
+    dllInsert_h0(this, i, x, created0) = x | dllInsert_h1(this, i, x, created0, hole0) = nthNext(this, (i + 1)) | dllInsert_h2(this, i, x, created0, hole0, hole1) = hole1.prev
+
+### dllPrepend (alt) stages {"passed":41}; correct by size 6/6 15/15 20/20
+correct: {1}、{2}、{3}、{4}、{5}、{6}、{1,2}、{1,3}、{1,4}、{1,5}、{1,6}、{2,3}、{2,4}、{2,5}、{2,6}、{3,4}、{3,5}、{3,6}、{4,5}、{4,6}、{5,6}、{1,2,3}、{1,2,4}、{1,2,5}、{1,2,6}、{1,3,4}、{1,3,5}、{1,3,6}、{1,4,5}、{1,4,6}、{1,5,6}、{2,3,4}、{2,3,5}、{2,3,6}、{2,4,5}、{2,4,6}、{2,5,6}、{3,4,5}、{3,4,6}、{3,5,6}、{4,5,6}
+- {1} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,4} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,5} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,4} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,4} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4,5} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {5,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,3} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,4} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,2,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3,4} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3,5} passed 24/24  0.12s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,3,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,4,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,4,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {1,5,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3,4} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,3,6} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,4,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,4,6} passed 24/24  0.17s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {2,5,6} passed 24/24  0.11s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,4,5} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,4,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {3,5,6} passed 24/24  0.09s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+- {4,5,6} passed 24/24  0.1s 
+    dllPrepend_h0(this, x, created0) = x | dllPrepend_h1(this, x, created0, hole0) = this
+
+### diagnostics (alt)
+- dllInsert {5} passed 24/132 
+- dllInsert {2,5} rejected  
+- dllInsert {0,3,5} rejected  

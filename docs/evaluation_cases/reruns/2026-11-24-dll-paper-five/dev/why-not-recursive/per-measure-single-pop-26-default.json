@@ -1,0 +1,16 @@
+{
+ "task": "popBack_h0",
+ "timeoutMs": "default",
+ "ms": 34,
+ "perMeasure": [
+  {
+   "measure": [
+    "next"
+   ],
+   "cost": 18,
+   "depth": 8,
+   "term": "if isNull(nthNextRef(@thisRef, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef))"
+  }
+ ],
+ "chosen": "if isNull(nthNextRef(@thisRef, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef))"
+}

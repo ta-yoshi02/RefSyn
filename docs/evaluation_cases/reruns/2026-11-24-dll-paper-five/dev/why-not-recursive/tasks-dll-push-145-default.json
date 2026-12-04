@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "dllPushBack_h0",
+    "category": "refsyn",
+    "classes": [
+      {
+        "name": "DNode",
+        "fields": {
+          "next": "Ref[Object[DNode]]",
+          "prev": "Ref[Object[DNode]]",
+          "val": "Ref[Int]"
+        }
+      }
+    ],
+    "exposeClassComponents": false,
+    "autoClassFieldComponents": true,
+    "strictFieldAccess": true,
+    "signature": {
+      "returnType": "Int",
+      "args": [
+        {
+          "name": "x",
+          "type": "Int"
+        },
+        {
+          "name": "created0",
+          "type": "Ref[Object[DNode]]"
+        }
+      ],
+      "autoExpandClassSignature": {
+        "className": "DNode",
+        "thisRefName": "thisRef",
+        "classHeapName": "nodeHeap",
+        "fieldHeapNames": {
+          "next": "nextHeap",
+          "prev": "prevHeap",
+          "val": "valHeap"
+        }
+      }
+    },
+    "components": [
+      {
+        "name": "isNull",
+        "kind": "libraryRef",
+        "ref": "isNull"
+      },
+      {
+        "name": "equal",
+        "kind": "libraryRef",
+        "ref": "equal"
+      },
+      {
+        "name": "and",
+        "kind": "libraryRef",
+        "ref": "and"
+      },
+      {
+        "name": "or",
+        "kind": "libraryRef",
+        "ref": "or"
+      },
+      {
+        "name": "not",
+        "kind": "libraryRef",
+        "ref": "not"
+      },
+      {
+        "name": "isZero",
+        "kind": "libraryRef",
+        "ref": "isZero"
+      },
+      {
+        "name": "isNonNeg",
+        "kind": "libraryRef",
+        "ref": "isNonNeg"
+      },
+      {
+        "name": "zero",
+        "kind": "libraryRef",
+        "ref": "zero"
+      },
+      {
+        "name": "inc",
+        "kind": "libraryRef",
+        "ref": "inc"
+      },
+      {
+        "name": "dec",
+        "kind": "libraryRef",
+        "ref": "dec"
+      },
+      {
+        "name": "nthNextRef",
+        "kind": "libraryRef",
+        "ref": "nthNextRef"
+      }
+    ],
+    "examples": [
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            14,
+            {
+              "error": true
+            }
+          ],
+          50,
+          {
+            "ref": 1
+          }
+        ],
+        50
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "prev": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "prev": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": 0
+            },
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            0,
+            31,
+            -5,
+            17,
+            {
+              "error": true
+            }
+          ],
+          57,
+          {
+            "ref": 4
+          }
+        ],
+        57
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "prev": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "prev": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 4
+                  },
+                  "prev": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": 3
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": 0
+            },
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            17,
+            42,
+            9,
+            -12,
+            26,
+            {
+              "error": true
+            }
+          ],
+          64,
+          {
+            "ref": 5
+          }
+        ],
+        64
+      ]
+    ],
+    "refsynMeta": {
+      "jsMethodName": "dllPushBack_h0",
+      "className": "DNode",
+      "thisRefName": "thisRef",
+      "classHeapName": "nodeHeap",
+      "valueFields": [
+        "val"
+      ],
+      "pointerFields": [
+        "next",
+        "prev"
+      ],
+      "boolFields": [],
+      "fieldHeapNames": {
+        "next": "nextHeap",
+        "prev": "prevHeap",
+        "val": "valHeap"
+      },
+      "explicitArgs": [
+        {
+          "name": "x",
+          "legacyType": "Int",
+          "taskType": "Int"
+        },
+        {
+          "name": "created0",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[DNode]]"
+        }
+      ]
+    }
+  },
+  {
+    "name": "dllPushBack_h1",
+    "category": "refsyn",
+    "classes": [
+      {
+        "name": "DNode",
+        "fields": {
+          "next": "Ref[Object[DNode]]",
+          "prev": "Ref[Object[DNode]]",
+          "val": "Ref[Int]"
+        }
+      }
+    ],
+    "exposeClassComponents": false,
+    "autoClassFieldComponents": true,
+    "strictFieldAccess": true,
+    "signature": {
+      "returnType": "Ref[Object[DNode]]",
+      "args": [
+        {
+          "name": "x",
+          "type": "Int"
+        },
+        {
+          "name": "created0",
+          "type": "Ref[Object[DNode]]"
+        },
+        {
+          "name": "hole0",
+          "type": "Int"
+        }
+      ],
+      "autoExpandClassSignature": {
+        "className": "DNode",
+        "thisRefName": "thisRef",
+        "classHeapName": "nodeHeap",
+        "fieldHeapNames": {
+          "next": "nextHeap",
+          "prev": "prevHeap",
+          "val": "valHeap"
+        }
+      }
+    },
+    "components": [
+      {
+        "name": "isNull",
+        "kind": "libraryRef",
+        "ref": "isNull"
+      },
+      {
+        "name": "equal",
+        "kind": "libraryRef",
+        "ref": "equal"
+      },
+      {
+        "name": "and",
+        "kind": "libraryRef",
+        "ref": "and"
+      },
+      {
+        "name": "or",
+        "kind": "libraryRef",
+        "ref": "or"
+      },
+      {
+        "name": "not",
+        "kind": "libraryRef",
+        "ref": "not"
+      },
+      {
+        "name": "isZero",
+        "kind": "libraryRef",
+        "ref": "isZero"
+      },
+      {
+        "name": "isNonNeg",
+        "kind": "libraryRef",
+        "ref": "isNonNeg"
+      },
+      {
+        "name": "zero",
+        "kind": "libraryRef",
+        "ref": "zero"
+      },
+      {
+        "name": "inc",
+        "kind": "libraryRef",
+        "ref": "inc"
+      },
+      {
+        "name": "dec",
+        "kind": "libraryRef",
+        "ref": "dec"
+      },
+      {
+        "name": "nthNextRef",
+        "kind": "libraryRef",
+        "ref": "nthNextRef"
+      }
+    ],
+    "examples": [
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            14,
+            {
+              "error": true
+            }
+          ],
+          50,
+          {
+            "ref": 1
+          },
+          50
+        ],
+        {
+          "ref": 0
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "prev": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "prev": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": 0
+            },
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            0,
+            31,
+            -5,
+            17,
+            {
+              "error": true
+            }
+          ],
+          57,
+          {
+            "ref": 4
+          },
+          57
+        ],
+        {
+          "ref": 3
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "prev": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "prev": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": 4
+                  },
+                  "prev": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": 3
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "DNode",
+                "fields": {
+                  "next": {
+                    "ref": -1
+                  },
+                  "prev": {
+                    "ref": -1
+                  },
+                  "val": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": 0
+            },
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": -1
+            }
+          ],
+          [
+            17,
+            42,
+            9,
+            -12,
+            26,
+            {
+              "error": true
+            }
+          ],
+          64,
+          {
+            "ref": 5
+          },
+          64
+        ],
+        {
+          "ref": 4
+        }
+      ]
+    ],
+    "refsynMeta": {
+      "jsMethodName": "dllPushBack_h1",
+      "className": "DNode",
+      "thisRefName": "thisRef",
+      "classHeapName": "nodeHeap",
+      "valueFields": [
+        "val"
+      ],
+      "pointerFields": [
+        "next",
+        "prev"
+      ],
+      "boolFields": [],
+      "fieldHeapNames": {
+        "next": "nextHeap",
+        "prev": "prevHeap",
+        "val": "valHeap"
+      },
+      "explicitArgs": [
+        {
+          "name": "x",
+          "legacyType": "Int",
+          "taskType": "Int"
+        },
+        {
+          "name": "created0",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[DNode]]"
+        },
+        {
+          "name": "hole0",
+          "legacyType": "Int",
+          "taskType": "Int"
+        }
+      ]
+    }
+  }
+]

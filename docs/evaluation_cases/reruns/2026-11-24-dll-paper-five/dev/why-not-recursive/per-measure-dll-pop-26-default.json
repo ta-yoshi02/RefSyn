@@ -1,0 +1,33 @@
+{
+ "task": "dllPopBack_h0",
+ "timeoutMs": "default",
+ "ms": 119,
+ "perMeasure": [
+  {
+   "measure": [
+    "next"
+   ],
+   "cost": 18,
+   "depth": 9,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  },
+  {
+   "measure": [
+    "prev"
+   ],
+   "cost": 18,
+   "depth": 9,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  },
+  {
+   "measure": [
+    "next",
+    "prev"
+   ],
+   "cost": 18,
+   "depth": 9,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  }
+ ],
+ "chosen": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+}

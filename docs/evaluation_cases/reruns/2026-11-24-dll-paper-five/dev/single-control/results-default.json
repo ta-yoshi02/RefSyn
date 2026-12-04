@@ -1,0 +1,2998 @@
+{
+ "pinned": "24540083f11989c1ac21f0ce4ac99368351aa75c43bc09e02b4cb9a6e2b732d9",
+ "rows": [
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    3
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    5
+   ],
+   "seconds": 0.14,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero())))))"
+   },
+   "recursive": false,
+   "heldout": "0/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    6
+   ],
+   "seconds": 0.14,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero()))))))"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    2
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "6/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    3
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "6/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "6/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    5
+   ],
+   "seconds": 0.15,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    6
+   ],
+   "seconds": 0.17,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "6/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    3
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "4/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    5
+   ],
+   "seconds": 0.14,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    6
+   ],
+   "seconds": 0.17,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "4/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    3,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   "recursive": false,
+   "heldout": "2/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    3,
+    5
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   "recursive": false,
+   "heldout": "2/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    3,
+    6
+   ],
+   "seconds": 0.17,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    4,
+    5
+   ],
+   "seconds": 0.14,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    4,
+    6
+   ],
+   "seconds": 0.17,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+   },
+   "recursive": false,
+   "heldout": "4/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    5,
+    6
+   ],
+   "seconds": 0.16,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero())))))"
+   },
+   "recursive": false,
+   "heldout": "1/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    2,
+    3
+   ],
+   "seconds": 0.15,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "4/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    2,
+    4
+   ],
+   "seconds": 0.15,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "5/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    2,
+    5
+   ],
+   "seconds": 0.18,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "2/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    2,
+    6
+   ],
+   "seconds": 0.27,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(zero())))))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "4/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    3,
+    4
+   ],
+   "seconds": 0.23,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "6/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    3,
+    5
+   ],
+   "seconds": 0.26,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else if hasNext(@thisRef, @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "3/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    3,
+    6
+   ],
+   "seconds": 0.37,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    4,
+    5
+   ],
+   "seconds": 0.35,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    4,
+    6
+   ],
+   "seconds": 0.36,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    1,
+    5,
+    6
+   ],
+   "seconds": 0.35,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    3,
+    4
+   ],
+   "seconds": 0.34,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "21/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    3,
+    5
+   ],
+   "seconds": 0.63,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "21/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    3,
+    6
+   ],
+   "seconds": 0.65,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "21/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    4,
+    5
+   ],
+   "seconds": 0.62,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "21/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    4,
+    6
+   ],
+   "seconds": 0.64,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "21/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    2,
+    5,
+    6
+   ],
+   "seconds": 0.56,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "21/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    3,
+    4,
+    5
+   ],
+   "seconds": 0.39,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "18/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    3,
+    4,
+    6
+   ],
+   "seconds": 0.7,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "18/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    3,
+    5,
+    6
+   ],
+   "seconds": 0.63,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "18/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "append",
+   "lengths": [
+    4,
+    5,
+    6
+   ],
+   "seconds": 0.36,
+   "validation": "passed",
+   "terms": {
+    "append_h0": "append_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "append_h1": "append_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero())))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else append_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @x, @thisRef, @x)"
+   },
+   "recursive": true,
+   "heldout": "15/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "3/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    3
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "3/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   "recursive": false,
+   "heldout": "3/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    5
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+   },
+   "recursive": false,
+   "heldout": "0/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero())))))"
+   },
+   "recursive": false,
+   "heldout": "3/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    3
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "2/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "3/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    5
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else @thisRef"
+   },
+   "recursive": false,
+   "heldout": "2/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "21/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    3,
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "4/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    3,
+    5
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "3/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    3,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "3/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    4,
+    5
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   "recursive": false,
+   "heldout": "2/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    4,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))"
+   },
+   "recursive": false,
+   "heldout": "2/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    5,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))"
+   },
+   "recursive": false,
+   "heldout": "0/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    3,
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "21/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    3,
+    5
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "21/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    3,
+    6
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "21/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    4,
+    5
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "21/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    4,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "21/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    2,
+    5,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))) then @thisRef else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "21/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    3,
+    4,
+    5
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "18/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    3,
+    4,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "18/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    3,
+    5,
+    6
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "18/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "popBack",
+   "lengths": [
+    4,
+    5,
+    6
+   ],
+   "seconds": 0.14,
+   "validation": "passed",
+   "terms": {
+    "popBack_h0": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero())))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else popBack_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap)"
+   },
+   "recursive": true,
+   "heldout": "15/21"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    3
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    4
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    5
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    2
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    3
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    4
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    5
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    3
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    4
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    5
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    3,
+    4
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    3,
+    5
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    3,
+    6
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    4,
+    5
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    4,
+    6
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    5,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    2,
+    3
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    2,
+    4
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    2,
+    5
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    2,
+    6
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    3,
+    4
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    3,
+    5
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    3,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    4,
+    5
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    4,
+    6
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    1,
+    5,
+    6
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    3,
+    4
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    3,
+    5
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    3,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    4,
+    5
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    4,
+    6
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    2,
+    5,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    3,
+    4,
+    5
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    3,
+    4,
+    6
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    3,
+    5,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "prepend",
+   "lengths": [
+    4,
+    5,
+    6
+   ],
+   "seconds": 0.09,
+   "validation": "passed",
+   "terms": {
+    "prepend_h0": "prepend_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>]): Int =\n  @x",
+    "prepend_h1": "prepend_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/24"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  @thisRef",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "24/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "21/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    2
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    3
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    1
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  if isZero(@a) then @thisRef else nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "45/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    2
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    3
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    2
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    3
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    2,
+    3
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    2,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    2,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    3,
+    4
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    3,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    4,
+    5
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    1,
+    2
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    1,
+    3
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    1,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    1,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    2,
+    3
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    2,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    2,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    3,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    3,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    0,
+    4,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    2,
+    3
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    2,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    2,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    3,
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    3,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    1,
+    4,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    2,
+    3,
+    4
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    2,
+    3,
+    5
+   ],
+   "seconds": 0.1,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    2,
+    4,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "setAt",
+   "lengths": [
+    3,
+    4,
+    5
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "setAt_h0": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @a)",
+    "setAt_h1": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  @thisRef"
+   },
+   "recursive": false,
+   "heldout": "24/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    1
+   ],
+   "seconds": 0.11,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "21/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    2
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    3
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    1
+   ],
+   "seconds": 0.14,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  if isZero(@i) then @thisRef else nextOf(@thisRef, @nodeHeap, @nodeHeap)"
+   },
+   "recursive": false,
+   "heldout": "45/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    2
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    3
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    1,
+    2
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    1,
+    3
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    1,
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    2,
+    3
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    2,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    3,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    1,
+    2
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    1,
+    3
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    1,
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    2,
+    3
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    2,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    0,
+    3,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    1,
+    2,
+    3
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    1,
+    2,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    1,
+    3,
+    4
+   ],
+   "seconds": 0.13,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  },
+  {
+   "values": "default",
+   "library": "nth (working tree)",
+   "method": "insert",
+   "lengths": [
+    2,
+    3,
+    4
+   ],
+   "seconds": 0.12,
+   "validation": "passed",
+   "terms": {
+    "insert_h0": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+    "insert_h1": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "insert_h2": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)"
+   },
+   "recursive": false,
+   "heldout": "132/132"
+  }
+ ]
+}

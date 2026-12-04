@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 2,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "dllPopBack_h0",
+   "success": true,
+   "rendered": "dllPopBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int]): Ref[Object<DNode>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero()))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+   "error": null
+  },
+  {
+   "name": "dllPopBack_h1",
+   "success": true,
+   "rendered": "dllPopBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @hole0: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ],
+ "code": [
+  "dllPopBack_h0() { return (((this).val === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1))) : ((this).next); }",
+  "dllPopBack_h1(hole0) { return (hole0).next; }"
+ ],
+ "composed_method_code": "dllPopBack() {\n    const hole0 = this.dllPopBack_h0();\n    const hole1 = this.dllPopBack_h1(hole0);\n    hole0.next = null;\n    hole1.prev = null;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllPopBack_1795494223_802742000_p77831_0.json"
+}

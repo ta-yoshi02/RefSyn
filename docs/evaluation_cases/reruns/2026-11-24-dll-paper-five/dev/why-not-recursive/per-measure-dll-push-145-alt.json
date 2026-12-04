@@ -1,0 +1,39 @@
+{
+ "task": "dllPushBack_h1",
+ "timeoutMs": "default",
+ "ms": 1229,
+ "perMeasure": [
+  {
+   "measure": [
+    "next"
+   ],
+   "cost": 19,
+   "depth": 12,
+   "term": "if isNull(nextOf(@thisRef)) then @thisRef else dllPushBack_h1(nextOf(@thisRef), @x, @thisRef, @x)"
+  },
+  {
+   "measure": [
+    "prev"
+   ],
+   "cost": 35,
+   "depth": 12,
+   "term": "if isNull(nextOf(@thisRef)) then @thisRef else if isNull(nthNextRef(@thisRef, inc(inc(inc(inc(zero())))))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else nthNextRef(@thisRef, inc(inc(inc(inc(zero())))))"
+  },
+  {
+   "measure": [
+    "next",
+    "prev"
+   ],
+   "cost": 35,
+   "depth": 12,
+   "term": "if isNull(nextOf(@thisRef)) then @thisRef else if isNull(nthNextRef(@thisRef, inc(inc(inc(inc(zero())))))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else nthNextRef(@thisRef, inc(inc(inc(inc(zero())))))"
+  },
+  {
+   "measure": "scalar-args",
+   "cost": 35,
+   "depth": 12,
+   "term": "if isNull(nextOf(@thisRef)) then @thisRef else if isNull(nthNextRef(@thisRef, inc(inc(inc(inc(zero())))))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else nthNextRef(@thisRef, inc(inc(inc(inc(zero())))))"
+  }
+ ],
+ "chosen": "if isNull(nextOf(@thisRef)) then @thisRef else dllPushBack_h1(nextOf(@thisRef), @x, @thisRef, @x)"
+}

@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 2,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "dllPushBack_h0",
+   "success": true,
+   "rendered": "dllPushBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "dllPushBack_h1",
+   "success": true,
+   "rendered": "dllPushBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  if isZero(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero()))))) else nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ],
+ "code": [
+  "dllPushBack_h0(x, created0) { return x; }",
+  "dllPushBack_h1(x, created0, hole0) { return (((this).val === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((((0 + 1) + 1) + 1) + 1))) : ((this).next); }"
+ ],
+ "composed_method_code": "dllPushBack(x) {\n    const created0 = new DNode();\n    const hole0 = this.dllPushBack_h0(x, created0);\n    const hole1 = this.dllPushBack_h1(x, created0, hole0);\n    created0.val = hole0;\n    created0.prev = hole1;\n    hole1.next = created0;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllPushBack_1795494194_187804000_p77135_0.json"
+}

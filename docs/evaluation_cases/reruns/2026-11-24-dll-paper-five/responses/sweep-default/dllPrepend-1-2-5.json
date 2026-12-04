@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "dllPrepend_h0",
+   "success": true,
+   "rendered": "dllPrepend_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "dllPrepend_h1",
+   "success": true,
+   "rendered": "dllPrepend_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  @thisRef",
+   "error": null
+  }
+ ],
+ "code": [
+  "dllPrepend_h0(x, created0) { return x; }",
+  "dllPrepend_h1(x, created0, hole0) { return this; }"
+ ],
+ "composed_method_code": "dllPrepend(x) {\n    const created0 = new DNode();\n    const hole0 = this.dllPrepend_h0(x, created0);\n    const hole1 = this.dllPrepend_h1(x, created0, hole0);\n    created0.val = hole0;\n    created0.next = hole1;\n    hole1.prev = created0;\n    return created0;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllPrepend_1795494252_533614000_p79655_0.json"
+}

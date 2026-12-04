@@ -1,0 +1,39 @@
+{
+ "task": "dllPushBack_h1",
+ "timeoutMs": "default",
+ "ms": 312,
+ "perMeasure": [
+  {
+   "measure": [
+    "next"
+   ],
+   "cost": 31,
+   "depth": 11,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else if hasNext(@thisRef) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  },
+  {
+   "measure": [
+    "prev"
+   ],
+   "cost": 31,
+   "depth": 11,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else if hasNext(@thisRef) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  },
+  {
+   "measure": [
+    "next",
+    "prev"
+   ],
+   "cost": 31,
+   "depth": 11,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else if hasNext(@thisRef) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  },
+  {
+   "measure": "scalar-args",
+   "cost": 31,
+   "depth": 11,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else if hasNext(@thisRef) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  }
+ ],
+ "chosen": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else if hasNext(@thisRef) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+}

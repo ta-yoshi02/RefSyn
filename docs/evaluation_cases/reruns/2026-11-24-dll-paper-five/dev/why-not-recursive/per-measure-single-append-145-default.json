@@ -1,0 +1,22 @@
+{
+ "task": "append_h1",
+ "timeoutMs": "default",
+ "ms": 251,
+ "perMeasure": [
+  {
+   "measure": [
+    "next"
+   ],
+   "cost": 18,
+   "depth": 11,
+   "term": "if isNull(nextOf(@thisRef)) then @thisRef else append_h1(nextOf(@thisRef), @x, @thisRef, @x)"
+  },
+  {
+   "measure": "scalar-args",
+   "cost": 31,
+   "depth": 11,
+   "term": "if isZero(loadInt(valOf(@thisRef))) then nthNextRef(@thisRef, inc(inc(inc(zero())))) else if hasNext(@thisRef) then nthNextRef(@thisRef, inc(inc(inc(inc(zero()))))) else @thisRef"
+  }
+ ],
+ "chosen": "if isNull(nextOf(@thisRef)) then @thisRef else append_h1(nextOf(@thisRef), @x, @thisRef, @x)"
+}

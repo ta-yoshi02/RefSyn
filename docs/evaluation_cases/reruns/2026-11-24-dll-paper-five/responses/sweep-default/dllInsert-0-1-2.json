@@ -1,0 +1,34 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "dllInsert_h0",
+   "success": true,
+   "rendered": "dllInsert_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x",
+   "error": null
+  },
+  {
+   "name": "dllInsert_h1",
+   "success": true,
+   "rendered": "dllInsert_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+   "error": null
+  },
+  {
+   "name": "dllInsert_h2",
+   "success": true,
+   "rendered": "dllInsert_h2(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @i: Int, @x: Int, @created0: Ref[Object<DNode>], @hole0: Int, @hole1: Ref[Object<DNode>]): Ref[Object<DNode>] =\n  prevOf(@hole1, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ],
+ "code": [
+  "dllInsert_h0(i, x, created0) { return x; }",
+  "dllInsert_h1(i, x, created0, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1)); }",
+  "dllInsert_h2(i, x, created0, hole0, hole1) { return (hole1).prev; }"
+ ],
+ "composed_method_code": "dllInsert(i, x) {\n    const created0 = new DNode();\n    const hole0 = this.dllInsert_h0(i, x, created0);\n    const hole1 = this.dllInsert_h1(i, x, created0, hole0);\n    const hole2 = this.dllInsert_h2(i, x, created0, hole0, hole1);\n    created0.val = hole0;\n    created0.next = hole1;\n    created0.prev = hole2;\n    hole2.next = created0;\n    hole1.prev = created0;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/dllInsert_1795494244_809736000_p79094_0.json"
+}
