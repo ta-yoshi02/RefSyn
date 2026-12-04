@@ -228,6 +228,661 @@
   },
   "comparison": {
     "cases": 15,
-    "mismatches": []
+    "mismatches": [
+      {
+        "actual": {
+          "args": [
+            3,
+            -17
+          ],
+          "objects": {
+            "created0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing3"
+                  }
+                ],
+                [
+                  "val",
+                  -17
+                ]
+              ]
+            },
+            "existing0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing1"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing1": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing2"
+                  }
+                ],
+                [
+                  "val",
+                  0
+                ]
+              ]
+            },
+            "existing2": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "created0"
+                  }
+                ],
+                [
+                  "val",
+                  53
+                ]
+              ]
+            },
+            "existing3": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing4"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing4": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  null
+                ],
+                [
+                  "val",
+                  89
+                ]
+              ]
+            }
+          },
+          "outcome": {
+            "returned": {
+              "undefined": true
+            }
+          },
+          "receiver": {
+            "ref": "existing0"
+          },
+          "roots": {
+            "alias": {
+              "ref": "existing0"
+            },
+            "middle": {
+              "ref": "existing2"
+            },
+            "receiver": {
+              "ref": "existing0"
+            }
+          }
+        },
+        "case": "head, length 5, args [3,-17]",
+        "expected": {
+          "args": [
+            3,
+            -17
+          ],
+          "objects": {
+            "created0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing4"
+                  }
+                ],
+                [
+                  "val",
+                  -17
+                ]
+              ]
+            },
+            "existing0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing1"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing1": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing2"
+                  }
+                ],
+                [
+                  "val",
+                  0
+                ]
+              ]
+            },
+            "existing2": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing3"
+                  }
+                ],
+                [
+                  "val",
+                  53
+                ]
+              ]
+            },
+            "existing3": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "created0"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing4": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  null
+                ],
+                [
+                  "val",
+                  89
+                ]
+              ]
+            }
+          },
+          "outcome": {
+            "returned": {
+              "undefined": true
+            }
+          },
+          "receiver": {
+            "ref": "existing0"
+          },
+          "roots": {
+            "alias": {
+              "ref": "existing0"
+            },
+            "middle": {
+              "ref": "existing2"
+            },
+            "receiver": {
+              "ref": "existing0"
+            }
+          }
+        }
+      },
+      {
+        "actual": {
+          "args": [
+            4,
+            -82
+          ],
+          "objects": {
+            "created0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing3"
+                  }
+                ],
+                [
+                  "val",
+                  -82
+                ]
+              ]
+            },
+            "existing0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing1"
+                  }
+                ],
+                [
+                  "val",
+                  0
+                ]
+              ]
+            },
+            "existing1": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing2"
+                  }
+                ],
+                [
+                  "val",
+                  46
+                ]
+              ]
+            },
+            "existing10": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  null
+                ],
+                [
+                  "val",
+                  6
+                ]
+              ]
+            },
+            "existing2": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "created0"
+                  }
+                ],
+                [
+                  "val",
+                  39
+                ]
+              ]
+            },
+            "existing3": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing4"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing4": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing5"
+                  }
+                ],
+                [
+                  "val",
+                  0
+                ]
+              ]
+            },
+            "existing5": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing6"
+                  }
+                ],
+                [
+                  "val",
+                  53
+                ]
+              ]
+            },
+            "existing6": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing7"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing7": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  null
+                ],
+                [
+                  "val",
+                  89
+                ]
+              ]
+            },
+            "existing8": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing4"
+                  }
+                ],
+                [
+                  "val",
+                  77
+                ]
+              ]
+            },
+            "existing9": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing10"
+                  }
+                ],
+                [
+                  "val",
+                  -5
+                ]
+              ]
+            }
+          },
+          "outcome": {
+            "returned": {
+              "undefined": true
+            }
+          },
+          "receiver": {
+            "ref": "existing0"
+          },
+          "roots": {
+            "alias": {
+              "ref": "existing0"
+            },
+            "branch": {
+              "ref": "existing8"
+            },
+            "detached": {
+              "ref": "existing9"
+            },
+            "middle": {
+              "ref": "existing4"
+            },
+            "receiver": {
+              "ref": "existing0"
+            }
+          }
+        },
+        "case": "shared, length 8, args [4,-82]",
+        "expected": {
+          "args": [
+            4,
+            -82
+          ],
+          "objects": {
+            "created0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing5"
+                  }
+                ],
+                [
+                  "val",
+                  -82
+                ]
+              ]
+            },
+            "existing0": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing1"
+                  }
+                ],
+                [
+                  "val",
+                  0
+                ]
+              ]
+            },
+            "existing1": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing2"
+                  }
+                ],
+                [
+                  "val",
+                  46
+                ]
+              ]
+            },
+            "existing10": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  null
+                ],
+                [
+                  "val",
+                  6
+                ]
+              ]
+            },
+            "existing2": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing3"
+                  }
+                ],
+                [
+                  "val",
+                  39
+                ]
+              ]
+            },
+            "existing3": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing4"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing4": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "created0"
+                  }
+                ],
+                [
+                  "val",
+                  0
+                ]
+              ]
+            },
+            "existing5": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing6"
+                  }
+                ],
+                [
+                  "val",
+                  53
+                ]
+              ]
+            },
+            "existing6": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing7"
+                  }
+                ],
+                [
+                  "val",
+                  -27
+                ]
+              ]
+            },
+            "existing7": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  null
+                ],
+                [
+                  "val",
+                  89
+                ]
+              ]
+            },
+            "existing8": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing4"
+                  }
+                ],
+                [
+                  "val",
+                  77
+                ]
+              ]
+            },
+            "existing9": {
+              "class": "Node",
+              "fields": [
+                [
+                  "next",
+                  {
+                    "ref": "existing10"
+                  }
+                ],
+                [
+                  "val",
+                  -5
+                ]
+              ]
+            }
+          },
+          "outcome": {
+            "returned": {
+              "undefined": true
+            }
+          },
+          "receiver": {
+            "ref": "existing0"
+          },
+          "roots": {
+            "alias": {
+              "ref": "existing0"
+            },
+            "branch": {
+              "ref": "existing8"
+            },
+            "detached": {
+              "ref": "existing9"
+            },
+            "middle": {
+              "ref": "existing4"
+            },
+            "receiver": {
+              "ref": "existing0"
+            }
+          }
+        }
+      }
+    ]
   }
 }

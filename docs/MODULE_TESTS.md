@@ -86,7 +86,7 @@ Kanon はクラスをコンストラクタ名で判定するが、比較器は p
 | `runtime/whole-method-validation.mjs` | 実演前状態でメソッドを再実行し、期待状態と比べる | 参照の同一性、循環、undefined、constructor の既定値、戻り値。2つ目の実演だけの誤り、helper の出力例との不一致、型の違う同じラベルの値を拒否する。非停止を時間制限で打ち切る（`runtime/whole-method-validation.test.mjs`、23件） | 呼出し途中で元に戻した変更。監視対象外の副作用 |
 | `runtime/whole-method-validator-{client,worker}.mjs` | ブラウザで検証器を Worker 上で動かす | 終わらない検証の打切り、起動しない Worker を `unavailable` とすること、無関係なメッセージの無視（`web/src/lib/whole-method-validator.test.ts`） | 実ブラウザの Worker |
 | `scripts/compare_with_reference.mjs` | 合成解と参照実装を同じ入力で比べる | 正しい解と生成順の違う正しい解を受理する。誤った値、参照の複製、記録できない状態（実行前の入力、実行後の切り離された既存オブジェクトを含む）、余分な戻り値、フィールドの削除、切り離したノードの破壊、例外、終わらない呼出し、メソッド欠落を拒否する。終わらない参照はエラーにする（`tests/js/compare-with-reference.test.mjs`） | 呼出し途中の変更。到達できない生成物 |
-| `tests/js/list-method-differential.cjs` | `Obj`/`f`/`g` のリストで多数入力を比べる | 単発11,454入力、連続14,400呼出しで5メソッドが一致する（`whole_method_validation_tests`）。誤候補9種を拒否する（`tests/js/list-method-differential.test.cjs`） | `Obj`/`f`/`g` 以外のクラス |
+| `tests/js/list-method-differential.cjs` | `Obj`/`f`/`g` のリストで多数入力を比べる | 単発の比較と連続14,400呼出しで append、prepend、popBack が一致し、setAt と insert（添字を列挙する式）を食い違いとして検出する（`whole_method_validation_tests`）。誤候補9種を拒否する（`tests/js/list-method-differential.test.cjs`） | `Obj`/`f`/`g` 以外のクラス |
 
 ### ブラウザ版と Kanon
 
@@ -196,7 +196,8 @@ src の対応付け（null と既存の取り違え、フィールドの無視�
 
 | 記録 | 入力 | 結果 |
 | --- | ---: | --- |
-| insert、setAt、append、prepend（`2026-10-14-fresh-recording`） | 各15 | 全件一致 |
+| append、prepend（`2026-10-14-fresh-recording`） | 各15 | 全件一致 |
+| insert、setAt（同上） | 各15 | **2件で不一致**（下を参照） |
 | popBack（同上） | 12 | 全件一致 |
 | rotateRight（`2026-10-15-rotate-right-4demos-494d6d4`） | 12 | **8件で不一致** |
 
@@ -206,9 +207,13 @@ popBack は長さ2以上に限る。
 
 rotateRight の入力は、実演と同じく `this.left` と `this.left.right` が null でない木6種類である。
 
-insert の記録は、3実演の全6順列でも同じ15入力で全件一致する（`every_order_of_the_insert_demonstrations_adopts_a_method_that_matches_the_reference`）。
+insert と setAt の不一致は、ライブラリ部品を `isNull`、`equal`、`isZero`、`zero`、`inc`、`dec` だけにした（走査部品 `nthNextRef` をなくした）ためである。
+記録の3実演（insert は添字 0、2、1）からは、escher-ts が再帰ではなく添字を列挙する式を選び、長さ5と8の入力で参照と食い違う。
+`expected.json` はこの食い違いを期待値として記録している。
+
+insert の記録は、3実演の全6順列でも、記録の順序と同じ2入力で食い違う（`every_order_of_the_insert_demonstrations_adopts_methods_with_the_recorded_comparison`）。
 第3実演は `next` を先に書くので、これを先頭にした2順列ではテンプレートの書込み順と hole の番号が変わる。
-各順列で、hole の出力が、実演前状態から読んだ「挿入する値」「挿入位置の直前のノード」「その元の後続」の3つに（どの番号の hole かは問わず）一致すること、escher-ts が全 hole を合成すること、全体検証が3実演すべてで通ること、参照実装と一致することを確かめる。
+各順列で、hole の出力が、実演前状態から読んだ「挿入する値」「挿入位置の直前のノード」「その元の後続」の3つに（どの番号の hole かは問わず）一致すること、escher-ts が全 hole を合成すること、全体検証が3実演すべてで通ること、参照実装と食い違う入力が記録の順序と同じであることを確かめる。
 append の記録（第2実演が `next` を先に書く）も、全6順列で採用され15入力で一致する（hole の意味の照合はしない）。
 他の記録（setAt、prepend、popBack、rotateRight）は、どの実演も同じ順に書くので順列でテンプレートは変わらない。
 これは記録した実演とその順序の範囲の結果であり、別の実演集合での一般化は示さない。
@@ -237,7 +242,7 @@ append の記録（第2実演が `next` を先に書く）も、全6順列で採
 
 | 構造・メソッド | 記録（`reruns/` 以下） | 独立参照との一致 | 選択と別 | 範囲外の扱い | 常時テスト |
 | --- | --- | --- | --- | --- | --- |
-| 単方向リスト setAt、append、prepend、insert、popBack | `2026-10-15-off-demo-five-cases` | 実演の条件内 97/97（長さ1〜7） | 実演は追加しない | 別集計：setAt の `a=length` 0/7、popBack の長さ1 0/1（TypeError）、insert の末尾 7/7 | `recorded_stage_tests`（15/15、popBack 12/12）、`whole_method_validation_tests` の多数入力比較 |
+| 単方向リスト setAt、append、prepend、insert、popBack | `2026-10-15-off-demo-five-cases` | 実演の条件内 97/97（長さ1〜7） | 実演は追加しない | 別集計：setAt の `a=length` 0/7、popBack の長さ1 0/1（TypeError）、insert の末尾 7/7 | `recorded_stage_tests`（append・prepend 15/15、insert・setAt 13/15、popBack 12/12）、`whole_method_validation_tests` の多数入力比較 |
 | 同上（反例から実演を追加） | `2026-11-10-single-demo-progression` | insert 164/164、setAt 164/164、append 28/28、prepend 28/28、popBack 24/24（長さ 1〜16、親・途中・末尾・切離しの別名） | 別 | 反例として追加しようとした末尾挿入の実演1件（`interior, length 3, args [2,9]`）は、生成ノードの `next` を明示的に書かない操作列のため 3頂点/2書込みとなり、4頂点/3書込みの第1実演と非同型として拒否された。その操作列についての結果であり、末尾挿入一般の制限ではない（記録の README が明記） | なし（`holdout.py`） |
 | 単一実演 | `2026-11-10-single-demo-audit` | insert の単一実演 4/15、5/15、1/15 など | — | — | なし |
 | 双方向リスト unlink | `2026-10-30-dll-unlink` | 途中位置 15/15（長さ3〜7、入力は記録前に `plan.md` で固定） | 別 | 端の10位置は TypeError、数えない | なし |

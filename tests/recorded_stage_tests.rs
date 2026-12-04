@@ -522,12 +522,25 @@ fn insert_roles(request: &Json, k: usize) -> [Json; 3] {
 /// escher-ts, whole-method validation and comparison with `reference.mjs`. The first
 /// demonstration fixes the template's write order, and the third writes `next` first, so the
 /// orders give different templates, hole numbering and PBE inputs.
+///
+/// With the library components of `library_components` (no traversal component), the three
+/// recorded demonstrations (indices 0, 2, 1) let escher-ts list the indices instead of finding the
+/// recursion, so the adopted method differs from the reference on longer lists. Every order must
+/// fail on the same comparison cases as `expected.json` records for the recorded order.
 #[tokio::test]
-async fn every_order_of_the_insert_demonstrations_adopts_a_method_that_matches_the_reference() {
+async fn every_order_of_the_insert_demonstrations_adopts_methods_with_the_recorded_comparison() {
     let dir = Path::new(ROOT).join("tests/recordings/insert");
     let original: Json =
         serde_json::from_slice(&std::fs::read(dir.join("request.json")).unwrap()).unwrap();
     let roles: Vec<[Json; 3]> = (0..3).map(|k| insert_roles(&original, k)).collect();
+    let recorded: Json =
+        serde_json::from_slice(&std::fs::read(dir.join("expected.json")).unwrap()).unwrap();
+    let expected_cases: Vec<Json> = recorded["comparison"]["mismatches"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|m| m["case"].clone())
+        .collect();
     let orders = [
         [0, 1, 2],
         [0, 2, 1],
@@ -592,7 +605,11 @@ async fn every_order_of_the_insert_demonstrations_adopts_a_method_that_matches_t
             "order {order:?}: writes {fields:?}, comparison {comparison}\n{}",
             response.composed_method_code.as_deref().unwrap_or("")
         );
-        if comparison["cases"] != 15 || comparison["mismatches"] != json!([]) {
+        let cases: Vec<Json> = comparison["mismatches"]
+            .as_array()
+            .map(|mismatches| mismatches.iter().map(|m| m["case"].clone()).collect())
+            .unwrap_or_default();
+        if comparison["cases"] != 15 || cases != expected_cases {
             failures.push(format!("{order:?} comparison: {comparison}"));
         }
     }

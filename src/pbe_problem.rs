@@ -256,7 +256,7 @@ pub fn build(
                     field_heap_names: field_heap_names.clone(),
                 },
             },
-            components: library_components(uses_ints, !pointer_fields.is_empty()),
+            components: library_components(uses_ints),
             examples,
             refsyn_meta: EscherTaskMeta {
                 js_method_name: helper.clone(),
