@@ -1,0 +1,438 @@
+[
+ {
+  "case": "rotateRight3",
+  "factor": 3,
+  "seconds": 0.65,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "rotateRight_h0",
+    "success": true,
+    "ms": 5,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h1",
+    "success": true,
+    "ms": 38,
+    "term": "rightOf(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h2",
+    "success": true,
+    "ms": 7,
+    "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "26/26",
+  "mismatches": []
+ },
+ {
+  "case": "rotateRight4",
+  "factor": 3,
+  "seconds": 0.17,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "rotateRight_h0",
+    "success": true,
+    "ms": 5,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h1",
+    "success": true,
+    "ms": 30,
+    "term": "rightOf(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h2",
+    "success": true,
+    "ms": 6,
+    "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "26/26",
+  "mismatches": []
+ },
+ {
+  "case": "rotateLeft",
+  "factor": 3,
+  "seconds": 0.15,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "rotateLeft_h0",
+    "success": true,
+    "ms": 4,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "rotateLeft_h1",
+    "success": true,
+    "ms": 29,
+    "term": "leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "rotateLeft_h2",
+    "success": true,
+    "ms": 6,
+    "term": "rightOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "23/23",
+  "mismatches": []
+ },
+ {
+  "case": "swapChildren",
+  "factor": 3,
+  "seconds": 0.14,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "swapChildren_h0",
+    "success": true,
+    "ms": 4,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "swapChildren_h1",
+    "success": true,
+    "ms": 6,
+    "term": "rightOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "swapChildren_h2",
+    "success": true,
+    "ms": 8,
+    "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "42/42",
+  "mismatches": []
+ },
+ {
+  "case": "insertAfter",
+  "factor": 3,
+  "seconds": 0.13,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "insertAfter_h0",
+    "success": true,
+    "ms": 5,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "insertAfter_h1",
+    "success": true,
+    "ms": 2,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "insertAfter_h2",
+    "success": true,
+    "ms": 9,
+    "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "28/28",
+  "mismatches": []
+ },
+ {
+  "case": "unlink",
+  "factor": 3,
+  "seconds": 0.15,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "unlink_h0",
+    "success": true,
+    "ms": 11,
+    "term": "prevOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "unlink_h1",
+    "success": true,
+    "ms": 6,
+    "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "21/21",
+  "mismatches": []
+ },
+ {
+  "case": "union",
+  "factor": 3,
+  "seconds": 0.17,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "union_h0",
+    "success": true,
+    "ms": 33,
+    "term": "if isZero(loadInt(@rankHeap, rankOf(@thisRef, @nodeHeap, @rankHeap))) then @thisRef else if isZero(dec(dec(loadInt(@rankHeap, rankOf(@other, @nodeHeap, @rankHeap))))) then @thisRef else @other",
+    "error": null
+   },
+   {
+    "name": "union_h1",
+    "success": true,
+    "ms": 2,
+    "term": "if equal(@thisRef, @hole0) then @other else @thisRef",
+    "error": null
+   }
+  ],
+  "heldout": "18/24",
+  "mismatches": [
+   "ranks 1 3",
+   "ranks 2 3",
+   "ranks 3 2",
+   "ranks 1 3, chains under the roots",
+   "ranks 2 3, chains under the roots",
+   "ranks 3 2, chains under the roots"
+  ]
+ },
+ {
+  "case": "gen-moveToFront",
+  "factor": 3,
+  "seconds": 0.15,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "moveToFront_h0",
+    "success": true,
+    "ms": 23,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@i))",
+    "error": null
+   },
+   {
+    "name": "moveToFront_h1",
+    "success": true,
+    "ms": 9,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "error": null
+   },
+   {
+    "name": "moveToFront_h2",
+    "success": true,
+    "ms": 5,
+    "term": "nextOf(@hole0, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "moveToFront_h3",
+    "success": true,
+    "ms": 2,
+    "term": "@thisRef",
+    "error": null
+   }
+  ],
+  "heldout": "56/56",
+  "mismatches": []
+ },
+ {
+  "case": "gen-remove",
+  "factor": 3,
+  "seconds": 0.15,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "remove_h0",
+    "success": true,
+    "ms": 29,
+    "term": "if equal(@node, nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else remove_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @node)",
+    "error": null
+   },
+   {
+    "name": "remove_h1",
+    "success": true,
+    "ms": 1,
+    "term": "nextOf(@node, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "remove_h2",
+    "success": true,
+    "ms": 1,
+    "term": "@node",
+    "error": null
+   }
+  ],
+  "heldout": "72/72",
+  "mismatches": []
+ },
+ {
+  "case": "gen-unlinkAfter",
+  "factor": 3,
+  "seconds": 0.13,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "unlinkAfter_h0",
+    "success": true,
+    "ms": 3,
+    "term": "@prev",
+    "error": null
+   },
+   {
+    "name": "unlinkAfter_h1",
+    "success": true,
+    "ms": 16,
+    "term": "nthNextRef(@prev, @nodeHeap, @nextHeap, inc(inc(zero())))",
+    "error": null
+   },
+   {
+    "name": "unlinkAfter_h2",
+    "success": true,
+    "ms": 2,
+    "term": "nextOf(@prev, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "72/72",
+  "mismatches": []
+ },
+ {
+  "case": "gen-bstGet",
+  "factor": 3,
+  "seconds": 3.64,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "bstGet_h0",
+    "success": true,
+    "ms": 3523,
+    "term": "if not(leInt(@k, loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap)))) then leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if isNull(nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))) then @thisRef else leftOf(bstGet_h0(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @k), @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "36/122",
+  "mismatches": [
+   "tree 0 (860 633 1902 371 1207 1831), k 860",
+   "tree 0 (860 633 1902 371 1207 1831), k 633",
+   "tree 0 (860 633 1902 371 1207 1831), k 1902",
+   "tree 0 (860 633 1902 371 1207 1831), k 1831",
+   "tree 1 (1525 213 1766 708 1903 633 1902 2057), k 213",
+   "tree 1 (1525 213 1766 708 1903 633 1902 2057), k 1766",
+   "tree 1 (1525 213 1766 708 1903 633 1902 2057), k 708",
+   "tree 1 (1525 213 1766 708 1903 633 1902 2057), k 1903",
+   "tree 1 (1525 213 1766 708 1903 633 1902 2057), k 633",
+   "tree 1 (1525 213 1766 708 1903 633 1902 2057), k 1902",
+   "tree 1 (1525 213 1766 708 1903 633 1902 2057), k 2057",
+   "tree 4 (1144 1766 419 105 860 2057 1391 1412), k 1144",
+   "tree 4 (1144 1766 419 105 860 2057 1391 1412), k 1766",
+   "tree 4 (1144 1766 419 105 860 2057 1391 1412), k 419",
+   "tree 4 (1144 1766 419 105 860 2057 1391 1412), k 860",
+   "tree 4 (1144 1766 419 105 860 2057 1391 1412), k 2057",
+   "tree 4 (1144 1766 419 105 860 2057 1391 1412), k 1412",
+   "tree 5 (2057 213 1144), k 213",
+   "tree 5 (2057 213 1144), k 1144",
+   "tree 6 (1525 371 1027), k 371",
+   "tree 6 (1525 371 1027), k 1027",
+   "tree 7 (1831 105 1027 1525 860 1412), k 105",
+   "tree 7 (1831 105 1027 1525 860 1412), k 1027",
+   "tree 7 (1831 105 1027 1525 860 1412), k 1525",
+   "tree 7 (1831 105 1027 1525 860 1412), k 860",
+   "tree 7 (1831 105 1027 1525 860 1412), k 1412",
+   "tree 9 (633 1525 213 1638 1831), k 1525",
+   "tree 9 (633 1525 213 1638 1831), k 213",
+   "tree 9 (633 1525 213 1638 1831), k 1638",
+   "tree 9 (633 1525 213 1638 1831), k 1831",
+   "tree 10 (213 1902 633 1831 2057 371 1391 860 1412), k 1902",
+   "tree 10 (213 1902 633 1831 2057 371 1391 860 1412), k 1831",
+   "tree 10 (213 1902 633 1831 2057 371 1391 860 1412), k 2057",
+   "tree 10 (213 1902 633 1831 2057 371 1391 860 1412), k 371",
+   "tree 10 (213 1902 633 1831 2057 371 1391 860 1412), k 1391",
+   "tree 10 (213 1902 633 1831 2057 371 1391 860 1412), k 860",
+   "tree 10 (213 1902 633 1831 2057 371 1391 860 1412), k 1412",
+   "tree 11 (213 1831), k 1831",
+   "tree 13 (1766 1831 419 1412 1638 1144), k 1831",
+   "tree 13 (1766 1831 419 1412 1638 1144), k 419",
+   "tree 13 (1766 1831 419 1412 1638 1144), k 1412",
+   "tree 13 (1766 1831 419 1412 1638 1144), k 1638",
+   "tree 13 (1766 1831 419 1412 1638 1144), k 1144",
+   "tree 14 (105 1903), k 1903",
+   "tree 15 (105 1525 1766 2057 1903 419), k 1525",
+   "tree 15 (105 1525 1766 2057 1903 419), k 1766",
+   "tree 15 (105 1525 1766 2057 1903 419), k 2057",
+   "tree 15 (105 1525 1766 2057 1903 419), k 1903",
+   "tree 16 (105 1144 1412), k 1144",
+   "tree 16 (105 1144 1412), k 1412",
+   "tree 17 (1903 1525 371 213 1412 1638), k 1903",
+   "tree 17 (1903 1525 371 213 1412 1638), k 1525",
+   "tree 17 (1903 1525 371 213 1412 1638), k 371",
+   "tree 17 (1903 1525 371 213 1412 1638), k 213",
+   "tree 17 (1903 1525 371 213 1412 1638), k 1412",
+   "tree 17 (1903 1525 371 213 1412 1638), k 1638",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 419",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 1207",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 1903",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 1525",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 860",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 213",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 1144",
+   "tree 18 (419 1207 540 1903 1525 860 213 105 1144 1027), k 1027",
+   "tree 20 (1902 860 2057), k 860",
+   "tree 20 (1902 860 2057), k 2057",
+   "tree 22 (371 419 540), k 419",
+   "tree 22 (371 419 540), k 540",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 1638",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 1903",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 860",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 371",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 2057",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 1391",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 105",
+   "tree 23 (1638 1903 860 371 2057 1391 105 213), k 213",
+   "tree 24 (540 1903 371), k 1903",
+   "tree 24 (540 1903 371), k 371",
+   "tree 25 (213 1902 1766), k 1902",
+   "tree 27 (633 540 1525 105 860), k 633",
+   "tree 27 (633 540 1525 105 860), k 540",
+   "tree 27 (633 540 1525 105 860), k 1525",
+   "tree 28 (860 708 1902 1766 1903), k 708",
+   "tree 28 (860 708 1902 1766 1903), k 1902",
+   "tree 28 (860 708 1902 1766 1903), k 1903",
+   "tree 29 (1766 2057), k 2057"
+  ]
+ }
+]

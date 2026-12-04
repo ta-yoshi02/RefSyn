@@ -1,0 +1,896 @@
+[
+  {
+    "name": "cSetBefore_h0",
+    "category": "refsyn",
+    "classes": [
+      {
+        "name": "Node",
+        "fields": {
+          "next": "Ref[Object[Node]]",
+          "val": "Ref[Int]"
+        }
+      }
+    ],
+    "exposeClassComponents": false,
+    "autoClassFieldComponents": true,
+    "strictFieldAccess": true,
+    "signature": {
+      "returnType": "Ref[Object[Node]]",
+      "args": [
+        {
+          "name": "target",
+          "type": "Ref[Object[Node]]"
+        },
+        {
+          "name": "v",
+          "type": "Int"
+        }
+      ],
+      "autoExpandClassSignature": {
+        "className": "Node",
+        "thisRefName": "thisRef",
+        "classHeapName": "nodeHeap",
+        "fieldHeapNames": {
+          "next": "nextHeap",
+          "val": "valHeap"
+        }
+      }
+    },
+    "components": [
+      {
+        "name": "isNull",
+        "kind": "libraryRef",
+        "ref": "isNull"
+      },
+      {
+        "name": "equal",
+        "kind": "libraryRef",
+        "ref": "equal"
+      },
+      {
+        "name": "and",
+        "kind": "libraryRef",
+        "ref": "and"
+      },
+      {
+        "name": "or",
+        "kind": "libraryRef",
+        "ref": "or"
+      },
+      {
+        "name": "not",
+        "kind": "libraryRef",
+        "ref": "not"
+      },
+      {
+        "name": "isZero",
+        "kind": "libraryRef",
+        "ref": "isZero"
+      },
+      {
+        "name": "isNonNeg",
+        "kind": "libraryRef",
+        "ref": "isNonNeg"
+      },
+      {
+        "name": "zero",
+        "kind": "libraryRef",
+        "ref": "zero"
+      },
+      {
+        "name": "inc",
+        "kind": "libraryRef",
+        "ref": "inc"
+      },
+      {
+        "name": "dec",
+        "kind": "libraryRef",
+        "ref": "dec"
+      },
+      {
+        "name": "nthNextRef",
+        "kind": "libraryRef",
+        "ref": "nthNextRef"
+      }
+    ],
+    "examples": [
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            105,
+            213,
+            371
+          ],
+          {
+            "ref": 1
+          },
+          2000
+        ],
+        {
+          "ref": 0
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 4
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            540,
+            633,
+            708,
+            860,
+            1903
+          ],
+          {
+            "ref": 3
+          },
+          2001
+        ],
+        {
+          "ref": 2
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 4
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 5
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 6
+                  },
+                  "val": {
+                    "ref": 5
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 6
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": 5
+            },
+            {
+              "ref": 6
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            1903,
+            1027,
+            1144,
+            1207,
+            1391,
+            1412,
+            1525
+          ],
+          {
+            "ref": 0
+          },
+          2002
+        ],
+        {
+          "ref": 6
+        }
+      ]
+    ],
+    "refsynMeta": {
+      "jsMethodName": "cSetBefore_h0",
+      "className": "Node",
+      "thisRefName": "thisRef",
+      "classHeapName": "nodeHeap",
+      "valueFields": [
+        "val"
+      ],
+      "pointerFields": [
+        "next"
+      ],
+      "boolFields": [],
+      "fieldHeapNames": {
+        "next": "nextHeap",
+        "val": "valHeap"
+      },
+      "explicitArgs": [
+        {
+          "name": "target",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[Node]]"
+        },
+        {
+          "name": "v",
+          "legacyType": "Int",
+          "taskType": "Int"
+        }
+      ]
+    }
+  },
+  {
+    "name": "cSetBefore_h1",
+    "category": "refsyn",
+    "classes": [
+      {
+        "name": "Node",
+        "fields": {
+          "next": "Ref[Object[Node]]",
+          "val": "Ref[Int]"
+        }
+      }
+    ],
+    "exposeClassComponents": false,
+    "autoClassFieldComponents": true,
+    "strictFieldAccess": true,
+    "signature": {
+      "returnType": "Int",
+      "args": [
+        {
+          "name": "target",
+          "type": "Ref[Object[Node]]"
+        },
+        {
+          "name": "v",
+          "type": "Int"
+        },
+        {
+          "name": "hole0",
+          "type": "Ref[Object[Node]]"
+        }
+      ],
+      "autoExpandClassSignature": {
+        "className": "Node",
+        "thisRefName": "thisRef",
+        "classHeapName": "nodeHeap",
+        "fieldHeapNames": {
+          "next": "nextHeap",
+          "val": "valHeap"
+        }
+      }
+    },
+    "components": [
+      {
+        "name": "isNull",
+        "kind": "libraryRef",
+        "ref": "isNull"
+      },
+      {
+        "name": "equal",
+        "kind": "libraryRef",
+        "ref": "equal"
+      },
+      {
+        "name": "and",
+        "kind": "libraryRef",
+        "ref": "and"
+      },
+      {
+        "name": "or",
+        "kind": "libraryRef",
+        "ref": "or"
+      },
+      {
+        "name": "not",
+        "kind": "libraryRef",
+        "ref": "not"
+      },
+      {
+        "name": "isZero",
+        "kind": "libraryRef",
+        "ref": "isZero"
+      },
+      {
+        "name": "isNonNeg",
+        "kind": "libraryRef",
+        "ref": "isNonNeg"
+      },
+      {
+        "name": "zero",
+        "kind": "libraryRef",
+        "ref": "zero"
+      },
+      {
+        "name": "inc",
+        "kind": "libraryRef",
+        "ref": "inc"
+      },
+      {
+        "name": "dec",
+        "kind": "libraryRef",
+        "ref": "dec"
+      },
+      {
+        "name": "nthNextRef",
+        "kind": "libraryRef",
+        "ref": "nthNextRef"
+      }
+    ],
+    "examples": [
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            105,
+            213,
+            371
+          ],
+          {
+            "ref": 1
+          },
+          2000,
+          {
+            "ref": 0
+          }
+        ],
+        2000
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 4
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            540,
+            633,
+            708,
+            860,
+            1903
+          ],
+          {
+            "ref": 3
+          },
+          2001,
+          {
+            "ref": 2
+          }
+        ],
+        2001
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 1
+                  },
+                  "val": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 2
+                  },
+                  "val": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 3
+                  },
+                  "val": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 4
+                  },
+                  "val": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 5
+                  },
+                  "val": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 6
+                  },
+                  "val": {
+                    "ref": 5
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "Node",
+                "fields": {
+                  "next": {
+                    "ref": 0
+                  },
+                  "val": {
+                    "ref": 6
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": 5
+            },
+            {
+              "ref": 6
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            1903,
+            1027,
+            1144,
+            1207,
+            1391,
+            1412,
+            1525
+          ],
+          {
+            "ref": 0
+          },
+          2002,
+          {
+            "ref": 6
+          }
+        ],
+        2002
+      ]
+    ],
+    "refsynMeta": {
+      "jsMethodName": "cSetBefore_h1",
+      "className": "Node",
+      "thisRefName": "thisRef",
+      "classHeapName": "nodeHeap",
+      "valueFields": [
+        "val"
+      ],
+      "pointerFields": [
+        "next"
+      ],
+      "boolFields": [],
+      "fieldHeapNames": {
+        "next": "nextHeap",
+        "val": "valHeap"
+      },
+      "explicitArgs": [
+        {
+          "name": "target",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[Node]]"
+        },
+        {
+          "name": "v",
+          "legacyType": "Int",
+          "taskType": "Int"
+        },
+        {
+          "name": "hole0",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[Node]]"
+        }
+      ]
+    }
+  }
+]

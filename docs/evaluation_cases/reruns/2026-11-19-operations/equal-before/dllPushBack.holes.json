@@ -1,0 +1,14 @@
+[
+ {
+  "name": "dllPushBack_h0",
+  "success": true,
+  "rendered": "dllPushBack_h0(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>]): Int =\n  @x",
+  "error": null
+ },
+ {
+  "name": "dllPushBack_h1",
+  "success": false,
+  "rendered": "dllPushBack_h1(@thisRef: Ref[Object<DNode>], @nodeHeap: List[Object<DNode>], @nextHeap: List[Object<DNode>], @prevHeap: List[Object<DNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<DNode>], @hole0: Int): Ref[Object<DNode>] =\n  if equal(@nextHeap, @prevHeap) then @thisRef else if isZero(inc(inc(loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(inc(inc(zero()))))))) else nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero()))))",
+  "error": "heap variable 'nextHeap' cannot appear directly in generated JS"
+ }
+]

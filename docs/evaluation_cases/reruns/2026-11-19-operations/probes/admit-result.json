@@ -1,0 +1,126 @@
+[
+ {
+  "probe": "unionRoots_h1",
+  "rows": [
+   {
+    "term": "(a) receiver kept, other climbs: rec(this, other.parent)",
+    "measure": "{parent}",
+    "demos": "ok error error ok",
+    "translation": "ok",
+    "js": "4/16 (this@0 other@1: RangeError; this@0 other@2: RangeError; this@0 other@3: RangeError; this@1 other@1: RangeError; this@1 other@2: RangeError; this@1 other@3: RangeError; this@2 other@1: RangeError; this@2 other@2: RangeError; this@2 other@3: RangeError; this@3 other@1: RangeError; this@3 other@2: RangeError; this@3 other@3: RangeError)"
+   }
+  ]
+ },
+ {
+  "probe": "unionRoots_h1",
+  "rows": [
+   {
+    "term": "(b) receiver jumps to other.parent: rec(other.parent, other.parent)",
+    "measure": "{parent}",
+    "demos": "ok error ok ok",
+    "translation": "ok",
+    "js": "10/16 (this@0 other@1: RangeError; this@0 other@2: RangeError; this@0 other@3: RangeError; this@1 other@2: RangeError; this@1 other@3: RangeError; this@2 other@3: RangeError)"
+   }
+  ]
+ },
+ {
+  "probe": "unionRoots_h1",
+  "rows": [
+   {
+    "term": "(c) receiver jumps to other: rec(other, other.parent)",
+    "measure": "{parent}",
+    "demos": "ok error ok ok",
+    "translation": "ok",
+    "js": "7/16 (this@0 other@1: RangeError; this@0 other@2: RangeError; this@0 other@3: RangeError; this@1 other@1: RangeError; this@1 other@2: RangeError; this@1 other@3: RangeError; this@2 other@2: RangeError; this@2 other@3: RangeError; this@3 other@3: RangeError)"
+   }
+  ]
+ },
+ {
+  "probe": "unionRoots_h0 with self-loop roots",
+  "rows": [
+   {
+    "term": "rec(this.parent) until parent === this",
+    "measure": "{parent}",
+    "demos": "ok ok ok ok",
+    "translation": "ok",
+    "js": "6/6"
+   }
+  ]
+ },
+ {
+  "probe": "cSetBefore_h0",
+  "rows": [
+   {
+    "term": "(a) intended: rec(this.next, target, v)",
+    "measure": "{next}",
+    "demos": "ok error error",
+    "translation": "ok",
+    "js": "6/22 (length 2 target 0 v 1: RangeError; length 2 target 0 v 2000: RangeError; length 3 target 0 v 1: RangeError; length 3 target 0 v 2000: RangeError; length 3 target 2 v 1: RangeError; length 3 target 2 v 2000: RangeError; length 6 target 0 v 1: RangeError; length 6 target 0 v 2000: RangeError; length 6 target 2 v 1: RangeError; length 6 target 2 v 2000: RangeError; length 6 target 3 v 1: RangeError; length 6 target 3 v 2000: RangeError; length 6 target 4 v 1: RangeError; length 6 target 4 v 2000: RangeError; length 6 target 5 v 1: RangeError; length 6 target 5 v 2000: RangeError)"
+   },
+   {
+    "term": "(a) intended: rec(this.next, target, v)",
+    "measure": "scalar-args",
+    "demos": "ok error error",
+    "translation": "ok",
+    "js": "6/22 (length 2 target 0 v 1: RangeError; length 2 target 0 v 2000: RangeError; length 3 target 0 v 1: RangeError; length 3 target 0 v 2000: RangeError; length 3 target 2 v 1: RangeError; length 3 target 2 v 2000: RangeError; length 6 target 0 v 1: RangeError; length 6 target 0 v 2000: RangeError; length 6 target 2 v 1: RangeError; length 6 target 2 v 2000: RangeError; length 6 target 3 v 1: RangeError; length 6 target 3 v 2000: RangeError; length 6 target 4 v 1: RangeError; length 6 target 4 v 2000: RangeError; length 6 target 5 v 1: RangeError; length 6 target 5 v 2000: RangeError)"
+   }
+  ]
+ },
+ {
+  "probe": "cSetBefore_h0",
+  "rows": [
+   {
+    "term": "(b) v as fuel: rec(this.next, target, v-1)",
+    "measure": "{next}",
+    "demos": "ok error error",
+    "translation": "ok",
+    "js": "6/22 (length 2 target 0 v 1: RangeError; length 2 target 0 v 2000: RangeError; length 3 target 0 v 1: RangeError; length 3 target 0 v 2000: RangeError; length 3 target 2 v 1: RangeError; length 3 target 2 v 2000: RangeError; length 6 target 0 v 1: RangeError; length 6 target 0 v 2000: RangeError; length 6 target 2 v 1: RangeError; length 6 target 2 v 2000: RangeError; length 6 target 3 v 1: RangeError; length 6 target 3 v 2000: RangeError; length 6 target 4 v 1: RangeError; length 6 target 4 v 2000: RangeError; length 6 target 5 v 1: RangeError; length 6 target 5 v 2000: RangeError)"
+   },
+   {
+    "term": "(b) v as fuel: rec(this.next, target, v-1)",
+    "measure": "scalar-args",
+    "demos": "ok ok ok",
+    "translation": "ok",
+    "js": "17/22 (length 3 target 0 v 1: RangeError; length 6 target 0 v 1: RangeError; length 6 target 3 v 1: RangeError; length 6 target 4 v 1: RangeError; length 6 target 5 v 1: RangeError)"
+   }
+  ]
+ },
+ {
+  "probe": "cSetBeforeAcyclic_h0",
+  "rows": [
+   {
+    "term": "(a) intended: rec(this.next, target, v)",
+    "measure": "{next}",
+    "demos": "ok ok ok",
+    "translation": "ok",
+    "js": "16/16"
+   },
+   {
+    "term": "(a) intended: rec(this.next, target, v)",
+    "measure": "scalar-args",
+    "demos": "ok error error",
+    "translation": "ok",
+    "js": "6/16 (length 3 target 2 v 1: RangeError; length 3 target 2 v 2000: RangeError; length 6 target 2 v 1: RangeError; length 6 target 2 v 2000: RangeError; length 6 target 3 v 1: RangeError; length 6 target 3 v 2000: RangeError; length 6 target 4 v 1: RangeError; length 6 target 4 v 2000: RangeError; length 6 target 5 v 1: RangeError; length 6 target 5 v 2000: RangeError)"
+   }
+  ]
+ },
+ {
+  "probe": "cSetBeforeAcyclic_h0",
+  "rows": [
+   {
+    "term": "(b) v as fuel: rec(this.next, target, v-1)",
+    "measure": "{next}",
+    "demos": "ok ok ok",
+    "translation": "ok",
+    "js": "16/16"
+   },
+   {
+    "term": "(b) v as fuel: rec(this.next, target, v-1)",
+    "measure": "scalar-args",
+    "demos": "ok ok ok",
+    "translation": "ok",
+    "js": "13/16 (length 6 target 3 v 1: RangeError; length 6 target 4 v 1: RangeError; length 6 target 5 v 1: RangeError)"
+   }
+  ]
+ }
+]

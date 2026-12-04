@@ -1,0 +1,108 @@
+{
+ "pinned": {
+  "run_payload_unchanged": true,
+  "server_unchanged_after_kanon": true,
+  "adapter_unchanged": true,
+  "escher_dist_all_files_unchanged": true
+ },
+ "tasks": {
+  "remove": {
+   "kanon_calls": 3,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true
+   ],
+   "argument_types": [
+    [
+     "Ptr"
+    ],
+    [
+     "Ptr"
+    ],
+    [
+     "Ptr"
+    ]
+   ],
+   "generated_argument_types": [
+    [
+     "Ptr"
+    ],
+    [
+     "Ptr"
+    ],
+    [
+     "Ptr"
+    ]
+   ],
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated": true,
+   "holes": [
+    "if equal(@node, nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else remove_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @node)",
+    "nextOf(@node, @nodeHeap, @nodeHeap)",
+    "@node"
+   ],
+   "evaluation": {
+    "cases": 72,
+    "match": 72
+   }
+  },
+  "bstGet": {
+   "kanon_calls": 4,
+   "edit_kinds_same_as_generated": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "argument_types": [
+    [
+     "Int"
+    ],
+    [
+     "Int"
+    ],
+    [
+     "Int"
+    ],
+    [
+     "Int"
+    ]
+   ],
+   "generated_argument_types": [
+    [
+     "Int"
+    ],
+    [
+     "Int"
+    ],
+    [
+     "Int"
+    ],
+    [
+     "Int"
+    ]
+   ],
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 4,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated": true,
+   "holes": [
+    "if not(leInt(@k, loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap)))) then leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if isNull(nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))) then @thisRef else leftOf(bstGet_h0(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @k), @nodeHeap, @nodeHeap)"
+   ],
+   "evaluation": {
+    "cases": 122,
+    "match": 36
+   }
+  }
+ },
+ "bstGet_heap_unchanged_by_running": true
+}

@@ -1,0 +1,340 @@
+[
+ {
+  "case": "rotateRight3",
+  "factor": 1,
+  "seconds": 0.17,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "rotateRight_h0",
+    "success": true,
+    "ms": 4,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h1",
+    "success": true,
+    "ms": 24,
+    "term": "rightOf(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h2",
+    "success": true,
+    "ms": 5,
+    "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "26/26",
+  "mismatches": []
+ },
+ {
+  "case": "rotateRight4",
+  "factor": 1,
+  "seconds": 0.17,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "rotateRight_h0",
+    "success": true,
+    "ms": 4,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h1",
+    "success": true,
+    "ms": 26,
+    "term": "rightOf(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "rotateRight_h2",
+    "success": true,
+    "ms": 4,
+    "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "26/26",
+  "mismatches": []
+ },
+ {
+  "case": "rotateLeft",
+  "factor": 1,
+  "seconds": 0.16,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "rotateLeft_h0",
+    "success": true,
+    "ms": 5,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "rotateLeft_h1",
+    "success": true,
+    "ms": 25,
+    "term": "leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "rotateLeft_h2",
+    "success": true,
+    "ms": 6,
+    "term": "rightOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "23/23",
+  "mismatches": []
+ },
+ {
+  "case": "swapChildren",
+  "factor": 1,
+  "seconds": 0.14,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "swapChildren_h0",
+    "success": true,
+    "ms": 5,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "swapChildren_h1",
+    "success": true,
+    "ms": 7,
+    "term": "rightOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "swapChildren_h2",
+    "success": true,
+    "ms": 7,
+    "term": "leftOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "42/42",
+  "mismatches": []
+ },
+ {
+  "case": "insertAfter",
+  "factor": 1,
+  "seconds": 0.15,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "insertAfter_h0",
+    "success": true,
+    "ms": 5,
+    "term": "@x",
+    "error": null
+   },
+   {
+    "name": "insertAfter_h1",
+    "success": true,
+    "ms": 1,
+    "term": "@thisRef",
+    "error": null
+   },
+   {
+    "name": "insertAfter_h2",
+    "success": true,
+    "ms": 12,
+    "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "28/28",
+  "mismatches": []
+ },
+ {
+  "case": "unlink",
+  "factor": 1,
+  "seconds": 0.14,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "unlink_h0",
+    "success": true,
+    "ms": 11,
+    "term": "prevOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "unlink_h1",
+    "success": true,
+    "ms": 6,
+    "term": "nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "21/21",
+  "mismatches": []
+ },
+ {
+  "case": "union",
+  "factor": 1,
+  "seconds": 0.27,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "union_h0",
+    "success": true,
+    "ms": 141,
+    "term": "if leInt(loadInt(@rankHeap, rankOf(@thisRef, @nodeHeap, @rankHeap)), loadInt(@rankHeap, rankOf(@other, @nodeHeap, @rankHeap))) then @thisRef else @other",
+    "error": null
+   },
+   {
+    "name": "union_h1",
+    "success": true,
+    "ms": 4,
+    "term": "if equal(@thisRef, @hole0) then @other else @thisRef",
+    "error": null
+   }
+  ],
+  "heldout": "24/24",
+  "mismatches": []
+ },
+ {
+  "case": "gen-moveToFront",
+  "factor": 1,
+  "seconds": 0.14,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "moveToFront_h0",
+    "success": true,
+    "ms": 22,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@i))",
+    "error": null
+   },
+   {
+    "name": "moveToFront_h1",
+    "success": true,
+    "ms": 9,
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+    "error": null
+   },
+   {
+    "name": "moveToFront_h2",
+    "success": true,
+    "ms": 3,
+    "term": "nextOf(@hole0, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "moveToFront_h3",
+    "success": true,
+    "ms": 1,
+    "term": "@thisRef",
+    "error": null
+   }
+  ],
+  "heldout": "56/56",
+  "mismatches": []
+ },
+ {
+  "case": "gen-remove",
+  "factor": 1,
+  "seconds": 2.16,
+  "http": 200,
+  "validation": "failed",
+  "error": null,
+  "holes": [
+   {
+    "name": "remove_h0",
+    "success": false,
+    "ms": 2002,
+    "term": null,
+    "error": "escher-ts could not synthesize 'remove_h0' within the configured budget"
+   },
+   {
+    "name": "remove_h1",
+    "success": true,
+    "ms": 8,
+    "term": "nextOf(@node, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "remove_h2",
+    "success": true,
+    "ms": 1,
+    "term": "@node",
+    "error": null
+   }
+  ]
+ },
+ {
+  "case": "gen-unlinkAfter",
+  "factor": 1,
+  "seconds": 0.13,
+  "http": 200,
+  "validation": "passed",
+  "error": null,
+  "holes": [
+   {
+    "name": "unlinkAfter_h0",
+    "success": true,
+    "ms": 4,
+    "term": "@prev",
+    "error": null
+   },
+   {
+    "name": "unlinkAfter_h1",
+    "success": true,
+    "ms": 16,
+    "term": "nthNextRef(@prev, @nodeHeap, @nextHeap, inc(inc(zero())))",
+    "error": null
+   },
+   {
+    "name": "unlinkAfter_h2",
+    "success": true,
+    "ms": 2,
+    "term": "nextOf(@prev, @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "72/72",
+  "mismatches": []
+ },
+ {
+  "case": "gen-bstGet",
+  "factor": 1,
+  "seconds": 8.18,
+  "http": 200,
+  "validation": "failed",
+  "error": null,
+  "holes": [
+   {
+    "name": "bstGet_h0",
+    "success": false,
+    "ms": 8057,
+    "term": null,
+    "error": "escher-ts could not synthesize 'bstGet_h0' within the configured budget"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1092 @@
+{
+ "method_calls": [
+  {
+   "callLabel": "demo1",
+   "contextSensitiveID": "generated",
+   "receiverObject": "demo1-o1",
+   "methodName": "bstGet",
+   "operations": [
+    {
+     "editType": "addVariable",
+     "to": "demo1-o1",
+     "label": "return"
+    }
+   ],
+   "arguments": [
+    540
+   ],
+   "argumentTypes": [
+    "Int"
+   ],
+   "argumentNames": [
+    "arg0"
+   ],
+   "methodParamNames": [
+    "k"
+   ],
+   "receiverClassName": "BNode",
+   "precondGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "actualGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "idMapping": {}
+  },
+  {
+   "callLabel": "demo2",
+   "contextSensitiveID": "generated",
+   "receiverObject": "demo2-o1",
+   "methodName": "bstGet",
+   "operations": [
+    {
+     "editType": "addVariable",
+     "to": "demo2-o3",
+     "label": "return"
+    }
+   ],
+   "arguments": [
+    213
+   ],
+   "argumentTypes": [
+    "Int"
+   ],
+   "argumentNames": [
+    "arg0"
+   ],
+   "methodParamNames": [
+    "k"
+   ],
+   "receiverClassName": "BNode",
+   "precondGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "actualGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "idMapping": {}
+  },
+  {
+   "callLabel": "demo3",
+   "contextSensitiveID": "generated",
+   "receiverObject": "demo3-o1",
+   "methodName": "bstGet",
+   "operations": [
+    {
+     "editType": "addVariable",
+     "to": "demo3-o4",
+     "label": "return"
+    }
+   ],
+   "arguments": [
+    860
+   ],
+   "argumentTypes": [
+    "Int"
+   ],
+   "argumentNames": [
+    "arg0"
+   ],
+   "methodParamNames": [
+    "k"
+   ],
+   "receiverClassName": "BNode",
+   "precondGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "actualGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "idMapping": {}
+  },
+  {
+   "callLabel": "demo4",
+   "contextSensitiveID": "generated",
+   "receiverObject": "demo4-o1",
+   "methodName": "bstGet",
+   "operations": [
+    {
+     "editType": "addVariable",
+     "to": "demo4-o6",
+     "label": "return"
+    }
+   ],
+   "arguments": [
+    633
+   ],
+   "argumentTypes": [
+    "Int"
+   ],
+   "argumentNames": [
+    "arg0"
+   ],
+   "methodParamNames": [
+    "k"
+   ],
+   "receiverClassName": "BNode",
+   "precondGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "actualGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "idMapping": {}
+  },
+  {
+   "callLabel": "demo5",
+   "contextSensitiveID": "generated",
+   "receiverObject": "demo5-o1",
+   "methodName": "bstGet",
+   "operations": [
+    {
+     "editType": "addVariable",
+     "to": "demo5-o6",
+     "label": "return"
+    }
+   ],
+   "arguments": [
+    1391
+   ],
+   "argumentTypes": [
+    "Int"
+   ],
+   "argumentNames": [
+    "arg0"
+   ],
+   "methodParamNames": [
+    "k"
+   ],
+   "receiverClassName": "BNode",
+   "precondGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "actualGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "idMapping": {}
+  },
+  {
+   "callLabel": "demo6",
+   "contextSensitiveID": "generated",
+   "receiverObject": "demo6-o1",
+   "methodName": "bstGet",
+   "operations": [
+    {
+     "editType": "addVariable",
+     "to": "demo6-o7",
+     "label": "return"
+    }
+   ],
+   "arguments": [
+    1144
+   ],
+   "argumentTypes": [
+    "Int"
+   ],
+   "argumentNames": [
+    "arg0"
+   ],
+   "methodParamNames": [
+    "k"
+   ],
+   "receiverClassName": "BNode",
+   "precondGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "actualGraph": {
+    "nodes": [],
+    "edges": []
+   },
+   "idMapping": {}
+  }
+ ],
+ "vis_graph": {
+  "nodes": [
+   {
+    "color": "skyblue",
+    "id": "main-new1",
+    "label": "Node",
+    "shape": "ellipse",
+    "fixed": true,
+    "value": 15,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 15,
+      "max": 15
+     }
+    },
+    "x": -239,
+    "y": 3
+   },
+   {
+    "color": "skyblue",
+    "id": "main-new2",
+    "label": "Node",
+    "shape": "ellipse",
+    "fixed": true,
+    "value": 15,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 15,
+      "max": 15
+     }
+    },
+    "x": -82,
+    "y": 4
+   },
+   {
+    "color": "skyblue",
+    "id": "main-new3",
+    "label": "Node",
+    "shape": "ellipse",
+    "fixed": true,
+    "value": 15,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 15,
+      "max": 15
+     }
+    },
+    "x": 81,
+    "y": 2
+   },
+   {
+    "color": "skyblue",
+    "id": "main-new4",
+    "label": "Node",
+    "shape": "ellipse",
+    "fixed": true,
+    "value": 15,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 15,
+      "max": 15
+     }
+    },
+    "x": 240,
+    "y": 0
+   },
+   {
+    "color": {
+     "border": "white",
+     "background": "white",
+     "highlight": {
+      "border": "white",
+      "background": "white"
+     },
+     "hover": {
+      "border": "white",
+      "background": "white"
+     }
+    },
+    "id": "main-new4-val",
+    "label": "89",
+    "type": "number",
+    "isLiteral": true,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 10,
+      "max": 10
+     }
+    },
+    "fixed": true,
+    "value": 10,
+    "x": 249,
+    "y": 93
+   },
+   {
+    "color": {
+     "border": "white",
+     "background": "white",
+     "highlight": {
+      "border": "white",
+      "background": "white"
+     },
+     "hover": {
+      "border": "white",
+      "background": "white"
+     }
+    },
+    "id": "main-new3-val",
+    "label": "53",
+    "type": "number",
+    "isLiteral": true,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 10,
+      "max": 10
+     }
+    },
+    "fixed": true,
+    "value": 10,
+    "x": 84,
+    "y": 98
+   },
+   {
+    "color": {
+     "border": "white",
+     "background": "white",
+     "highlight": {
+      "border": "white",
+      "background": "white"
+     },
+     "hover": {
+      "border": "white",
+      "background": "white"
+     }
+    },
+    "id": "main-new2-val",
+    "label": "27",
+    "type": "number",
+    "isLiteral": true,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 10,
+      "max": 10
+     }
+    },
+    "fixed": true,
+    "value": 10,
+    "x": -85,
+    "y": 100
+   },
+   {
+    "color": {
+     "border": "white",
+     "background": "white",
+     "highlight": {
+      "border": "white",
+      "background": "white"
+     },
+     "hover": {
+      "border": "white",
+      "background": "white"
+     }
+    },
+    "id": "main-new1-val",
+    "label": "39",
+    "type": "number",
+    "isLiteral": true,
+    "scaling": {
+     "label": {
+      "enable": true,
+      "min": 10,
+      "max": 10
+     }
+    },
+    "fixed": true,
+    "value": 10,
+    "x": -247,
+    "y": 98
+   },
+   {
+    "hidden": true,
+    "id": "__Variable-lst",
+    "label": "lst"
+   },
+   {
+    "id": "__RectForVariable__",
+    "label": "def var",
+    "color": {
+     "border": "lightsalmon",
+     "background": "lightsalmon",
+     "highlight": {
+      "border": "lightsalmon",
+      "background": "lightsalmon"
+     },
+     "hover": {
+      "border": "lightsalmon",
+      "background": "lightsalmon"
+     }
+    },
+    "shape": "box",
+    "physics": false
+   }
+  ],
+  "edges": [
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-new4",
+    "to": "main-new4-val",
+    "label": "val",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "id": "3a1e272c-cf4a-44a7-b57e-418d81e35942"
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-new3",
+    "to": "main-new3-val",
+    "label": "val",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "id": "41901743-42e3-4601-8619-d605427160c9"
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-new2",
+    "to": "main-new3",
+    "label": "next",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "id": "dfd79e43-913d-4414-96e7-84c061263367"
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-new2",
+    "to": "main-new2-val",
+    "label": "val",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "id": "1a6a6263-ba97-4d9e-b339-f74ceaa043b9"
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-new1",
+    "to": "main-new2",
+    "label": "next",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "id": "fec30d57-15ea-4598-903a-01e4ed0022c3"
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "main-new1",
+    "to": "main-new1-val",
+    "label": "val",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "id": "361d28a8-0d64-4366-b42a-ce3c83120caf"
+   },
+   {
+    "arrows": {
+     "to": {
+      "enabled": true,
+      "scaleFactor": 1
+     }
+    },
+    "from": "__Variable-lst",
+    "to": "main-new1",
+    "label": "lst",
+    "width": 3,
+    "font": {
+     "size": 14
+    },
+    "smooth": {
+     "enabled": true
+    },
+    "color": "seagreen",
+    "id": "ca4d65ae-c393-49f5-b02f-75eb5932352a"
+   }
+  ]
+ },
+ "validation": {
+  "version": 3,
+  "classes": [
+   {
+    "name": "BNode",
+    "source": "class BNode {\n  constructor() { this.left = null; this.right = null; this.val = 0; }\n  bstGet(k) {\n    }\n}",
+    "instance": {
+     "left": null,
+     "right": null,
+     "val": 0
+    }
+   }
+  ],
+  "cases": [
+   {
+    "callLabel": "demo1",
+    "contextSensitiveID": "generated",
+    "objects": [
+     {
+      "id": "demo1-o1",
+      "className": "BNode",
+      "fields": {
+       "val": 540,
+       "left": null,
+       "right": null
+      }
+     }
+    ],
+    "values": {
+     "demo1-o1-val": 540,
+     "demo1-o1-left": null,
+     "demo1-o1-right": null
+    },
+    "arguments": [
+     540
+    ]
+   },
+   {
+    "callLabel": "demo2",
+    "contextSensitiveID": "generated",
+    "objects": [
+     {
+      "id": "demo2-o1",
+      "className": "BNode",
+      "fields": {
+       "val": 540,
+       "left": {
+        "ref": "demo2-o2"
+       },
+       "right": {
+        "ref": "demo2-o5"
+       }
+      }
+     },
+     {
+      "id": "demo2-o2",
+      "className": "BNode",
+      "fields": {
+       "val": 371,
+       "left": {
+        "ref": "demo2-o3"
+       },
+       "right": {
+        "ref": "demo2-o4"
+       }
+      }
+     },
+     {
+      "id": "demo2-o3",
+      "className": "BNode",
+      "fields": {
+       "val": 213,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo2-o4",
+      "className": "BNode",
+      "fields": {
+       "val": 419,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo2-o5",
+      "className": "BNode",
+      "fields": {
+       "val": 708,
+       "left": null,
+       "right": null
+      }
+     }
+    ],
+    "values": {
+     "demo2-o1-val": 540,
+     "demo2-o2-val": 371,
+     "demo2-o3-val": 213,
+     "demo2-o3-left": null,
+     "demo2-o3-right": null,
+     "demo2-o4-val": 419,
+     "demo2-o4-left": null,
+     "demo2-o4-right": null,
+     "demo2-o5-val": 708,
+     "demo2-o5-left": null,
+     "demo2-o5-right": null
+    },
+    "arguments": [
+     213
+    ]
+   },
+   {
+    "callLabel": "demo3",
+    "contextSensitiveID": "generated",
+    "objects": [
+     {
+      "id": "demo3-o1",
+      "className": "BNode",
+      "fields": {
+       "val": 633,
+       "left": {
+        "ref": "demo3-o2"
+       },
+       "right": {
+        "ref": "demo3-o3"
+       }
+      }
+     },
+     {
+      "id": "demo3-o2",
+      "className": "BNode",
+      "fields": {
+       "val": 419,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo3-o3",
+      "className": "BNode",
+      "fields": {
+       "val": 1144,
+       "left": {
+        "ref": "demo3-o4"
+       },
+       "right": {
+        "ref": "demo3-o6"
+       }
+      }
+     },
+     {
+      "id": "demo3-o4",
+      "className": "BNode",
+      "fields": {
+       "val": 860,
+       "left": {
+        "ref": "demo3-o5"
+       },
+       "right": null
+      }
+     },
+     {
+      "id": "demo3-o5",
+      "className": "BNode",
+      "fields": {
+       "val": 708,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo3-o6",
+      "className": "BNode",
+      "fields": {
+       "val": 1525,
+       "left": null,
+       "right": null
+      }
+     }
+    ],
+    "values": {
+     "demo3-o1-val": 633,
+     "demo3-o2-val": 419,
+     "demo3-o2-left": null,
+     "demo3-o2-right": null,
+     "demo3-o3-val": 1144,
+     "demo3-o4-val": 860,
+     "demo3-o4-right": null,
+     "demo3-o5-val": 708,
+     "demo3-o5-left": null,
+     "demo3-o5-right": null,
+     "demo3-o6-val": 1525,
+     "demo3-o6-left": null,
+     "demo3-o6-right": null
+    },
+    "arguments": [
+     860
+    ]
+   },
+   {
+    "callLabel": "demo4",
+    "contextSensitiveID": "generated",
+    "objects": [
+     {
+      "id": "demo4-o1",
+      "className": "BNode",
+      "fields": {
+       "val": 1027,
+       "left": {
+        "ref": "demo4-o2"
+       },
+       "right": {
+        "ref": "demo4-o7"
+       }
+      }
+     },
+     {
+      "id": "demo4-o2",
+      "className": "BNode",
+      "fields": {
+       "val": 419,
+       "left": {
+        "ref": "demo4-o3"
+       },
+       "right": {
+        "ref": "demo4-o4"
+       }
+      }
+     },
+     {
+      "id": "demo4-o3",
+      "className": "BNode",
+      "fields": {
+       "val": 213,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo4-o4",
+      "className": "BNode",
+      "fields": {
+       "val": 860,
+       "left": {
+        "ref": "demo4-o5"
+       },
+       "right": null
+      }
+     },
+     {
+      "id": "demo4-o5",
+      "className": "BNode",
+      "fields": {
+       "val": 708,
+       "left": {
+        "ref": "demo4-o6"
+       },
+       "right": null
+      }
+     },
+     {
+      "id": "demo4-o6",
+      "className": "BNode",
+      "fields": {
+       "val": 633,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo4-o7",
+      "className": "BNode",
+      "fields": {
+       "val": 1525,
+       "left": null,
+       "right": {
+        "ref": "demo4-o8"
+       }
+      }
+     },
+     {
+      "id": "demo4-o8",
+      "className": "BNode",
+      "fields": {
+       "val": 1903,
+       "left": null,
+       "right": null
+      }
+     }
+    ],
+    "values": {
+     "demo4-o1-val": 1027,
+     "demo4-o2-val": 419,
+     "demo4-o3-val": 213,
+     "demo4-o3-left": null,
+     "demo4-o3-right": null,
+     "demo4-o4-val": 860,
+     "demo4-o4-right": null,
+     "demo4-o5-val": 708,
+     "demo4-o5-right": null,
+     "demo4-o6-val": 633,
+     "demo4-o6-left": null,
+     "demo4-o6-right": null,
+     "demo4-o7-val": 1525,
+     "demo4-o7-left": null,
+     "demo4-o8-val": 1903,
+     "demo4-o8-left": null,
+     "demo4-o8-right": null
+    },
+    "arguments": [
+     633
+    ]
+   },
+   {
+    "callLabel": "demo5",
+    "contextSensitiveID": "generated",
+    "objects": [
+     {
+      "id": "demo5-o1",
+      "className": "BNode",
+      "fields": {
+       "val": 708,
+       "left": {
+        "ref": "demo5-o2"
+       },
+       "right": {
+        "ref": "demo5-o3"
+       }
+      }
+     },
+     {
+      "id": "demo5-o2",
+      "className": "BNode",
+      "fields": {
+       "val": 419,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo5-o3",
+      "className": "BNode",
+      "fields": {
+       "val": 1525,
+       "left": {
+        "ref": "demo5-o4"
+       },
+       "right": {
+        "ref": "demo5-o7"
+       }
+      }
+     },
+     {
+      "id": "demo5-o4",
+      "className": "BNode",
+      "fields": {
+       "val": 1207,
+       "left": {
+        "ref": "demo5-o5"
+       },
+       "right": {
+        "ref": "demo5-o6"
+       }
+      }
+     },
+     {
+      "id": "demo5-o5",
+      "className": "BNode",
+      "fields": {
+       "val": 1144,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo5-o6",
+      "className": "BNode",
+      "fields": {
+       "val": 1391,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo5-o7",
+      "className": "BNode",
+      "fields": {
+       "val": 1902,
+       "left": null,
+       "right": null
+      }
+     }
+    ],
+    "values": {
+     "demo5-o1-val": 708,
+     "demo5-o2-val": 419,
+     "demo5-o2-left": null,
+     "demo5-o2-right": null,
+     "demo5-o3-val": 1525,
+     "demo5-o4-val": 1207,
+     "demo5-o5-val": 1144,
+     "demo5-o5-left": null,
+     "demo5-o5-right": null,
+     "demo5-o6-val": 1391,
+     "demo5-o6-left": null,
+     "demo5-o6-right": null,
+     "demo5-o7-val": 1902,
+     "demo5-o7-left": null,
+     "demo5-o7-right": null
+    },
+    "arguments": [
+     1391
+    ]
+   },
+   {
+    "callLabel": "demo6",
+    "contextSensitiveID": "generated",
+    "objects": [
+     {
+      "id": "demo6-o1",
+      "className": "BNode",
+      "fields": {
+       "val": 1638,
+       "left": {
+        "ref": "demo6-o2"
+       },
+       "right": {
+        "ref": "demo6-o8"
+       }
+      }
+     },
+     {
+      "id": "demo6-o2",
+      "className": "BNode",
+      "fields": {
+       "val": 633,
+       "left": {
+        "ref": "demo6-o3"
+       },
+       "right": {
+        "ref": "demo6-o4"
+       }
+      }
+     },
+     {
+      "id": "demo6-o3",
+      "className": "BNode",
+      "fields": {
+       "val": 213,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo6-o4",
+      "className": "BNode",
+      "fields": {
+       "val": 1027,
+       "left": {
+        "ref": "demo6-o5"
+       },
+       "right": {
+        "ref": "demo6-o6"
+       }
+      }
+     },
+     {
+      "id": "demo6-o5",
+      "className": "BNode",
+      "fields": {
+       "val": 860,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo6-o6",
+      "className": "BNode",
+      "fields": {
+       "val": 1207,
+       "left": {
+        "ref": "demo6-o7"
+       },
+       "right": null
+      }
+     },
+     {
+      "id": "demo6-o7",
+      "className": "BNode",
+      "fields": {
+       "val": 1144,
+       "left": null,
+       "right": null
+      }
+     },
+     {
+      "id": "demo6-o8",
+      "className": "BNode",
+      "fields": {
+       "val": 1831,
+       "left": null,
+       "right": null
+      }
+     }
+    ],
+    "values": {
+     "demo6-o1-val": 1638,
+     "demo6-o2-val": 633,
+     "demo6-o3-val": 213,
+     "demo6-o3-left": null,
+     "demo6-o3-right": null,
+     "demo6-o4-val": 1027,
+     "demo6-o5-val": 860,
+     "demo6-o5-left": null,
+     "demo6-o5-right": null,
+     "demo6-o6-val": 1207,
+     "demo6-o6-right": null,
+     "demo6-o7-val": 1144,
+     "demo6-o7-left": null,
+     "demo6-o7-right": null,
+     "demo6-o8-val": 1831,
+     "demo6-o8-left": null,
+     "demo6-o8-right": null
+    },
+    "arguments": [
+     1144
+    ]
+   }
+  ]
+ }
+}

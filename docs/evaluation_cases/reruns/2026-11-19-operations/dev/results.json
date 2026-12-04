@@ -1,0 +1,100 @@
+[
+ {
+  "run": "bstGet-6demos-f3",
+  "env": {
+   "ESCHER_TS_SEARCH_SIZE_FACTOR": "3"
+  },
+  "seconds": 6.3,
+  "validation": "failed",
+  "holes": [
+   {
+    "name": "bstGet_h0",
+    "success": false,
+    "ms": 6031,
+    "term": null,
+    "error": "escher-ts could not synthesize 'bstGet_h0' within the configured budget"
+   }
+  ]
+ },
+ {
+  "run": "bstGet-6demos-f1",
+  "env": {
+   "ESCHER_TS_SEARCH_SIZE_FACTOR": "1"
+  },
+  "seconds": 8.16,
+  "validation": "failed",
+  "holes": [
+   {
+    "name": "bstGet_h0",
+    "success": false,
+    "ms": 8001,
+    "term": null,
+    "error": "escher-ts could not synthesize 'bstGet_h0' within the configured budget"
+   }
+  ]
+ },
+ {
+  "run": "bstGet-cost40-30s-f3",
+  "env": {
+   "ESCHER_TS_SEARCH_SIZE_FACTOR": "3",
+   "ESCHER_TS_MAX_COST": "40",
+   "ESCHER_TS_TIMEOUT_MS": "30000"
+  },
+  "seconds": 33.5,
+  "validation": "passed",
+  "holes": [
+   {
+    "name": "bstGet_h0",
+    "success": true,
+    "ms": 33066,
+    "term": "if not(leInt(@k, loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap)))) then leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if isNull(nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))) then @thisRef else leftOf(bstGet_h0(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @k), @nodeHeap, @nodeHeap)",
+    "error": null
+   }
+  ],
+  "heldout": "36/122"
+ },
+ {
+  "run": "bstGet-cost40-30s-f1",
+  "env": {
+   "ESCHER_TS_SEARCH_SIZE_FACTOR": "1",
+   "ESCHER_TS_MAX_COST": "40",
+   "ESCHER_TS_TIMEOUT_MS": "30000"
+  },
+  "seconds": 60.34,
+  "validation": "unavailable",
+  "holes": []
+ },
+ {
+  "run": "remove-15s-f1",
+  "env": {
+   "ESCHER_TS_SEARCH_SIZE_FACTOR": "1",
+   "ESCHER_TS_TIMEOUT_MS": "15000"
+  },
+  "seconds": 2.29,
+  "validation": "passed",
+  "holes": [
+   {
+    "name": "remove_h0",
+    "success": true,
+    "ms": 2151,
+    "term": "if equal(@node, nextOf(@thisRef, @nodeHeap, @nodeHeap)) then @thisRef else remove_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @node)",
+    "error": null
+   },
+   {
+    "name": "remove_h1",
+    "success": true,
+    "ms": 1,
+    "term": "nextOf(@node, @nodeHeap, @nodeHeap)",
+    "error": null
+   },
+   {
+    "name": "remove_h2",
+    "success": true,
+    "ms": 0,
+    "term": "@node",
+    "error": null
+   }
+  ],
+  "heldout": "72/72"
+ }
+]

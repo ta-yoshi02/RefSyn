@@ -1,0 +1,14 @@
+[
+ {
+  "name": "addRightmost_h0",
+  "success": true,
+  "rendered": "addRightmost_h0(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>]): Int =\n  @x",
+  "error": null
+ },
+ {
+  "name": "addRightmost_h1",
+  "success": false,
+  "rendered": "addRightmost_h1(@thisRef: Ref[Object<TNode>], @nodeHeap: List[Object<TNode>], @leftHeap: List[Object<TNode>], @rightHeap: List[Object<TNode>], @valHeap: List[Int], @x: Int, @created0: Ref[Object<TNode>], @hole0: Int): Ref[Object<TNode>] =\n  if equal(@leftHeap, @rightHeap) then @thisRef else if hasLeft(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(inc(inc(inc(zero())))))) else nthNextRef(@thisRef, @nodeHeap, @rightHeap, inc(inc(zero())))",
+  "error": "heap variable 'leftHeap' cannot appear directly in generated JS"
+ }
+]

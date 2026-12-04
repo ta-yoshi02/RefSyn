@@ -1,0 +1,51 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 4,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "bstGet_h0",
+   "expected": [
+    {
+     "ref": "main-call1-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call5-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call12-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call21-FunctionDeclaration1-new1"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"BNode\"), examples: [Object(\"main-call1-FunctionDeclaration1-new1\"), Object(\"main-call5-FunctionDeclaration1-new1\"), Object(\"main-call12-FunctionDeclaration1-new1\"), Object(\"main-call21-FunctionDeclaration1-new1\")] })\nReturn(0)",
+ "hole_information": {
+  "bstGet_h0": [
+   "object main-call1-FunctionDeclaration1-new1",
+   "object main-call5-FunctionDeclaration1-new1",
+   "object main-call12-FunctionDeclaration1-new1",
+   "object main-call21-FunctionDeclaration1-new1"
+  ]
+ },
+ "code": [
+  "bstGet_h0(k) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).left); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, k) => (!((k <= (__refsynSelf).val))) ? (((__refsynSelf).right).left) : (((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).left; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: bstGet_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0); })((__refsynSelf).left, k)).left)); return __refsynRec(this, k); }"
+ ],
+ "composed_method_code": "bstGet(k) {\n    const hole0 = this.bstGet_h0(k);\n    return hole0;\n}",
+ "individual_codes": [
+  "bstGet_h0: bstGet_h0(k) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).left); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, k) => (!((k <= (__refsynSelf).val))) ? (((__refsynSelf).right).left) : (((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).left; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: bstGet_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0); })((__refsynSelf).left, k)).left)); return __refsynRec(this, k); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/bstGet_1795100102_938285000_p2691_0.json",
+ "escher_results": [
+  {
+   "name": "bstGet_h0",
+   "success": true,
+   "rendered": "bstGet_h0(@thisRef: Ref[Object<BNode>], @nodeHeap: List[Object<BNode>], @leftHeap: List[Object<BNode>], @rightHeap: List[Object<BNode>], @valHeap: List[Int], @k: Int): Ref[Object<BNode>] =\n  if not(leInt(@k, loadInt(@valHeap, valOf(@thisRef, @nodeHeap, @valHeap)))) then leftOf(rightOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else if isNull(nthNextRef(@thisRef, @nodeHeap, @leftHeap, inc(inc(zero())))) then @thisRef else leftOf(bstGet_h0(leftOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @leftHeap, @rightHeap, @valHeap, @k), @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "unlinkAfter_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o2"
+    },
+    {
+     "ref": "demo3-o5"
+    }
+   ]
+  },
+  {
+   "helper": "unlinkAfter_h1",
+   "expected": [
+    {
+     "ref": "demo1-o3"
+    },
+    {
+     "ref": "demo2-o4"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  },
+  {
+   "helper": "unlinkAfter_h2",
+   "expected": [
+    {
+     "ref": "demo1-o2"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o6"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o2\"), Object(\"demo3-o5\")] })\nBindHole(1, Hole { vertex: 1, ty: Object(\"Node\"), examples: [Object(\"demo1-o3\"), Object(\"demo2-o4\"), Object(\"demo3-o7\")] })\nBindHole(2, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"demo1-o2\"), Object(\"demo2-o3\"), Object(\"demo3-o6\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })\nWrite(Write { from: 2, field: \"next\", to: 3 })",
+ "hole_information": {
+  "unlinkAfter_h2": [
+   "object demo1-o2",
+   "object demo2-o3",
+   "object demo3-o6"
+  ],
+  "unlinkAfter_h0": [
+   "object demo1-o1",
+   "object demo2-o2",
+   "object demo3-o5"
+  ],
+  "unlinkAfter_h1": [
+   "object demo1-o3",
+   "object demo2-o4",
+   "object demo3-o7"
+  ]
+ },
+ "code": [
+  "unlinkAfter_h0(prev) { return prev; }",
+  "unlinkAfter_h1(prev, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(prev, ((0 + 1) + 1)); }",
+  "unlinkAfter_h2(prev, hole0, hole1) { return (prev).next; }"
+ ],
+ "composed_method_code": "unlinkAfter(prev) {\n    const hole0 = this.unlinkAfter_h0(prev);\n    const hole1 = this.unlinkAfter_h1(prev, hole0);\n    const hole2 = this.unlinkAfter_h2(prev, hole0, hole1);\n    hole0.next = hole1;\n    hole2.next = null;\n}",
+ "individual_codes": [
+  "unlinkAfter_h0: unlinkAfter_h0(prev) { return prev; }",
+  "unlinkAfter_h1: unlinkAfter_h1(prev, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(prev, ((0 + 1) + 1)); }",
+  "unlinkAfter_h2: unlinkAfter_h2(prev, hole0, hole1) { return (prev).next; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/unlinkAfter_1795066283_432961000_p75530_0.json",
+ "escher_results": [
+  {
+   "name": "unlinkAfter_h0",
+   "success": true,
+   "rendered": "unlinkAfter_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @prev: Ref[Object<Node>]): Ref[Object<Node>] =\n  @prev",
+   "error": null
+  },
+  {
+   "name": "unlinkAfter_h1",
+   "success": true,
+   "rendered": "unlinkAfter_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @prev: Ref[Object<Node>], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@prev, @nodeHeap, @nextHeap, inc(inc(zero())))",
+   "error": null
+  },
+  {
+   "name": "unlinkAfter_h2",
+   "success": true,
+   "rendered": "unlinkAfter_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @prev: Ref[Object<Node>], @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@prev, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

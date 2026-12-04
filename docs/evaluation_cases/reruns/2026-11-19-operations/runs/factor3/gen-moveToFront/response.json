@@ -1,0 +1,128 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "moveToFront_h0",
+   "expected": [
+    {
+     "ref": "demo1-o2"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o5"
+    }
+   ]
+  },
+  {
+   "helper": "moveToFront_h1",
+   "expected": [
+    {
+     "ref": "demo1-o4"
+    },
+    {
+     "ref": "demo2-o5"
+    },
+    {
+     "ref": "demo3-o7"
+    }
+   ]
+  },
+  {
+   "helper": "moveToFront_h2",
+   "expected": [
+    {
+     "ref": "demo1-o3"
+    },
+    {
+     "ref": "demo2-o4"
+    },
+    {
+     "ref": "demo3-o6"
+    }
+   ]
+  },
+  {
+   "helper": "moveToFront_h3",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o1"
+    },
+    {
+     "ref": "demo3-o1"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"demo1-o2\"), Object(\"demo2-o3\"), Object(\"demo3-o5\")] })\nBindHole(1, Hole { vertex: 1, ty: Object(\"Node\"), examples: [Object(\"demo1-o4\"), Object(\"demo2-o5\"), Object(\"demo3-o7\")] })\nBindHole(2, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"demo1-o3\"), Object(\"demo2-o4\"), Object(\"demo3-o6\")] })\nBindHole(3, Hole { vertex: 3, ty: Object(\"Node\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o1\"), Object(\"demo3-o1\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })\nWrite(Write { from: 2, field: \"next\", to: 3 })\nReturn(2)",
+ "hole_information": {
+  "moveToFront_h1": [
+   "object demo1-o4",
+   "object demo2-o5",
+   "object demo3-o7"
+  ],
+  "moveToFront_h3": [
+   "object demo1-o1",
+   "object demo2-o1",
+   "object demo3-o1"
+  ],
+  "moveToFront_h0": [
+   "object demo1-o2",
+   "object demo2-o3",
+   "object demo3-o5"
+  ],
+  "moveToFront_h2": [
+   "object demo1-o3",
+   "object demo2-o4",
+   "object demo3-o6"
+  ]
+ },
+ "code": [
+  "moveToFront_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i - 1)); }",
+  "moveToFront_h1(i, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1)); }",
+  "moveToFront_h2(i, hole0, hole1) { return (hole0).next; }",
+  "moveToFront_h3(i, hole0, hole1, hole2) { return this; }"
+ ],
+ "composed_method_code": "moveToFront(i) {\n    const hole0 = this.moveToFront_h0(i);\n    const hole1 = this.moveToFront_h1(i, hole0);\n    const hole2 = this.moveToFront_h2(i, hole0, hole1);\n    const hole3 = this.moveToFront_h3(i, hole0, hole1, hole2);\n    hole0.next = hole1;\n    hole2.next = hole3;\n    return hole2;\n}",
+ "individual_codes": [
+  "moveToFront_h0: moveToFront_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i - 1)); }",
+  "moveToFront_h1: moveToFront_h1(i, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, (i + 1)); }",
+  "moveToFront_h2: moveToFront_h2(i, hole0, hole1) { return (hole0).next; }",
+  "moveToFront_h3: moveToFront_h3(i, hole0, hole1, hole2) { return this; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/moveToFront_1795066282_960678000_p75498_0.json",
+ "escher_results": [
+  {
+   "name": "moveToFront_h0",
+   "success": true,
+   "rendered": "moveToFront_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@i))",
+   "error": null
+  },
+  {
+   "name": "moveToFront_h1",
+   "success": true,
+   "rendered": "moveToFront_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@i))",
+   "error": null
+  },
+  {
+   "name": "moveToFront_h2",
+   "success": true,
+   "rendered": "moveToFront_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+   "error": null
+  },
+  {
+   "name": "moveToFront_h3",
+   "success": true,
+   "rendered": "moveToFront_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>], @hole2: Ref[Object<Node>]): Ref[Object<Node>] =\n  @thisRef",
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+bstGet_h0(k) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== "object" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).left); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, k) => (!((k <= (__refsynSelf).val))) ? (((__refsynSelf).right).left) : (((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).left; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((0 + 1) + 1)) === null)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError("refsyn: bstGet_h0 recursion does not shrink its receiver"); } return __refsynRec(__refsynNext, __refsynArg0); })((__refsynSelf).left, k)).left)); return __refsynRec(this, k); }
+bstGet(k) {
+    const hole0 = this.bstGet_h0(k);
+    return hole0;
+}

@@ -1,0 +1,56 @@
+{
+ "validation": {
+  "status": "failed",
+  "checked_demonstrations": 0,
+  "error": "A hole failed synthesis or translation"
+ },
+ "hole_checks": [
+  {
+   "helper": "bstGet_h0",
+   "expected": [
+    {
+     "ref": "demo1-o1"
+    },
+    {
+     "ref": "demo2-o3"
+    },
+    {
+     "ref": "demo3-o4"
+    },
+    {
+     "ref": "demo4-o6"
+    },
+    {
+     "ref": "demo5-o6"
+    },
+    {
+     "ref": "demo6-o7"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"BNode\"), examples: [Object(\"demo1-o1\"), Object(\"demo2-o3\"), Object(\"demo3-o4\"), Object(\"demo4-o6\"), Object(\"demo5-o6\"), Object(\"demo6-o7\")] })\nReturn(0)",
+ "hole_information": {
+  "bstGet_h0": [
+   "object demo1-o1",
+   "object demo2-o3",
+   "object demo3-o4",
+   "object demo4-o6",
+   "object demo5-o6",
+   "object demo6-o7"
+  ]
+ },
+ "code": [],
+ "individual_codes": [
+  "bstGet_h0: ERROR escher-ts could not synthesize 'bstGet_h0' within the configured budget"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/bstGet_1795066390_708241000_p76141_0.json",
+ "escher_results": [
+  {
+   "name": "bstGet_h0",
+   "success": false,
+   "rendered": null,
+   "error": "escher-ts could not synthesize 'bstGet_h0' within the configured budget"
+  }
+ ]
+}

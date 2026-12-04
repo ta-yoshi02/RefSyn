@@ -1,0 +1,1225 @@
+[
+  {
+    "name": "unionRoots_h0",
+    "category": "refsyn",
+    "classes": [
+      {
+        "name": "UF",
+        "fields": {
+          "parent": "Ref[Object[UF]]",
+          "rank": "Ref[Int]"
+        }
+      }
+    ],
+    "exposeClassComponents": false,
+    "autoClassFieldComponents": true,
+    "strictFieldAccess": true,
+    "signature": {
+      "returnType": "Ref[Object[UF]]",
+      "args": [
+        {
+          "name": "other",
+          "type": "Ref[Object[UF]]"
+        }
+      ],
+      "autoExpandClassSignature": {
+        "className": "UF",
+        "thisRefName": "thisRef",
+        "classHeapName": "nodeHeap",
+        "fieldHeapNames": {
+          "parent": "parentHeap",
+          "rank": "rankHeap"
+        }
+      }
+    },
+    "components": [
+      {
+        "name": "isNull",
+        "kind": "libraryRef",
+        "ref": "isNull"
+      },
+      {
+        "name": "equal",
+        "kind": "libraryRef",
+        "ref": "equal"
+      },
+      {
+        "name": "and",
+        "kind": "libraryRef",
+        "ref": "and"
+      },
+      {
+        "name": "or",
+        "kind": "libraryRef",
+        "ref": "or"
+      },
+      {
+        "name": "not",
+        "kind": "libraryRef",
+        "ref": "not"
+      },
+      {
+        "name": "isZero",
+        "kind": "libraryRef",
+        "ref": "isZero"
+      },
+      {
+        "name": "isNonNeg",
+        "kind": "libraryRef",
+        "ref": "isNonNeg"
+      },
+      {
+        "name": "zero",
+        "kind": "libraryRef",
+        "ref": "zero"
+      },
+      {
+        "name": "inc",
+        "kind": "libraryRef",
+        "ref": "inc"
+      },
+      {
+        "name": "dec",
+        "kind": "libraryRef",
+        "ref": "dec"
+      },
+      {
+        "name": "nthNextRef",
+        "kind": "libraryRef",
+        "ref": "nthNextRef"
+      }
+    ],
+    "examples": [
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 0
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 5
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 0
+            },
+            {
+              "ref": 5
+            },
+            {
+              "ref": 1
+            }
+          ],
+          [
+            2,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          {
+            "ref": 1
+          }
+        ],
+        {
+          "ref": 0
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 4
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 0
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            1,
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          {
+            "ref": 2
+          }
+        ],
+        {
+          "ref": 1
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 2
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 4
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 3
+            }
+          ],
+          [
+            0,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          {
+            "ref": 3
+          }
+        ],
+        {
+          "ref": 2
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 2
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 5
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 5
+            },
+            {
+              "ref": 3
+            }
+          ],
+          [
+            0,
+            1,
+            2,
+            2,
+            0,
+            1
+          ],
+          {
+            "ref": 3
+          }
+        ],
+        {
+          "ref": 2
+        }
+      ]
+    ],
+    "refsynMeta": {
+      "jsMethodName": "unionRoots_h0",
+      "className": "UF",
+      "thisRefName": "thisRef",
+      "classHeapName": "nodeHeap",
+      "valueFields": [
+        "rank"
+      ],
+      "pointerFields": [
+        "parent"
+      ],
+      "boolFields": [],
+      "fieldHeapNames": {
+        "parent": "parentHeap",
+        "rank": "rankHeap"
+      },
+      "explicitArgs": [
+        {
+          "name": "other",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[UF]]"
+        }
+      ]
+    }
+  },
+  {
+    "name": "unionRoots_h1",
+    "category": "refsyn",
+    "classes": [
+      {
+        "name": "UF",
+        "fields": {
+          "parent": "Ref[Object[UF]]",
+          "rank": "Ref[Int]"
+        }
+      }
+    ],
+    "exposeClassComponents": false,
+    "autoClassFieldComponents": true,
+    "strictFieldAccess": true,
+    "signature": {
+      "returnType": "Ref[Object[UF]]",
+      "args": [
+        {
+          "name": "other",
+          "type": "Ref[Object[UF]]"
+        },
+        {
+          "name": "hole0",
+          "type": "Ref[Object[UF]]"
+        }
+      ],
+      "autoExpandClassSignature": {
+        "className": "UF",
+        "thisRefName": "thisRef",
+        "classHeapName": "nodeHeap",
+        "fieldHeapNames": {
+          "parent": "parentHeap",
+          "rank": "rankHeap"
+        }
+      }
+    },
+    "components": [
+      {
+        "name": "isNull",
+        "kind": "libraryRef",
+        "ref": "isNull"
+      },
+      {
+        "name": "equal",
+        "kind": "libraryRef",
+        "ref": "equal"
+      },
+      {
+        "name": "and",
+        "kind": "libraryRef",
+        "ref": "and"
+      },
+      {
+        "name": "or",
+        "kind": "libraryRef",
+        "ref": "or"
+      },
+      {
+        "name": "not",
+        "kind": "libraryRef",
+        "ref": "not"
+      },
+      {
+        "name": "isZero",
+        "kind": "libraryRef",
+        "ref": "isZero"
+      },
+      {
+        "name": "isNonNeg",
+        "kind": "libraryRef",
+        "ref": "isNonNeg"
+      },
+      {
+        "name": "zero",
+        "kind": "libraryRef",
+        "ref": "zero"
+      },
+      {
+        "name": "inc",
+        "kind": "libraryRef",
+        "ref": "inc"
+      },
+      {
+        "name": "dec",
+        "kind": "libraryRef",
+        "ref": "dec"
+      },
+      {
+        "name": "nthNextRef",
+        "kind": "libraryRef",
+        "ref": "nthNextRef"
+      }
+    ],
+    "examples": [
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 0
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 5
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 0
+            },
+            {
+              "ref": 5
+            },
+            {
+              "ref": 1
+            }
+          ],
+          [
+            2,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          {
+            "ref": 1
+          },
+          {
+            "ref": 0
+          }
+        ],
+        {
+          "ref": 1
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 4
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 0
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 3
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 0
+            }
+          ],
+          [
+            1,
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          {
+            "ref": 2
+          },
+          {
+            "ref": 1
+          }
+        ],
+        {
+          "ref": 4
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 2
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 4
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 4
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 3
+            }
+          ],
+          [
+            0,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          {
+            "ref": 3
+          },
+          {
+            "ref": 2
+          }
+        ],
+        {
+          "ref": 4
+        }
+      ],
+      [
+        [
+          {
+            "ref": 0
+          },
+          [
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 1
+                  },
+                  "rank": {
+                    "ref": 0
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 2
+                  },
+                  "rank": {
+                    "ref": 1
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 2
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": -1
+                  },
+                  "rank": {
+                    "ref": 3
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 5
+                  },
+                  "rank": {
+                    "ref": 4
+                  }
+                }
+              }
+            },
+            {
+              "object": {
+                "className": "UF",
+                "fields": {
+                  "parent": {
+                    "ref": 3
+                  },
+                  "rank": {
+                    "ref": 5
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "ref": 1
+            },
+            {
+              "ref": 2
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": -1
+            },
+            {
+              "ref": 5
+            },
+            {
+              "ref": 3
+            }
+          ],
+          [
+            0,
+            1,
+            2,
+            2,
+            0,
+            1
+          ],
+          {
+            "ref": 3
+          },
+          {
+            "ref": 2
+          }
+        ],
+        {
+          "ref": 3
+        }
+      ]
+    ],
+    "refsynMeta": {
+      "jsMethodName": "unionRoots_h1",
+      "className": "UF",
+      "thisRefName": "thisRef",
+      "classHeapName": "nodeHeap",
+      "valueFields": [
+        "rank"
+      ],
+      "pointerFields": [
+        "parent"
+      ],
+      "boolFields": [],
+      "fieldHeapNames": {
+        "parent": "parentHeap",
+        "rank": "rankHeap"
+      },
+      "explicitArgs": [
+        {
+          "name": "other",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[UF]]"
+        },
+        {
+          "name": "hole0",
+          "legacyType": "Ptr",
+          "taskType": "Ref[Object[UF]]"
+        }
+      ]
+    }
+  }
+]
