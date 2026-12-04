@@ -1,0 +1,22 @@
+{
+ "line": 23,
+ "edges": [
+  "main-call1-FunctionDeclaration1-new1(Node) -val-> main-call1-FunctionDeclaration1-new1-val(39)",
+  "main-call2-FunctionDeclaration1-new1(Node) -val-> main-call2-FunctionDeclaration1-new1-val(27)",
+  "main-call3-FunctionDeclaration1-new1(Node) -val-> main-call3-FunctionDeclaration1-new1-val(53)",
+  "var a -a-> main-call1-FunctionDeclaration1-new1(Node)",
+  "var b -b-> main-call2-FunctionDeclaration1-new1(Node)",
+  "var c -c-> main-call3-FunctionDeclaration1-new1(Node)"
+ ],
+ "tests_passed": {
+  "call5": {
+   "main": false
+  },
+  "call6": {
+   "main": false
+  },
+  "call7": {
+   "main": false
+  }
+ }
+}

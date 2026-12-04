@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "concat_h0",
+   "success": true,
+   "rendered": "concat_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @other: Ref[Object<Node>]): Ref[Object<Node>] =\n  if isNull(nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(inc(zero())))))) then nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(inc(zero())))) else concat_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, @thisRef)",
+   "error": null
+  },
+  {
+   "name": "concat_h1",
+   "success": true,
+   "rendered": "concat_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @other: Ref[Object<Node>], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  @other",
+   "error": null
+  }
+ ],
+ "code": [
+  "concat_h0(other) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, other) => ((((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, ((((0 + 1) + 1) + 1) + 1)) === null)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(__refsynSelf, (((0 + 1) + 1) + 1))) : (((__refsynNext, __refsynArg0) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: concat_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0); })((__refsynSelf).next, __refsynSelf)); return __refsynRec(this, other); }",
+  "concat_h1(other, hole0) { return other; }"
+ ],
+ "composed_method_code": "concat(other) {\n    const hole0 = this.concat_h0(other);\n    const hole1 = this.concat_h1(other, hole0);\n    hole0.next = hole1;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/concat_1795514142_280609000_p17487_0.json"
+}

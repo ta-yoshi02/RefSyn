@@ -1,0 +1,20 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 1,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "removeAfter_h0",
+   "success": true,
+   "rendered": "removeAfter_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  }
+ ],
+ "code": [
+  "removeAfter_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }"
+ ],
+ "composed_method_code": "removeAfter(i) {\n    const hole0 = this.removeAfter_h0(i);\n    hole0.next = null;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/removeAfter_1795514146_889326000_p17796_0.json"
+}

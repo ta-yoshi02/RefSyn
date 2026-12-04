@@ -1,0 +1,74 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 3,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "popFront_h0",
+   "expected": [
+    {
+     "ref": "main-call1-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call2-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call3-FunctionDeclaration1-new1"
+    }
+   ]
+  },
+  {
+   "helper": "popFront_h1",
+   "expected": [
+    {
+     "ref": "main-call2-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call3-FunctionDeclaration1-new1"
+    },
+    {
+     "ref": "main-call4-FunctionDeclaration1-new1"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-call1-FunctionDeclaration1-new1\"), Object(\"main-call2-FunctionDeclaration1-new1\"), Object(\"main-call3-FunctionDeclaration1-new1\")] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"main-call2-FunctionDeclaration1-new1\"), Object(\"main-call3-FunctionDeclaration1-new1\"), Object(\"main-call4-FunctionDeclaration1-new1\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })\nReturn(2)",
+ "hole_information": {
+  "popFront_h0": [
+   "object main-call1-FunctionDeclaration1-new1",
+   "object main-call2-FunctionDeclaration1-new1",
+   "object main-call3-FunctionDeclaration1-new1"
+  ],
+  "popFront_h1": [
+   "object main-call2-FunctionDeclaration1-new1",
+   "object main-call3-FunctionDeclaration1-new1",
+   "object main-call4-FunctionDeclaration1-new1"
+  ]
+ },
+ "code": [
+  "popFront_h0() { return this; }",
+  "popFront_h1(hole0) { return (this).next; }"
+ ],
+ "composed_method_code": "popFront() {\n    const hole0 = this.popFront_h0();\n    const hole1 = this.popFront_h1(hole0);\n    hole0.next = null;\n    return hole1;\n}",
+ "individual_codes": [
+  "popFront_h0: popFront_h0() { return this; }",
+  "popFront_h1: popFront_h1(hole0) { return (this).next; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popFront_1795528473_160584000_p25516_0.json",
+ "escher_results": [
+  {
+   "name": "popFront_h0",
+   "success": true,
+   "rendered": "popFront_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef",
+   "error": null
+  },
+  {
+   "name": "popFront_h1",
+   "success": true,
+   "rendered": "popFront_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

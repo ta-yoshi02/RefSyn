@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 1,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "concat_h0",
+   "success": true,
+   "rendered": "concat_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @other: Ref[Object<Node>]): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(zero())))",
+   "error": null
+  },
+  {
+   "name": "concat_h1",
+   "success": true,
+   "rendered": "concat_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @other: Ref[Object<Node>], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  @other",
+   "error": null
+  }
+ ],
+ "code": [
+  "concat_h0(other) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((0 + 1) + 1)); }",
+  "concat_h1(other, hole0) { return other; }"
+ ],
+ "composed_method_code": "concat(other) {\n    const hole0 = this.concat_h0(other);\n    const hole1 = this.concat_h1(other, hole0);\n    hole0.next = hole1;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/concat_1795514099_889685000_p15013_0.json"
+}

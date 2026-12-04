@@ -1,0 +1,41 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 2,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "swapAfter_h0",
+   "success": true,
+   "rendered": "swapAfter_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "swapAfter_h1",
+   "success": true,
+   "rendered": "swapAfter_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  if isZero(dec(@i)) then nthNextRef(@hole0, @nodeHeap, @nextHeap, inc(@i)) else nthNextRef(@hole0, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "swapAfter_h2",
+   "success": true,
+   "rendered": "swapAfter_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@hole0, @nodeHeap, @nodeHeap)",
+   "error": null
+  },
+  {
+   "name": "swapAfter_h3",
+   "success": true,
+   "rendered": "swapAfter_h3(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>], @hole1: Ref[Object<Node>], @hole2: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@hole1, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ],
+ "code": [
+  "swapAfter_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+  "swapAfter_h1(i, hole0) { return (((i - 1) === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(hole0, (i + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(hole0, i)); }",
+  "swapAfter_h2(i, hole0, hole1) { return (hole0).next; }",
+  "swapAfter_h3(i, hole0, hole1, hole2) { return (hole1).next; }"
+ ],
+ "composed_method_code": "swapAfter(i) {\n    const hole0 = this.swapAfter_h0(i);\n    const hole1 = this.swapAfter_h1(i, hole0);\n    const hole2 = this.swapAfter_h2(i, hole0, hole1);\n    const hole3 = this.swapAfter_h3(i, hole0, hole1, hole2);\n    hole0.next = hole1;\n    hole2.next = hole3;\n    hole1.next = hole2;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/swapAfter_1795514144_721787000_p17625_0.json"
+}

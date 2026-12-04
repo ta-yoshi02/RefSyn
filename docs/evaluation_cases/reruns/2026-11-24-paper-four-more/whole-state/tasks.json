@@ -1,0 +1,2825 @@
+[
+ {
+  "name": "popFront-env-pair",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "Obj",
+    "fields": {
+     "f": "Ref[Int]",
+     "g": "Ref[Object[Obj]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "fHeap",
+    "gHeap"
+   ],
+   "inputTypes": [
+    "Ref[Object[Obj]]",
+    "List[Object[Obj]]",
+    "List[Int]",
+    "List[Ref[Object[Obj]]]"
+   ],
+   "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]"
+  },
+  "evaluationMethod": "popFront",
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[Obj]]",
+     "List[Object[Obj]]",
+     "List[Ref[Object[Obj]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[Obj]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "pairHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[Obj]]]"
+    ],
+    "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]",
+    "args": [
+     "vals",
+     "ptrs"
+    ],
+    "bodyJs": "return { pair: [vals, ptrs] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89
+      ],
+      [
+       {
+        "ref": -1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      27,
+      53,
+      89,
+      39
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       27,
+       53,
+       89,
+       39
+      ],
+      [
+       {
+        "ref": -1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      53,
+      89,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       53,
+       89,
+       39,
+       27
+      ],
+      [
+       {
+        "ref": -1
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "popFront-returnRef",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "Obj",
+    "fields": {
+     "f": "Ref[Int]",
+     "g": "Ref[Object[Obj]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "fHeap",
+    "gHeap"
+   ],
+   "inputTypes": [
+    "Ref[Object[Obj]]",
+    "List[Object[Obj]]",
+    "List[Int]",
+    "List[Ref[Object[Obj]]]"
+   ],
+   "returnType": "Ref[Object[Obj]]"
+  },
+  "evaluationMethod": "popFront",
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[Obj]]",
+     "List[Object[Obj]]",
+     "List[Ref[Object[Obj]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[Obj]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "ref": 1
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      27,
+      53,
+      89,
+      39
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "ref": 1
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      53,
+      89,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "ref": 1
+    }
+   ]
+  ]
+ },
+ {
+  "name": "removeAfter-env-pair",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "Obj",
+    "fields": {
+     "f": "Ref[Int]",
+     "g": "Ref[Object[Obj]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "fHeap",
+    "gHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[Obj]]",
+    "List[Object[Obj]]",
+    "List[Int]",
+    "List[Ref[Object[Obj]]]",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]"
+  },
+  "evaluationMethod": "removeAfter",
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[Obj]]",
+     "List[Object[Obj]]",
+     "List[Ref[Object[Obj]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[Obj]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "pairHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[Obj]]]"
+    ],
+    "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]",
+    "args": [
+     "vals",
+     "ptrs"
+    ],
+    "bodyJs": "return { pair: [vals, ptrs] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": 6
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 6
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     1
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      [
+       {
+        "ref": 1
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 4
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": 6
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 6
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      89,
+      46,
+      60,
+      18,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     3
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       89,
+       46,
+       60,
+       18,
+       53
+      ],
+      [
+       {
+        "ref": 1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": 2
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 6
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      89,
+      46,
+      18,
+      53,
+      60
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 4
+      }
+     ],
+     0
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       89,
+       46,
+       18,
+       53,
+       60
+      ],
+      [
+       {
+        "ref": 2
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 4
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 4
+       }
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "concat-env-pair",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "Obj",
+    "fields": {
+     "f": "Ref[Int]",
+     "g": "Ref[Object[Obj]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "fHeap",
+    "gHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[Obj]]",
+    "List[Object[Obj]]",
+    "List[Int]",
+    "List[Ref[Object[Obj]]]",
+    "Ref[Object[Obj]]"
+   ],
+   "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]"
+  },
+  "evaluationMethod": "concat",
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[Obj]]",
+     "List[Object[Obj]]",
+     "List[Ref[Object[Obj]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[Obj]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "pairHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[Obj]]]"
+    ],
+    "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]",
+    "args": [
+     "vals",
+     "ptrs"
+    ],
+    "bodyJs": "return { pair: [vals, ptrs] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 6
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     {
+      "ref": 1
+     }
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      [
+       {
+        "ref": 1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 6
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     {
+      "ref": 4
+     }
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      [
+       {
+        "ref": 1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 4
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": -1
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 6
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     {
+      "ref": 6
+     }
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      [
+       {
+        "ref": 1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 4
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": 6
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "swapAfter-env-pair",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "Obj",
+    "fields": {
+     "f": "Ref[Int]",
+     "g": "Ref[Object[Obj]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "fHeap",
+    "gHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[Obj]]",
+    "List[Object[Obj]]",
+    "List[Int]",
+    "List[Ref[Object[Obj]]]",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]"
+  },
+  "evaluationMethod": "swapAfter",
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[Obj]]",
+     "List[Object[Obj]]",
+     "List[Ref[Object[Obj]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[Obj]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "pairHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[Obj]]]"
+    ],
+    "returnType": "Pair[List[Int],List[Ref[Object[Obj]]]]",
+    "args": [
+     "vals",
+     "ptrs"
+    ],
+    "bodyJs": "return { pair: [vals, ptrs] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      }
+     ],
+     0
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60
+      ],
+      [
+       {
+        "ref": 2
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 1
+       },
+       {
+        "ref": 4
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      53,
+      27,
+      89,
+      46,
+      60
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      }
+     ],
+     2
+    ],
+    {
+     "pair": [
+      [
+       39,
+       53,
+       27,
+       89,
+       46,
+       60
+      ],
+      [
+       {
+        "ref": 1
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 4
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 0
+         },
+         "g": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 1
+         },
+         "g": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 2
+         },
+         "g": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 3
+         },
+         "g": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 4
+         },
+         "g": {
+          "ref": 5
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "Obj",
+        "fields": {
+         "f": {
+          "ref": 5
+         },
+         "g": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      53,
+      27,
+      46,
+      89,
+      60
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      }
+     ],
+     1
+    ],
+    {
+     "pair": [
+      [
+       39,
+       53,
+       27,
+       46,
+       89,
+       60
+      ],
+      [
+       {
+        "ref": 1
+       },
+       {
+        "ref": 3
+       },
+       {
+        "ref": 4
+       },
+       {
+        "ref": 2
+       },
+       {
+        "ref": 5
+       },
+       {
+        "ref": -1
+       }
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+]

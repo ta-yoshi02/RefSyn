@@ -1,0 +1,13 @@
+{
+ "source": "class Node {\n    constructor() {\n        this.next = null;\n    }\n\n    // refsyn: generated helper\n    swapAfter_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }\n    \n    // refsyn: generated helper\n    swapAfter_h1(i, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((i + 1) + 1)); }\n    \n    // refsyn: generated helper\n    swapAfter_h2(i, hole0, hole1) { return (hole0).next; }\n    \n    // refsyn: generated helper\n    swapAfter_h3(i, hole0, hole1, hole2) { return (hole1).next; }\n    \n    swapAfter(i) {\n        const hole0 = this.swapAfter_h0(i);\n        const hole1 = this.swapAfter_h1(i, hole0);\n        const hole2 = this.swapAfter_h2(i, hole0, hole1);\n        const hole3 = this.swapAfter_h3(i, hole0, hole1, hole2);\n        hole0.next = hole1;\n        hole2.next = hole3;\n        hole1.next = hole2;\n    }\n}\n\nfunction cons(v, next) {\n    const n = new Node();\n    n.val = v;\n    n.next = next;\n    return n;\n}\n\nlet a = cons(39, cons(27, cons(53, cons(89, cons(46, cons(60, null))))));\na.swapAfter(0);\na.swapAfter(2);\na.swapAfter(1);\n",
+ "lastSynthesis": {
+  "applied": true,
+  "reason": null,
+  "demonstrations": 3,
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 3,
+   "error": null
+  }
+ }
+}

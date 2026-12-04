@@ -1,0 +1,113 @@
+{
+ "invariantArgIndicesNote": "tasks_rec.json の recursiveInvariantArgNames = nodeHeap, fHeap, gHeap",
+ "witnesses": [
+  {
+   "key": "popFront",
+   "task": "popFront-env-pair",
+   "form": "一般",
+   "recursive": false,
+   "witness": "pairHeap(@fHeap, storeAtRef(@gHeap, @thisRef, nthNextRef(@thisRef, @nodeHeap, @gHeap, length(@nodeHeap))))",
+   "cost": 11,
+   "level_needed": 11,
+   "well_typed": true,
+   "errors": [],
+   "examples": 3,
+   "all_examples_match": true,
+   "example_results": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "popFront.return",
+   "task": "popFront-returnRef",
+   "form": "一般",
+   "recursive": false,
+   "witness": "nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(zero()))",
+   "cost": 6,
+   "level_needed": 6,
+   "well_typed": true,
+   "errors": [],
+   "examples": 3,
+   "all_examples_match": true,
+   "example_results": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "removeAfter",
+   "task": "removeAfter-env-pair",
+   "form": "一般",
+   "recursive": false,
+   "witness": "pairHeap(@fHeap, storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(@arg0)))))",
+   "cost": 16,
+   "level_needed": 16,
+   "well_typed": true,
+   "errors": [],
+   "examples": 3,
+   "all_examples_match": true,
+   "example_results": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "swapAfter",
+   "task": "swapAfter-env-pair",
+   "form": "一般",
+   "recursive": false,
+   "witness": "pairHeap(@fHeap, storeAtRef(storeAtRef(storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, @arg0), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(@arg0)))), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(@arg0)), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(inc(@arg0))))), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(@arg0))), nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(@arg0))))",
+   "cost": 45,
+   "level_needed": 45,
+   "well_typed": true,
+   "errors": [],
+   "examples": 3,
+   "all_examples_match": true,
+   "example_results": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "concat.fit",
+   "task": "concat-env-pair",
+   "form": "過適合（実演の長さで分岐）",
+   "recursive": false,
+   "witness": "if isNull(nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(zero()))) then pairHeap(@fHeap, storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, zero()), @arg0)) else if isNull(nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(inc(inc(zero())))))) then pairHeap(@fHeap, storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(inc(zero())))), @arg0)) else pairHeap(@fHeap, storeAtRef(@gHeap, nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(inc(inc(inc(inc(zero())))))), @arg0))",
+   "cost": 57,
+   "level_needed": 15,
+   "well_typed": true,
+   "errors": [],
+   "examples": 3,
+   "all_examples_match": true,
+   "example_results": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "key": "concat.rec",
+   "task": "concat-env-pair",
+   "form": "一般（再帰）",
+   "recursive": true,
+   "witness": "if isNull(nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(zero()))) then pairHeap(@fHeap, storeAtRef(@gHeap, @thisRef, @arg0)) else concat-env-pair(nthNextRef(@thisRef, @nodeHeap, @gHeap, inc(zero())), @nodeHeap, @fHeap, @gHeap, @arg0)",
+   "cost": 25,
+   "level_needed": 11,
+   "well_typed": true,
+   "errors": [],
+   "examples": 3,
+   "all_examples_match": true,
+   "example_results": [
+    true,
+    true,
+    true
+   ]
+  }
+ ]
+}

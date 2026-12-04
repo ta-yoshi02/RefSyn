@@ -1,0 +1,13 @@
+{
+ "source": "class Node {\n    constructor() {\n        this.next = null;\n    }\n\n    // refsyn: generated helper\n    removeAfter_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }\n    \n    // refsyn: generated helper\n    removeAfter_h1(i, hole0) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, ((i + 1) + 1)); }\n    \n    removeAfter(i) {\n        const hole0 = this.removeAfter_h0(i);\n        const hole1 = this.removeAfter_h1(i, hole0);\n        hole0.next = hole1;\n    }\n}\n\nfunction cons(v, next) {\n    const n = new Node();\n    n.val = v;\n    n.next = next;\n    return n;\n}\n\nlet a = cons(39, cons(27, cons(53, cons(89, cons(46, cons(60, cons(18, null)))))));\na.removeAfter(1);\na.removeAfter(3);\na.removeAfter(0);\n",
+ "lastSynthesis": {
+  "applied": true,
+  "reason": null,
+  "demonstrations": 3,
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 3,
+   "error": null
+  }
+ }
+}

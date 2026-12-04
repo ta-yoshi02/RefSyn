@@ -1,0 +1,9 @@
+{
+ "validation": {
+  "status": "unavailable",
+  "checked_demonstrations": 0,
+  "error": "No composed method to validate"
+ },
+ "code": [],
+ "list_environment_info": "demonstration 3: the operation graph is not isomorphic to the first one"
+}

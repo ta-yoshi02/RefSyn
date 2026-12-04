@@ -1,0 +1,12 @@
+{
+ "checked_at": "2026-11-24 22:53:18",
+ "after": "all processes stopped (refsyn server, http.server 8001, receiver 8765)",
+ "refsyn_server_unchanged": true,
+ "run_payload_unchanged": true,
+ "adapter_unchanged": true,
+ "escher_bridge_rs_unchanged": true,
+ "tracked_diff_unchanged": true,
+ "escher_ts_dist_all_files_unchanged": true,
+ "kanon_commit_unchanged": true,
+ "kanon_testize_diff_unchanged": true
+}

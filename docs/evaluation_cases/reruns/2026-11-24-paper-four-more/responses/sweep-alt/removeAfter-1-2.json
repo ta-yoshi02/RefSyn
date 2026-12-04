@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 2,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "removeAfter_h0",
+   "success": true,
+   "rendered": "removeAfter_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int): Ref[Object<Node>] =\n  nthNextRef(@thisRef, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  },
+  {
+   "name": "removeAfter_h1",
+   "success": true,
+   "rendered": "removeAfter_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  if isZero(dec(@i)) then nthNextRef(@hole0, @nodeHeap, @nextHeap, inc(@i)) else nthNextRef(@hole0, @nodeHeap, @nextHeap, @i)",
+   "error": null
+  }
+ ],
+ "code": [
+  "removeAfter_h0(i) { return ((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(this, i); }",
+  "removeAfter_h1(i, hole0) { return (((i - 1) === 0)) ? (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(hole0, (i + 1))) : (((__refsynCur, __refsynSteps) => { while (__refsynSteps > 0 && __refsynCur !== null) { __refsynCur = (__refsynCur).next; __refsynSteps -= 1; } return __refsynCur; })(hole0, i)); }"
+ ],
+ "composed_method_code": "removeAfter(i) {\n    const hole0 = this.removeAfter_h0(i);\n    const hole1 = this.removeAfter_h1(i, hole0);\n    hole0.next = hole1;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/removeAfter_1795514125_388876000_p16565_0.json"
+}

@@ -1,0 +1,27 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 2,
+  "error": null
+ },
+ "escher_results": [
+  {
+   "name": "popFront_h0",
+   "success": true,
+   "rendered": "popFront_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  @thisRef",
+   "error": null
+  },
+  {
+   "name": "popFront_h1",
+   "success": true,
+   "rendered": "popFront_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @hole0: Ref[Object<Node>]): Ref[Object<Node>] =\n  nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ],
+ "code": [
+  "popFront_h0() { return this; }",
+  "popFront_h1(hole0) { return (this).next; }"
+ ],
+ "composed_method_code": "popFront() {\n    const hole0 = this.popFront_h0();\n    const hole1 = this.popFront_h1(hole0);\n    hole0.next = null;\n    return hole1;\n}",
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popFront_1795514091_036568000_p14438_0.json"
+}

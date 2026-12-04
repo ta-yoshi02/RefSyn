@@ -1,0 +1,13 @@
+{
+ "source": "class Node {\n    constructor() {\n        this.next = null;\n    }\n\n    // refsyn: generated helper\n    popFront_h0() { return this; }\n    \n    // refsyn: generated helper\n    popFront_h1(hole0) { return (this).next; }\n    \n    popFront() {\n        const hole0 = this.popFront_h0();\n        const hole1 = this.popFront_h1(hole0);\n        hole0.next = null;\n        return hole1;\n    }\n}\n\nfunction cons(v, next) {\n    const n = new Node();\n    n.val = v;\n    n.next = next;\n    return n;\n}\n\nlet a = cons(39, cons(27, cons(53, cons(89, null))));\nlet b = a.next;\nlet c = b.next;\na.popFront();\nb.popFront();\nc.popFront();\n",
+ "lastSynthesis": {
+  "applied": true,
+  "reason": null,
+  "demonstrations": 3,
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 3,
+   "error": null
+  }
+ }
+}

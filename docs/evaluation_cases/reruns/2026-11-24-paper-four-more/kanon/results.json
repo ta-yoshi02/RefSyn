@@ -1,0 +1,583 @@
+{
+ "pinned": {
+  "refsyn_server_unchanged": true,
+  "run_payload_unchanged": true,
+  "adapter_unchanged": true,
+  "escher_bridge_rs_unchanged": true,
+  "escher_dist_all_files_unchanged": true
+ },
+ "tasks": {
+  "popFront": {
+   "kanon_lastSynthesis": {
+    "applied": true,
+    "reason": null,
+    "demonstrations": 3,
+    "validation": {
+     "status": "passed",
+     "checked_demonstrations": 3,
+     "error": null
+    }
+   },
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_demonstrations": true,
+   "kanon_response_same_code_as_generated": true,
+   "edits_same_as_generated": true,
+   "receivers_and_args_same_as_generated": true,
+   "pre_states_same_as_generated_as_sets": true,
+   "pre_states_same_object_order_as_generated": false,
+   "kanon_edits": [
+    [
+     [
+      "deleteEdge",
+      39,
+      27,
+      "next"
+     ],
+     [
+      "addVariable",
+      27,
+      "return"
+     ]
+    ],
+    [
+     [
+      "deleteEdge",
+      27,
+      53,
+      "next"
+     ],
+     [
+      "addVariable",
+      53,
+      "return"
+     ]
+    ],
+    [
+     [
+      "deleteEdge",
+      53,
+      89,
+      "next"
+     ],
+     [
+      "addVariable",
+      89,
+      "return"
+     ]
+    ]
+   ],
+   "end_of_program": {
+    "reference": {
+     "variables": {
+      "a": 39,
+      "b": 27,
+      "c": 53
+     },
+     "next": {
+      "27": null,
+      "39": null,
+      "53": null,
+      "89": null
+     },
+     "reachable": [
+      39,
+      27,
+      53
+     ]
+    },
+    "kanon_shown": {
+     "variables": {
+      "a": 39,
+      "b": 27,
+      "c": 53
+     },
+     "next": {
+      "27": null,
+      "39": null,
+      "53": null
+     },
+     "shown": [
+      39,
+      27,
+      53
+     ]
+    },
+    "variables_match": true,
+    "every_shown_object_matches_reference": true,
+    "every_object_reachable_from_variables_shown": true,
+    "reference_objects_not_shown": [
+     89
+    ]
+   },
+   "main": {
+    "cases": 21,
+    "match": 21,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   },
+   "outside": {
+    "cases": 3,
+    "match": 3,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   }
+  },
+  "removeAfter": {
+   "kanon_lastSynthesis": {
+    "applied": true,
+    "reason": null,
+    "demonstrations": 3,
+    "validation": {
+     "status": "passed",
+     "checked_demonstrations": 3,
+     "error": null
+    }
+   },
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_demonstrations": true,
+   "kanon_response_same_code_as_generated": true,
+   "edits_same_as_generated": true,
+   "receivers_and_args_same_as_generated": true,
+   "pre_states_same_as_generated_as_sets": true,
+   "pre_states_same_object_order_as_generated": false,
+   "kanon_edits": [
+    [
+     [
+      "editEdgeReference",
+      27,
+      53,
+      89,
+      "next"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      46,
+      60,
+      18,
+      "next"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      39,
+      27,
+      89,
+      "next"
+     ]
+    ]
+   ],
+   "end_of_program": {
+    "reference": {
+     "variables": {
+      "a": 39
+     },
+     "next": {
+      "18": null,
+      "27": 89,
+      "39": 89,
+      "46": 18,
+      "53": 89,
+      "60": 18,
+      "89": 46
+     },
+     "reachable": [
+      39,
+      89,
+      46,
+      18
+     ]
+    },
+    "kanon_shown": {
+     "variables": {
+      "a": 39
+     },
+     "next": {
+      "18": null,
+      "27": 89,
+      "39": 89,
+      "46": 18,
+      "53": 89,
+      "60": 18,
+      "89": 46
+     },
+     "shown": [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ]
+    },
+    "variables_match": true,
+    "every_shown_object_matches_reference": true,
+    "every_object_reachable_from_variables_shown": true,
+    "reference_objects_not_shown": []
+   },
+   "main": {
+    "cases": 87,
+    "match": 87,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   },
+   "outside": {
+    "cases": 45,
+    "match": 21,
+    "mismatch": 24,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [
+     "head, length 1, args [0]",
+     "interior, length 1, args [0]",
+     "shared, length 1, args [0]",
+     "head, length 2, args [1]",
+     "interior, length 2, args [1]",
+     "shared, length 2, args [1]",
+     "head, length 3, args [2]",
+     "interior, length 3, args [2]",
+     "shared, length 3, args [2]",
+     "head, length 4, args [3]",
+     "interior, length 4, args [3]",
+     "shared, length 4, args [3]",
+     "head, length 6, args [5]",
+     "interior, length 6, args [5]",
+     "shared, length 6, args [5]",
+     "head, length 7, args [6]",
+     "interior, length 7, args [6]",
+     "shared, length 7, args [6]",
+     "head, length 9, args [8]",
+     "interior, length 9, args [8]",
+     "shared, length 9, args [8]",
+     "head, length 12, args [11]",
+     "interior, length 12, args [11]",
+     "shared, length 12, args [11]"
+    ]
+   }
+  },
+  "swapAfter": {
+   "kanon_lastSynthesis": {
+    "applied": true,
+    "reason": null,
+    "demonstrations": 3,
+    "validation": {
+     "status": "passed",
+     "checked_demonstrations": 3,
+     "error": null
+    }
+   },
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_demonstrations": true,
+   "kanon_response_same_code_as_generated": true,
+   "edits_same_as_generated": true,
+   "receivers_and_args_same_as_generated": true,
+   "pre_states_same_as_generated_as_sets": true,
+   "pre_states_same_object_order_as_generated": true,
+   "kanon_edits": [
+    [
+     [
+      "editEdgeReference",
+      39,
+      27,
+      53,
+      "next"
+     ],
+     [
+      "editEdgeReference",
+      27,
+      53,
+      89,
+      "next"
+     ],
+     [
+      "editEdgeReference",
+      53,
+      89,
+      27,
+      "next"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      27,
+      89,
+      46,
+      "next"
+     ],
+     [
+      "editEdgeReference",
+      89,
+      46,
+      60,
+      "next"
+     ],
+     [
+      "editEdgeReference",
+      46,
+      60,
+      89,
+      "next"
+     ]
+    ],
+    [
+     [
+      "editEdgeReference",
+      53,
+      27,
+      46,
+      "next"
+     ],
+     [
+      "editEdgeReference",
+      27,
+      46,
+      89,
+      "next"
+     ],
+     [
+      "editEdgeReference",
+      46,
+      89,
+      27,
+      "next"
+     ]
+    ]
+   ],
+   "end_of_program": {
+    "reference": {
+     "variables": {
+      "a": 39
+     },
+     "next": {
+      "27": 89,
+      "39": 53,
+      "46": 27,
+      "53": 46,
+      "60": null,
+      "89": 60
+     },
+     "reachable": [
+      39,
+      53,
+      46,
+      27,
+      89,
+      60
+     ]
+    },
+    "kanon_shown": {
+     "variables": {
+      "a": 39
+     },
+     "next": {
+      "27": 89,
+      "39": 53,
+      "46": 27,
+      "53": 46,
+      "60": null,
+      "89": 60
+     },
+     "shown": [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60
+     ]
+    },
+    "variables_match": true,
+    "every_shown_object_matches_reference": true,
+    "every_object_reachable_from_variables_shown": true,
+    "reference_objects_not_shown": []
+   },
+   "main": {
+    "cases": 87,
+    "match": 87,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   },
+   "outside": {
+    "cases": 45,
+    "match": 24,
+    "mismatch": 21,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": [
+     "head, length 2, args [0]",
+     "interior, length 2, args [0]",
+     "shared, length 2, args [0]",
+     "head, length 3, args [1]",
+     "interior, length 3, args [1]",
+     "shared, length 3, args [1]",
+     "head, length 4, args [2]",
+     "interior, length 4, args [2]",
+     "shared, length 4, args [2]",
+     "head, length 6, args [4]",
+     "interior, length 6, args [4]",
+     "shared, length 6, args [4]",
+     "head, length 7, args [5]",
+     "interior, length 7, args [5]",
+     "shared, length 7, args [5]",
+     "head, length 9, args [7]",
+     "interior, length 9, args [7]",
+     "shared, length 9, args [7]",
+     "head, length 12, args [10]",
+     "interior, length 12, args [10]",
+     "shared, length 12, args [10]"
+    ]
+   }
+  },
+  "concat": {
+   "kanon_lastSynthesis": {
+    "applied": true,
+    "reason": null,
+    "demonstrations": 3,
+    "validation": {
+     "status": "passed",
+     "checked_demonstrations": 3,
+     "error": null
+    }
+   },
+   "validation": {
+    "status": "passed",
+    "checked_demonstrations": 3,
+    "error": null
+   },
+   "same_code_as_kanon_response": true,
+   "same_code_as_generated_demonstrations": true,
+   "kanon_response_same_code_as_generated": true,
+   "edits_same_as_generated": true,
+   "receivers_and_args_same_as_generated": true,
+   "pre_states_same_as_generated_as_sets": true,
+   "pre_states_same_object_order_as_generated": false,
+   "kanon_edits": [
+    [
+     [
+      "addEdge",
+      39,
+      27,
+      "next"
+     ]
+    ],
+    [
+     [
+      "addEdge",
+      89,
+      46,
+      "next"
+     ]
+    ],
+    [
+     [
+      "addEdge",
+      60,
+      18,
+      "next"
+     ]
+    ]
+   ],
+   "end_of_program": {
+    "reference": {
+     "variables": {
+      "a": 39,
+      "x": 27,
+      "y": 46,
+      "z": 18
+     },
+     "next": {
+      "18": null,
+      "27": 53,
+      "39": 27,
+      "46": 60,
+      "53": 89,
+      "60": 18,
+      "89": 46
+     },
+     "reachable": [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ]
+    },
+    "kanon_shown": {
+     "variables": {
+      "a": 39,
+      "x": 27,
+      "y": 46,
+      "z": 18
+     },
+     "next": {
+      "18": null,
+      "27": 53,
+      "39": 27,
+      "46": 60,
+      "53": 89,
+      "60": 18,
+      "89": 46
+     },
+     "shown": [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ]
+    },
+    "variables_match": true,
+    "every_shown_object_matches_reference": true,
+    "every_object_reachable_from_variables_shown": true,
+    "reference_objects_not_shown": []
+   },
+   "main": {
+    "cases": 72,
+    "match": 72,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   },
+   "outside": {
+    "cases": 24,
+    "match": 24,
+    "mismatch": 0,
+    "exception": 0,
+    "timeout": 0,
+    "mismatch_cases": []
+   }
+  }
+ }
+}

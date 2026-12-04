@@ -1,0 +1,22 @@
+{
+ "source": "class Node {\n    constructor() {\n        this.next = null;\n    }\n\n    // refsyn: generated helper\n    concat_h0(other) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, other) => (((__refsynSelf).next === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: concat_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0); })((__refsynSelf).next, __refsynSelf)); return __refsynRec(this, other); }\n    \n    // refsyn: generated helper\n    concat_h1(other, hole0) { return other; }\n    \n    concat(other) {\n        const hole0 = this.concat_h0(other);\n        const hole1 = this.concat_h1(other, hole0);\n        hole0.next = hole1;\n    }\n}\n\nfunction cons(v, next) {\n    const n = new Node();\n    n.val = v;\n    n.next = next;\n    return n;\n}\n\nlet a = cons(39, null);\nlet x = cons(27, cons(53, cons(89, null)));\nlet y = cons(46, cons(60, null));\nlet z = cons(18, null);\na.concat(x);\na.concat(y);\na.concat(z);\n",
+ "editor_annotations": [
+  {
+   "row": 6,
+   "column": 556,
+   "text": "Confusing use of '!'.",
+   "type": "warning",
+   "raw": "Confusing use of '{a}'."
+  }
+ ],
+ "lastSynthesis": {
+  "applied": true,
+  "reason": null,
+  "demonstrations": 3,
+  "validation": {
+   "status": "passed",
+   "checked_demonstrations": 3,
+   "error": null
+  }
+ }
+}
