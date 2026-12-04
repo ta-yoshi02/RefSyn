@@ -1,0 +1,125 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 6,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "insert_h0",
+   "expected": [
+    89,
+    46,
+    71,
+    12,
+    15,
+    -21
+   ]
+  },
+  {
+   "helper": "insert_h1",
+   "expected": [
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "added1-node5"
+    },
+    {
+     "ref": "added2-node4"
+    },
+    {
+     "ref": "added3-node7"
+    }
+   ]
+  },
+  {
+   "helper": "insert_h2",
+   "expected": [
+    {
+     "ref": "main-new1"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "__temp1"
+    },
+    {
+     "ref": "added1-node4"
+    },
+    {
+     "ref": "added2-node3"
+    },
+    {
+     "ref": "added3-node6"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"Node\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(89))), Constant(Number(Number(46))), Constant(Number(Number(71))), Constant(Number(Number(12))), Constant(Number(Number(15))), Constant(Number(Number(-21)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"main-new2\"), Object(\"main-new3\"), Object(\"main-new2\"), Object(\"added1-node5\"), Object(\"added2-node4\"), Object(\"added3-node7\")] })\nBindHole(2, Hole { vertex: 3, ty: Object(\"Node\"), examples: [Object(\"main-new1\"), Object(\"main-new2\"), Object(\"__temp1\"), Object(\"added1-node4\"), Object(\"added2-node3\"), Object(\"added3-node6\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 0, field: \"next\", to: 2 })\nWrite(Write { from: 3, field: \"next\", to: 0 })",
+ "hole_information": {
+  "insert_h0": [
+   "Number(Number(89))",
+   "Number(Number(46))",
+   "Number(Number(71))",
+   "Number(Number(12))",
+   "Number(Number(15))",
+   "Number(Number(-21))"
+  ],
+  "insert_h1": [
+   "object main-new2",
+   "object main-new3",
+   "object main-new2",
+   "object added1-node5",
+   "object added2-node4",
+   "object added3-node7"
+  ],
+  "insert_h2": [
+   "object main-new1",
+   "object main-new2",
+   "object __temp1",
+   "object added1-node4",
+   "object added2-node3",
+   "object added3-node6"
+  ]
+ },
+ "code": [
+  "insert_h0(i, arg, created0) { return arg; }",
+  "insert_h1(i, arg, created0, hole0) { const __refsynRec = (__refsynSelf, i, arg, created0, hole0) => ((i === 0)) ? ((__refsynSelf).next) : ((((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && Math.abs(__refsynArg1) <= Math.abs(arg) && Math.abs(__refsynArg3) <= Math.abs(hole0) && (Math.abs(__refsynArg0) < Math.abs(i) || Math.abs(__refsynArg1) < Math.abs(arg) || Math.abs(__refsynArg3) < Math.abs(hole0)))) { throw new RangeError(\"refsyn: insert_h1 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3); })(__refsynSelf, (i - 1), arg, created0, hole0)).next); return __refsynRec(this, i, arg, created0, hole0); }",
+  "insert_h2(i, arg, created0, hole0, hole1) { const __refsynRec = (__refsynSelf, i, arg, created0, hole0, hole1) => ((i === 0)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3, __refsynArg4) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && Math.abs(__refsynArg1) <= Math.abs(arg) && Math.abs(__refsynArg3) <= Math.abs(hole0) && (Math.abs(__refsynArg0) < Math.abs(i) || Math.abs(__refsynArg1) < Math.abs(arg) || Math.abs(__refsynArg3) < Math.abs(hole0)))) { throw new RangeError(\"refsyn: insert_h2 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3, __refsynArg4); })(__refsynSelf, (i - 1), arg, created0, hole0, hole1)).next); return __refsynRec(this, i, arg, created0, hole0, hole1); }"
+ ],
+ "composed_method_code": "insert(i, arg) {\n    const created0 = new Node();\n    const hole0 = this.insert_h0(i, arg, created0);\n    const hole1 = this.insert_h1(i, arg, created0, hole0);\n    const hole2 = this.insert_h2(i, arg, created0, hole0, hole1);\n    created0.val = hole0;\n    created0.next = hole1;\n    hole2.next = created0;\n}",
+ "individual_codes": [
+  "insert_h0: insert_h0(i, arg, created0) { return arg; }",
+  "insert_h1: insert_h1(i, arg, created0, hole0) { const __refsynRec = (__refsynSelf, i, arg, created0, hole0) => ((i === 0)) ? ((__refsynSelf).next) : ((((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && Math.abs(__refsynArg1) <= Math.abs(arg) && Math.abs(__refsynArg3) <= Math.abs(hole0) && (Math.abs(__refsynArg0) < Math.abs(i) || Math.abs(__refsynArg1) < Math.abs(arg) || Math.abs(__refsynArg3) < Math.abs(hole0)))) { throw new RangeError(\"refsyn: insert_h1 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3); })(__refsynSelf, (i - 1), arg, created0, hole0)).next); return __refsynRec(this, i, arg, created0, hole0); }",
+  "insert_h2: insert_h2(i, arg, created0, hole0, hole1) { const __refsynRec = (__refsynSelf, i, arg, created0, hole0, hole1) => ((i === 0)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3, __refsynArg4) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && Math.abs(__refsynArg1) <= Math.abs(arg) && Math.abs(__refsynArg3) <= Math.abs(hole0) && (Math.abs(__refsynArg0) < Math.abs(i) || Math.abs(__refsynArg1) < Math.abs(arg) || Math.abs(__refsynArg3) < Math.abs(hole0)))) { throw new RangeError(\"refsyn: insert_h2 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3, __refsynArg4); })(__refsynSelf, (i - 1), arg, created0, hole0, hole1)).next); return __refsynRec(this, i, arg, created0, hole0, hole1); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/insert_1796285061_120840000_p41641_0.json",
+ "escher_results": [
+  {
+   "name": "insert_h0",
+   "success": true,
+   "rendered": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+   "error": null
+  },
+  {
+   "name": "insert_h1",
+   "success": true,
+   "rendered": "insert_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int): Ref[Object<Node>] =\n  if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else nextOf(insert_h1(@thisRef, @nodeHeap, @nextHeap, @valHeap, dec(@i), @arg, @created0, @hole0), @nodeHeap, @nodeHeap)",
+   "error": null
+  },
+  {
+   "name": "insert_h2",
+   "success": true,
+   "rendered": "insert_h2(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>], @hole0: Int, @hole1: Ref[Object<Node>]): Ref[Object<Node>] =\n  if isZero(@i) then @thisRef else nextOf(insert_h2(@thisRef, @nodeHeap, @nextHeap, @valHeap, dec(@i), @arg, @created0, @hole0, @hole1), @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}

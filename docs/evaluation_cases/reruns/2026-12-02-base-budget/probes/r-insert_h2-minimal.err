@@ -1,0 +1,15 @@
+{"hole":"insert_h2","dropped":["arg","created0","hole0","hole1"],"args":["i"]}
+{"hole":"insert_h2","level":1,"ms":10,"terms":1,"heapMB":5}
+{"hole":"insert_h2","level":2,"ms":11,"terms":0,"heapMB":5}
+{"hole":"insert_h2","level":3,"ms":12,"terms":0,"heapMB":5}
+{"hole":"insert_h2","level":4,"ms":13,"terms":1,"heapMB":6}
+{"hole":"insert_h2","level":5,"ms":14,"terms":0,"heapMB":6}
+{"hole":"insert_h2","level":6,"ms":23,"terms":0,"heapMB":7}
+{"hole":"insert_h2","level":7,"ms":26,"terms":1,"heapMB":6}
+{"hole":"insert_h2","level":1,"ms":26,"terms":1,"heapMB":6}
+{"hole":"insert_h2","level":2,"ms":27,"terms":0,"heapMB":6}
+{"hole":"insert_h2","level":3,"ms":27,"terms":0,"heapMB":7}
+{"hole":"insert_h2","level":4,"ms":28,"terms":1,"heapMB":6}
+{"hole":"insert_h2","level":5,"ms":29,"terms":0,"heapMB":6}
+{"hole":"insert_h2","level":6,"ms":31,"terms":0,"heapMB":6}
+{"hole":"insert_h2","level":7,"ms":33,"terms":1,"heapMB":6}

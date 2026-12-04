@@ -1,0 +1,77 @@
+{"hole":"insert_h2","level":1,"ms":12,"terms":3,"pool":11,"heapMB":5}
+{"hole":"insert_h2","level":2,"ms":13,"terms":0,"pool":2,"heapMB":6}
+{"hole":"insert_h2","level":3,"ms":15,"terms":0,"pool":3,"heapMB":6}
+{"hole":"insert_h2","level":4,"ms":17,"terms":3,"pool":7,"heapMB":6}
+{"hole":"insert_h2","level":5,"ms":19,"terms":0,"pool":5,"heapMB":5}
+{"hole":"insert_h2","level":6,"ms":23,"terms":0,"pool":6,"heapMB":6}
+{"hole":"insert_h2","level":7,"ms":29,"terms":2,"pool":9,"heapMB":6}
+{"hole":"insert_h2","level":8,"ms":37,"terms":0,"pool":10,"heapMB":7}
+{"hole":"insert_h2","level":9,"ms":44,"terms":0,"pool":7,"heapMB":7}
+{"hole":"insert_h2","level":10,"ms":118,"terms":1,"pool":497,"heapMB":10}
+{"hole":"insert_h2","level":11,"ms":2465,"terms":0,"pool":3408,"heapMB":382}
+{"hole":"insert_h2","level":12,"ms":27280,"terms":0,"pool":13610,"heapMB":3887}
+
+<--- Last few GCs --->
+
+[88693:0x7cb9800000]   103510 ms: Mark-Compact 8087.2 (8238.6) -> 8072.5 (8239.9) MB, pooled: 0 MB, 2588.67 / 0.00 ms  (average mu = 0.097, current mu = 0.008) allocation failure; scavenge might not succeed
+[88693:0x7cb9800000]   107240 ms: Mark-Compact 8088.3 (8239.9) -> 8073.8 (8241.1) MB, pooled: 0 MB, 3709.17 / 0.00 ms  (average mu = 0.044, current mu = 0.006) allocation failure; scavenge might not succeed
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 0x102605cac node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 2: 0x1027db998 v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 3: 0x1029eb0c0 v8::internal::Heap::stack() [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 4: 0x1029e9460 v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 5: 0x1029dda48 v8::internal::HeapAllocator::AllocateRawWithLightRetrySlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 6: 0x1029de280 v8::internal::HeapAllocator::AllocateRawWithRetryOrFailSlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 7: 0x1029c15a0 v8::internal::Factory::NewFillerObject(int, v8::internal::AllocationAlignment, v8::internal::AllocationType, v8::internal::AllocationOrigin) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 8: 0x102ddd050 v8::internal::Runtime_AllocateInYoungGeneration(int, unsigned long*, v8::internal::Isolate*) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+ 9: 0x10329daf4 Builtins_CEntry_Return1_ArgvOnStack_NoBuiltinExit [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+10: 0x103358c2c Builtins_ArrayPrototypeSort [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+11: 0x10dc95e84 
+12: 0x10dc964ac 
+13: 0x10dca1bd0 
+14: 0x10dbf3e70 
+15: 0x10dc89814 
+16: 0x10dc8838c 
+17: 0x10dc8838c 
+18: 0x10dca29c8 
+19: 0x10dc9d53c 
+20: 0x10dc73c5c 
+21: 0x10dc49570 
+22: 0x10dc4d31c 
+23: 0x10dc4d31c 
+24: 0x10dc4d31c 
+25: 0x10dbf9d1c 
+26: 0x103208ef0 Builtins_InterpreterEntryTrampoline [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+27: 0x103208ef0 Builtins_InterpreterEntryTrampoline [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+28: 0x1032cc65c Builtins_ArrayMap [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+29: 0x103208ef0 Builtins_InterpreterEntryTrampoline [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+30: 0x103208ef0 Builtins_InterpreterEntryTrampoline [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+31: 0x103208ef0 Builtins_InterpreterEntryTrampoline [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+32: 0x103245290 Builtins_AsyncFunctionAwaitResolveClosure [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+33: 0x1033104d8 Builtins_PromiseFulfillReactionJob [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+34: 0x103235594 Builtins_RunMicrotasks [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+35: 0x103206af4 Builtins_JSRunMicrotasksEntry [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+36: 0x102942f7c v8::internal::(anonymous namespace)::Invoke(v8::internal::Isolate*, v8::internal::(anonymous namespace)::InvokeParams const&) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+37: 0x102943824 v8::internal::(anonymous namespace)::InvokeWithTryCatch(v8::internal::Isolate*, v8::internal::(anonymous namespace)::InvokeParams const&) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+38: 0x10294395c v8::internal::Execution::TryRunMicrotasks(v8::internal::Isolate*, v8::internal::MicrotaskQueue*) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+39: 0x102970b80 v8::internal::MicrotaskQueue::RunMicrotasks(v8::internal::Isolate*) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+40: 0x102971304 v8::internal::MicrotaskQueue::PerformCheckpoint(v8::Isolate*) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+41: 0x1025059a8 node::InternalCallbackScope::Close() [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+42: 0x102505474 node::InternalCallbackScope::~InternalCallbackScope() [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+43: 0x102609c54 node::fs::FileHandle::CloseReq::Resolve() [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+44: 0x102624ee4 node::fs::FileHandle::ClosePromise()::$_0::__invoke(uv_fs_s*) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+45: 0x1025fdc10 node::MakeLibuvRequestCallback<uv_fs_s, void (*)(uv_fs_s*)>::Wrapper(uv_fs_s*) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+46: 0x1031e2c44 uv__work_done [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+47: 0x1031e6974 uv__async_io [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+48: 0x1031fad0c uv__io_poll [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+49: 0x1031e6edc uv_run [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+50: 0x1025064f4 node::SpinEventLoopInternal(node::Environment*) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+51: 0x102650e74 node::NodeMainInstance::Run() [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+52: 0x1025c1008 node::Start(int, char**) [/Users/taku/.nvm/versions/node/v22.17.0/bin/node]
+53: 0x1917fbe80 start [/usr/lib/dyld]

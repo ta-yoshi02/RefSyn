@@ -1,0 +1,100 @@
+{
+ "validation": {
+  "status": "failed",
+  "checked_demonstrations": 0,
+  "error": "A hole failed synthesis or translation"
+ },
+ "hole_checks": [
+  {
+   "helper": "insert_h0",
+   "expected": [
+    89,
+    46,
+    71,
+    12
+   ]
+  },
+  {
+   "helper": "insert_h1",
+   "expected": [
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "added1-node5"
+    }
+   ]
+  },
+  {
+   "helper": "insert_h2",
+   "expected": [
+    {
+     "ref": "main-new1"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "__temp1"
+    },
+    {
+     "ref": "added1-node4"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"Node\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(89))), Constant(Number(Number(46))), Constant(Number(Number(71))), Constant(Number(Number(12)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"main-new2\"), Object(\"main-new3\"), Object(\"main-new2\"), Object(\"added1-node5\")] })\nBindHole(2, Hole { vertex: 3, ty: Object(\"Node\"), examples: [Object(\"main-new1\"), Object(\"main-new2\"), Object(\"__temp1\"), Object(\"added1-node4\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 0, field: \"next\", to: 2 })\nWrite(Write { from: 3, field: \"next\", to: 0 })",
+ "hole_information": {
+  "insert_h0": [
+   "Number(Number(89))",
+   "Number(Number(46))",
+   "Number(Number(71))",
+   "Number(Number(12))"
+  ],
+  "insert_h1": [
+   "object main-new2",
+   "object main-new3",
+   "object main-new2",
+   "object added1-node5"
+  ],
+  "insert_h2": [
+   "object main-new1",
+   "object main-new2",
+   "object __temp1",
+   "object added1-node4"
+  ]
+ },
+ "code": [],
+ "individual_codes": [
+  "insert_h0: insert_h0(i, arg, created0) { return arg; }",
+  "insert_h1: ERROR escher-ts could not synthesize 'insert_h1' within the configured budget",
+  "insert_h2: ERROR escher-ts could not synthesize 'insert_h2' within the configured budget"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/insert_1796182389_597832000_p77975_0.json",
+ "escher_results": [
+  {
+   "name": "insert_h0",
+   "success": true,
+   "rendered": "insert_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @i: Int, @arg: Int, @created0: Ref[Object<Node>]): Int =\n  @arg",
+   "error": null
+  },
+  {
+   "name": "insert_h1",
+   "success": false,
+   "rendered": null,
+   "error": "escher-ts could not synthesize 'insert_h1' within the configured budget"
+  },
+  {
+   "name": "insert_h2",
+   "success": false,
+   "rendered": null,
+   "error": "escher-ts could not synthesize 'insert_h2' within the configured budget"
+  }
+ ]
+}

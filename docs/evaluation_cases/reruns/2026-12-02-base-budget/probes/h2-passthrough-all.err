@@ -1,0 +1,13 @@
+{"hole":"insert_h2","level":1,"ms":18,"terms":3,"pool":11,"heapMB":5}
+{"hole":"insert_h2","level":2,"ms":21,"terms":0,"pool":4,"heapMB":6}
+{"hole":"insert_h2","level":3,"ms":32,"terms":0,"pool":29,"heapMB":6}
+{"hole":"insert_h2","level":4,"ms":80,"terms":3,"pool":195,"heapMB":10}
+{"hole":"insert_h2","level":5,"ms":312,"terms":0,"pool":1011,"heapMB":19}
+{"hole":"insert_h2","level":6,"ms":1359,"terms":0,"pool":4499,"heapMB":80}
+{"hole":"insert_h2","level":7,"ms":5828,"terms":2,"pool":18033,"heapMB":469}
+{"hole":"insert_h2","level":1,"ms":6102,"terms":3,"pool":11,"heapMB":528}
+{"hole":"insert_h2","level":2,"ms":6103,"terms":0,"pool":7,"heapMB":518}
+{"hole":"insert_h2","level":3,"ms":6113,"terms":0,"pool":69,"heapMB":518}
+{"hole":"insert_h2","level":4,"ms":6180,"terms":3,"pool":443,"heapMB":532}
+{"hole":"insert_h2","level":5,"ms":6582,"terms":0,"pool":2074,"heapMB":548}
+{"hole":"insert_h2","level":6,"ms":8625,"terms":0,"pool":8568,"heapMB":179}

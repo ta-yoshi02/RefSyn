@@ -1,0 +1,1 @@
+{"hole":"insert_h1","ms":83,"success":true,"rendered":"if isZero(@i) then nextOf(@thisRef, @nodeHeap, @nodeHeap) else insert_h1(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, dec(@i))","error":null}

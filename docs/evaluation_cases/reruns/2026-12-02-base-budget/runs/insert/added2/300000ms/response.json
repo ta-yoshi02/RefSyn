@@ -1,0 +1,96 @@
+{
+ "validation": {
+  "status": "unavailable",
+  "checked_demonstrations": 0,
+  "error": "escher-ts runner failed: Escher JS runner exited with status signal: 6 (SIGABRT) (node max-old-space-size=8192 MB; override via ESCHER_JS_MAX_OLD_SPACE_MB)"
+ },
+ "hole_checks": [
+  {
+   "helper": "insert_h0",
+   "expected": [
+    89,
+    46,
+    71,
+    12,
+    15,
+    -21
+   ]
+  },
+  {
+   "helper": "insert_h1",
+   "expected": [
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "added1-node5"
+    },
+    {
+     "ref": "added2-node4"
+    },
+    {
+     "ref": "added3-node7"
+    }
+   ]
+  },
+  {
+   "helper": "insert_h2",
+   "expected": [
+    {
+     "ref": "main-new1"
+    },
+    {
+     "ref": "main-new2"
+    },
+    {
+     "ref": "__temp1"
+    },
+    {
+     "ref": "added1-node4"
+    },
+    {
+     "ref": "added2-node3"
+    },
+    {
+     "ref": "added3-node6"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "Create(Create { vertex: 0, class: \"Node\" })\nBindHole(0, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(89))), Constant(Number(Number(46))), Constant(Number(Number(71))), Constant(Number(Number(12))), Constant(Number(Number(15))), Constant(Number(Number(-21)))] })\nBindHole(1, Hole { vertex: 2, ty: Object(\"Node\"), examples: [Object(\"main-new2\"), Object(\"main-new3\"), Object(\"main-new2\"), Object(\"added1-node5\"), Object(\"added2-node4\"), Object(\"added3-node7\")] })\nBindHole(2, Hole { vertex: 3, ty: Object(\"Node\"), examples: [Object(\"main-new1\"), Object(\"main-new2\"), Object(\"__temp1\"), Object(\"added1-node4\"), Object(\"added2-node3\"), Object(\"added3-node6\")] })\nWrite(Write { from: 0, field: \"val\", to: 1 })\nWrite(Write { from: 0, field: \"next\", to: 2 })\nWrite(Write { from: 3, field: \"next\", to: 0 })",
+ "hole_information": {
+  "insert_h2": [
+   "object main-new1",
+   "object main-new2",
+   "object __temp1",
+   "object added1-node4",
+   "object added2-node3",
+   "object added3-node6"
+  ],
+  "insert_h0": [
+   "Number(Number(89))",
+   "Number(Number(46))",
+   "Number(Number(71))",
+   "Number(Number(12))",
+   "Number(Number(15))",
+   "Number(Number(-21))"
+  ],
+  "insert_h1": [
+   "object main-new2",
+   "object main-new3",
+   "object main-new2",
+   "object added1-node5",
+   "object added2-node4",
+   "object added3-node7"
+  ]
+ },
+ "code": [],
+ "individual_codes": [],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/insert_1796183250_158250000_p80478_0.json\nescher-ts runner failed: Escher JS runner exited with status signal: 6 (SIGABRT) (node max-old-space-size=8192 MB; override via ESCHER_JS_MAX_OLD_SPACE_MB)"
+}

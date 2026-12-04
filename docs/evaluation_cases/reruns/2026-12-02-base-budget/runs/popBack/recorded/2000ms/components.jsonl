@@ -1,0 +1,1 @@
+[{"name":"popBack_h0","components":["isNull","equal","and","or","not","isZero","isNonNeg","zero","inc","dec"]}]

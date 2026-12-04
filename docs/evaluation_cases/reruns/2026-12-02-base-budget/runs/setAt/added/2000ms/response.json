@@ -1,0 +1,80 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 5,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "setAt_h0",
+   "expected": [
+    {
+     "ref": "main-new1"
+    },
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new4"
+    },
+    {
+     "ref": "added1-node1"
+    },
+    {
+     "ref": "added2-node6"
+    }
+   ]
+  },
+  {
+   "helper": "setAt_h1",
+   "expected": [
+    46,
+    60,
+    18,
+    11,
+    -3
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new1\"), Object(\"main-new3\"), Object(\"main-new4\"), Object(\"added1-node1\"), Object(\"added2-node6\")] })\nBindHole(1, Hole { vertex: 1, ty: Number, examples: [Constant(Number(Number(46))), Constant(Number(Number(60))), Constant(Number(Number(18))), Constant(Number(Number(11))), Constant(Number(Number(-3)))] })\nWrite(Write { from: 0, field: \"val\", to: 1 })",
+ "hole_information": {
+  "setAt_h1": [
+   "Number(Number(46))",
+   "Number(Number(60))",
+   "Number(Number(18))",
+   "Number(Number(11))",
+   "Number(Number(-3))"
+  ],
+  "setAt_h0": [
+   "object main-new1",
+   "object main-new3",
+   "object main-new4",
+   "object added1-node1",
+   "object added2-node6"
+  ]
+ },
+ "code": [
+  "setAt_h0(a, b) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, a, b) => ((a === 0)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: setAt_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1); })((__refsynSelf).next, (a - 1), a)); return __refsynRec(this, a, b); }",
+  "setAt_h1(a, b, hole0) { return b; }"
+ ],
+ "composed_method_code": "setAt(a, b) {\n    const hole0 = this.setAt_h0(a, b);\n    const hole1 = this.setAt_h1(a, b, hole0);\n    hole0.val = hole1;\n}",
+ "individual_codes": [
+  "setAt_h0: setAt_h0(a, b) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, a, b) => ((a === 0)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: setAt_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1); })((__refsynSelf).next, (a - 1), a)); return __refsynRec(this, a, b); }",
+  "setAt_h1: setAt_h1(a, b, hole0) { return b; }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/setAt_1796182382_163631000_p77716_0.json",
+ "escher_results": [
+  {
+   "name": "setAt_h0",
+   "success": true,
+   "rendered": "setAt_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int): Ref[Object<Node>] =\n  if isZero(@a) then @thisRef else setAt_h0(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nextHeap, @valHeap, dec(@a), @a)",
+   "error": null
+  },
+  {
+   "name": "setAt_h1",
+   "success": true,
+   "rendered": "setAt_h1(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int], @a: Int, @b: Int, @hole0: Ref[Object<Node>]): Int =\n  @b",
+   "error": null
+  }
+ ]
+}

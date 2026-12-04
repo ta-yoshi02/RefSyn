@@ -1,0 +1,43 @@
+{
+ "validation": {
+  "status": "passed",
+  "checked_demonstrations": 2,
+  "error": null
+ },
+ "hole_checks": [
+  {
+   "helper": "popBack_h0",
+   "expected": [
+    {
+     "ref": "main-new3"
+    },
+    {
+     "ref": "main-new2"
+    }
+   ]
+  }
+ ],
+ "common_pattern": "BindHole(0, Hole { vertex: 0, ty: Object(\"Node\"), examples: [Object(\"main-new3\"), Object(\"main-new2\")] })\nWrite(Write { from: 0, field: \"next\", to: 1 })",
+ "hole_information": {
+  "popBack_h0": [
+   "object main-new3",
+   "object main-new2"
+  ]
+ },
+ "code": [
+  "popBack_h0() { return (((((this).next).next).next !== null)) ? (((this).next).next) : ((this).next); }"
+ ],
+ "composed_method_code": "popBack() {\n    const hole0 = this.popBack_h0();\n    hole0.next = null;\n}",
+ "individual_codes": [
+  "popBack_h0: popBack_h0() { return (((((this).next).next).next !== null)) ? (((this).next).next) : ((this).next); }"
+ ],
+ "list_environment_info": "escher-ts task JSON saved: target/escher/ts/popBack_1796182375_833411000_p77539_0.json",
+ "escher_results": [
+  {
+   "name": "popBack_h0",
+   "success": true,
+   "rendered": "popBack_h0(@thisRef: Ref[Object<Node>], @nodeHeap: List[Object<Node>], @nextHeap: List[Object<Node>], @valHeap: List[Int]): Ref[Object<Node>] =\n  if hasNext(nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) then nextOf(nextOf(@thisRef, @nodeHeap, @nodeHeap), @nodeHeap, @nodeHeap) else nextOf(@thisRef, @nodeHeap, @nodeHeap)",
+   "error": null
+  }
+ ]
+}
