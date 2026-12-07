@@ -1,0 +1,756 @@
+[
+  {
+    "compSet": "strict-no-nth",
+    "task": "setAt-env",
+    "method": "setAt",
+    "recursive": true,
+    "cost": 22,
+    "level_needed": 12,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failNames": []
+      }
+    },
+    "term": "if isZero(@arg0) then tripleHeap(storeAtRef(@valHeap, @thisRef, @arg1), @nextHeap, @prevHeap) else setAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0), @arg1)"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "append-env",
+    "method": "append",
+    "recursive": true,
+    "cost": 40,
+    "level_needed": 24,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      }
+    },
+    "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(insert(@valHeap, length(@valHeap), @arg0), insert(storeAtRef(@nextHeap, @thisRef, freshRefFromHeap(@nodeHeap)), length(storeAtRef(@nextHeap, @thisRef, freshRefFromHeap(@nodeHeap))), nullRef()), insert(@prevHeap, length(@prevHeap), @thisRef)) else append-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "prepend-returnRef",
+    "method": "prepend",
+    "recursive": false,
+    "cost": 2,
+    "level_needed": 2,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      }
+    },
+    "term": "freshRefFromHeap(@nodeHeap)"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "prepend-env",
+    "method": "prepend",
+    "recursive": false,
+    "cost": 24,
+    "level_needed": 24,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(insert(@valHeap, length(@valHeap), @arg0), insert(@nextHeap, length(@nextHeap), @thisRef), insert(storeAtRef(@prevHeap, @thisRef, freshRefFromHeap(@nodeHeap)), length(storeAtRef(@prevHeap, @thisRef, freshRefFromHeap(@nodeHeap))), nullRef()))"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "insertAfterAt-env",
+    "method": "insertAfterAt",
+    "recursive": true,
+    "cost": 56,
+    "level_needed": 41,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      }
+    },
+    "term": "if isZero(@arg0) then tripleHeap(insert(@valHeap, length(@valHeap), @arg1), insert(storeAtRef(@nextHeap, @thisRef, freshRefFromHeap(@nodeHeap)), length(storeAtRef(@nextHeap, @thisRef, freshRefFromHeap(@nodeHeap))), nextOf(@thisRef, @nodeHeap, @nextHeap)), insert(storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), freshRefFromHeap(@nodeHeap)), length(storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), freshRefFromHeap(@nodeHeap))), @thisRef)) else insertAfterAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0), @arg1)"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "popBack-env",
+    "method": "popBack",
+    "recursive": true,
+    "cost": 31,
+    "level_needed": 13,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      }
+    },
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef())) else popBack-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap)"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "popFront-returnRef",
+    "method": "popFront",
+    "recursive": false,
+    "cost": 4,
+    "level_needed": 4,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      }
+    },
+    "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "popFront-env",
+    "method": "popFront",
+    "recursive": false,
+    "cost": 13,
+    "level_needed": 13,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "removeAt-env",
+    "method": "removeAt",
+    "recursive": true,
+    "cost": 37,
+    "level_needed": 22,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 87,
+        "total": 87,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 87,
+        "total": 87,
+        "failNames": []
+      }
+    },
+    "term": "if isZero(dec(@arg0)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)), storeAtRef(@prevHeap, nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), @thisRef)) else removeAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0))"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "concat-env",
+    "method": "concat",
+    "recursive": true,
+    "cost": 26,
+    "level_needed": 10,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 72,
+        "total": 72,
+        "failNames": []
+      }
+    },
+    "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, @arg0), storeAtRef(@prevHeap, @arg0, @thisRef)) else concat-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "swapAdjacentAt-env",
+    "method": "swapAdjacentAt",
+    "recursive": true,
+    "cost": 91,
+    "level_needed": 76,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 69,
+        "total": 69,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 69,
+        "total": 69,
+        "failNames": []
+      }
+    },
+    "term": "if isZero(dec(@arg0)) then tripleHeap(@valHeap, storeAtRef(storeAtRef(storeAtRef(@nextHeap, @thisRef, nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)), nextOf(@thisRef, @nodeHeap, @nextHeap), nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)), nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), nextOf(@thisRef, @nodeHeap, @nextHeap)), storeAtRef(storeAtRef(storeAtRef(@prevHeap, nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), @thisRef), nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), nextOf(@thisRef, @nodeHeap, @nextHeap)), nextOf(@thisRef, @nodeHeap, @nextHeap), nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap))) else swapAdjacentAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0))"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "splitAfterAt-returnRef",
+    "method": "splitAfterAt",
+    "recursive": true,
+    "cost": 18,
+    "level_needed": 11,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      }
+    },
+    "term": "if isZero(@arg0) then nextOf(@thisRef, @nodeHeap, @nextHeap) else splitAfterAt-returnRef(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0))"
+  },
+  {
+    "compSet": "strict-no-nth",
+    "task": "splitAfterAt-env",
+    "method": "splitAfterAt",
+    "recursive": true,
+    "cost": 27,
+    "level_needed": 13,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      }
+    },
+    "term": "if isZero(@arg0) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef())) else splitAfterAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0))"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "setAt-env",
+    "method": "setAt",
+    "recursive": false,
+    "cost": 11,
+    "level_needed": 11,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(storeAtRef(@valHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), @arg1), @nextHeap, @prevHeap)"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "append-env",
+    "method": "append",
+    "recursive": true,
+    "cost": 40,
+    "level_needed": 24,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      }
+    },
+    "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(insert(@valHeap, length(@valHeap), @arg0), insert(storeAtRef(@nextHeap, @thisRef, freshRefFromHeap(@nodeHeap)), length(storeAtRef(@nextHeap, @thisRef, freshRefFromHeap(@nodeHeap))), nullRef()), insert(@prevHeap, length(@prevHeap), @thisRef)) else append-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "prepend-returnRef",
+    "method": "prepend",
+    "recursive": false,
+    "cost": 2,
+    "level_needed": 2,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      }
+    },
+    "term": "freshRefFromHeap(@nodeHeap)"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "prepend-env",
+    "method": "prepend",
+    "recursive": false,
+    "cost": 24,
+    "level_needed": 24,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 24,
+        "total": 24,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(insert(@valHeap, length(@valHeap), @arg0), insert(@nextHeap, length(@nextHeap), @thisRef), insert(storeAtRef(@prevHeap, @thisRef, freshRefFromHeap(@nodeHeap)), length(storeAtRef(@prevHeap, @thisRef, freshRefFromHeap(@nodeHeap))), nullRef()))"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "insertAfterAt-env",
+    "method": "insertAfterAt",
+    "recursive": false,
+    "cost": 59,
+    "level_needed": 59,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(insert(@valHeap, length(@valHeap), @arg1), insert(storeAtRef(@nextHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), freshRefFromHeap(@nodeHeap)), length(storeAtRef(@nextHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), freshRefFromHeap(@nodeHeap))), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))), insert(storeAtRef(@prevHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0)), freshRefFromHeap(@nodeHeap)), length(storeAtRef(@prevHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0)), freshRefFromHeap(@nodeHeap))), nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0)))"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "popBack-env",
+    "method": "popBack",
+    "recursive": true,
+    "cost": 31,
+    "level_needed": 13,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      }
+    },
+    "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef())) else popBack-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap)"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "popFront-returnRef",
+    "method": "popFront",
+    "recursive": false,
+    "cost": 4,
+    "level_needed": 4,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      }
+    },
+    "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "popFront-env",
+    "method": "popFront",
+    "recursive": false,
+    "cost": 13,
+    "level_needed": 13,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "removeAt-env",
+    "method": "removeAt",
+    "recursive": false,
+    "cost": 30,
+    "level_needed": 30,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 87,
+        "total": 87,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 87,
+        "total": 87,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@arg0)), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))), storeAtRef(@prevHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0)), nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@arg0))))"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "concat-env",
+    "method": "concat",
+    "recursive": true,
+    "cost": 26,
+    "level_needed": 10,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 72,
+        "total": 72,
+        "failNames": []
+      }
+    },
+    "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, @arg0), storeAtRef(@prevHeap, @arg0, @thisRef)) else concat-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "swapAdjacentAt-env",
+    "method": "swapAdjacentAt",
+    "recursive": false,
+    "cost": 80,
+    "level_needed": 80,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 69,
+        "total": 69,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 69,
+        "total": 69,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(@valHeap, storeAtRef(storeAtRef(storeAtRef(@nextHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@arg0)), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))), nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(@arg0)))), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0)), nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0)), storeAtRef(storeAtRef(storeAtRef(@prevHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0)), nthNextRef(@thisRef, @nodeHeap, @nextHeap, dec(@arg0))), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(inc(@arg0))), nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0)), nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))))"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "splitAfterAt-returnRef",
+    "method": "splitAfterAt",
+    "recursive": false,
+    "cost": 6,
+    "level_needed": 6,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      }
+    },
+    "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))"
+  },
+  {
+    "compSet": "with-nth",
+    "task": "splitAfterAt-env",
+    "method": "splitAfterAt",
+    "recursive": false,
+    "cost": 19,
+    "level_needed": 19,
+    "well_typed": true,
+    "typeErrors": [],
+    "train_match": true,
+    "train_results": [
+      true,
+      true,
+      true
+    ],
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      },
+      "roots-first": {
+        "agree": 108,
+        "total": 108,
+        "failNames": []
+      }
+    },
+    "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), nullRef()), storeAtRef(@prevHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0)), nullRef()))"
+  }
+]

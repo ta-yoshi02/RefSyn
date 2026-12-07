@@ -1,0 +1,585 @@
+[
+  {
+    "method": "bt_rotateLeft",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "rotateLeft",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 3
+  },
+  {
+    "method": "bt_rotateRight",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "rotateRight",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 3
+  },
+  {
+    "method": "bt_rotateLeftRight",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "rotateLeftRight",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "bt_rotateRightLeft",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "rotateRightLeft",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "bt_rotateLeftAtLeftChild",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "rotateLeftAtLeftChild",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 3
+  },
+  {
+    "method": "bt_rotateLeftAtLeftmostParent",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "rotateLeftAtLeftmostParent",
+    "params": [],
+    "query_class": "tree_grandparent_rotate",
+    "expected_kind": "hard",
+    "op_count": 3
+  },
+  {
+    "method": "pt_rotateLeft",
+    "family": "1_btree_struct",
+    "class_name": "PTNode",
+    "method_name": "rotateLeft",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 6
+  },
+  {
+    "method": "pt_insertLeftmost",
+    "family": "1_btree_struct",
+    "class_name": "PTNode",
+    "method_name": "insertLeftmost",
+    "params": [
+      "v"
+    ],
+    "query_class": "tree_leftmost",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "bt_swapChildren",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "swapChildren",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 2
+  },
+  {
+    "method": "bt_swapChildrenAtLeftmost",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "swapChildrenAtLeftmost",
+    "params": [],
+    "query_class": "tree_leftmost",
+    "expected_kind": "pass",
+    "op_count": 2
+  },
+  {
+    "method": "bt_detachLeftmost",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "detachLeftmost",
+    "params": [],
+    "query_class": "tree_leftmost_parent",
+    "expected_kind": "pass",
+    "op_count": 1
+  },
+  {
+    "method": "bt_detachRightmost",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "detachRightmost",
+    "params": [],
+    "query_class": "tree_rightmost_parent",
+    "expected_kind": "pass",
+    "op_count": 1
+  },
+  {
+    "method": "bt_promoteLeftChild",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "promoteLeftChild",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 4
+  },
+  {
+    "method": "bt_graftLeftmost",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "graftLeftmost",
+    "params": [
+      "sub"
+    ],
+    "query_class": "tree_leftmost",
+    "expected_kind": "pass",
+    "op_count": 1
+  },
+  {
+    "method": "bt_graftRightmost",
+    "family": "1_btree_struct",
+    "class_name": "TNode",
+    "method_name": "graftRightmost",
+    "params": [
+      "sub"
+    ],
+    "query_class": "tree_rightmost",
+    "expected_kind": "pass",
+    "op_count": 1
+  },
+  {
+    "method": "sll_swapFirstTwo",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "swapFirstTwo",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "pass",
+    "op_count": 3
+  },
+  {
+    "method": "dll_swapFirstTwo",
+    "family": "2_swap_move_split",
+    "class_name": "DLNode",
+    "method_name": "swapFirstTwo",
+    "params": [],
+    "query_class": "fixed_const",
+    "expected_kind": "precond_or_pass",
+    "op_count": 6
+  },
+  {
+    "method": "sll_swapAdjacentAfterAt",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "swapAdjacentAfterAt",
+    "params": [
+      "i"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 3
+  },
+  {
+    "method": "dll_swapAdjacentAt",
+    "family": "2_swap_move_split",
+    "class_name": "DLNode",
+    "method_name": "swapAdjacentAt",
+    "params": [
+      "i"
+    ],
+    "query_class": "index_prev",
+    "expected_kind": "pass",
+    "op_count": 6
+  },
+  {
+    "method": "sll_swapAdjacentAt",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "swapAdjacentAt",
+    "params": [
+      "i"
+    ],
+    "query_class": "boundary_reject",
+    "expected_kind": "core_reject",
+    "op_count": 3
+  },
+  {
+    "method": "sll_swapValAt_ne",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "swapValAt",
+    "params": [
+      "i",
+      "j"
+    ],
+    "query_class": "two_index+read",
+    "expected_kind": "pass",
+    "op_count": 2
+  },
+  {
+    "method": "sll_swapValAt_eqMix",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "swapValAt",
+    "params": [
+      "i",
+      "j"
+    ],
+    "query_class": "boundary_reject",
+    "expected_kind": "core_reject",
+    "op_count": 2
+  },
+  {
+    "method": "dll_swapValAt",
+    "family": "2_swap_move_split",
+    "class_name": "DLNode",
+    "method_name": "swapValAt",
+    "params": [
+      "i",
+      "j"
+    ],
+    "query_class": "two_index+read",
+    "expected_kind": "pass",
+    "op_count": 2
+  },
+  {
+    "method": "sll_swapNodes",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "swapNodes",
+    "params": [
+      "i",
+      "j"
+    ],
+    "query_class": "boundary_reject",
+    "expected_kind": "core_reject",
+    "op_count": 3
+  },
+  {
+    "method": "sll_swapNodes_nonAdj",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "swapNodes",
+    "params": [
+      "i",
+      "j"
+    ],
+    "query_class": "two_index_swap",
+    "expected_kind": "hard",
+    "op_count": 4
+  },
+  {
+    "method": "dll_moveNodeToFront",
+    "family": "2_swap_move_split",
+    "class_name": "DLNode",
+    "method_name": "moveNodeToFront",
+    "params": [
+      "i"
+    ],
+    "query_class": "index_prev",
+    "expected_kind": "pass",
+    "op_count": 6
+  },
+  {
+    "method": "dll_moveNodeToTail",
+    "family": "2_swap_move_split",
+    "class_name": "DLNode",
+    "method_name": "moveNodeToTail",
+    "params": [
+      "i"
+    ],
+    "query_class": "index+tail",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "sll_splitAfterAt",
+    "family": "2_swap_move_split",
+    "class_name": "Node",
+    "method_name": "splitAfterAt",
+    "params": [
+      "i"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 2
+  },
+  {
+    "method": "dll_splitAfterAt",
+    "family": "2_swap_move_split",
+    "class_name": "DLNode",
+    "method_name": "splitAfterAt",
+    "params": [
+      "i"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 3
+  },
+  {
+    "method": "sll_insertAfterAt_withTail",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "Node",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "boundary_reject",
+    "expected_kind": "core_reject",
+    "op_count": 5
+  },
+  {
+    "method": "dll_insertAfterAt_withTail",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "DLNode",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "boundary_reject",
+    "expected_kind": "core_reject",
+    "op_count": 7
+  },
+  {
+    "method": "sll_insertAfterAt_tailEdge",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "Node",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "dll_insertAfterAt_tailEdge",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "DLNode",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "index",
+    "expected_kind": "precond",
+    "op_count": 7
+  },
+  {
+    "method": "dll_removeAt_withBoundary",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "DLNode",
+    "method_name": "removeAt",
+    "params": [
+      "i"
+    ],
+    "query_class": "boundary_reject",
+    "expected_kind": "core_reject",
+    "op_count": 2
+  },
+  {
+    "method": "sll_insertAfterAt_targetFirst",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "Node",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "index_1rec",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "sll_insertAfterAt_createdFirst",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "Node",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "index_2rec",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "cdll_insertAfterAt",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "CDLNode",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 7
+  },
+  {
+    "method": "cdll_insertBeforeAt",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "CDLNode",
+    "method_name": "insertBeforeAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 7
+  },
+  {
+    "method": "cdll_removeAt",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "CDLNode",
+    "method_name": "removeAt",
+    "params": [
+      "i"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 2
+  },
+  {
+    "method": "cdll_moveNodeToFront",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "CDLNode",
+    "method_name": "moveNodeToFront",
+    "params": [
+      "i"
+    ],
+    "query_class": "index_prev",
+    "expected_kind": "pass",
+    "op_count": 7
+  },
+  {
+    "method": "csll_insertAfterAt",
+    "family": "3_asymmetry_circular_order",
+    "class_name": "CNode",
+    "method_name": "insertAfterAt",
+    "params": [
+      "i",
+      "v"
+    ],
+    "query_class": "index",
+    "expected_kind": "pass",
+    "op_count": 5
+  },
+  {
+    "method": "sll_concat",
+    "family": "4_two_object_arg",
+    "class_name": "Node",
+    "method_name": "concat",
+    "params": [
+      "other"
+    ],
+    "query_class": "tail",
+    "expected_kind": "pass",
+    "op_count": 1
+  },
+  {
+    "method": "dll_concat",
+    "family": "4_two_object_arg",
+    "class_name": "DLNode",
+    "method_name": "concat",
+    "params": [
+      "other"
+    ],
+    "query_class": "tail",
+    "expected_kind": "pass",
+    "op_count": 2
+  },
+  {
+    "method": "sll_spliceAfterAt_ge2",
+    "family": "4_two_object_arg",
+    "class_name": "Node",
+    "method_name": "spliceAfterAt",
+    "params": [
+      "i",
+      "other"
+    ],
+    "query_class": "index+other_tail",
+    "expected_kind": "measure_limit",
+    "op_count": 2
+  },
+  {
+    "method": "dll_spliceAfterAt_ge2",
+    "family": "4_two_object_arg",
+    "class_name": "DLNode",
+    "method_name": "spliceAfterAt",
+    "params": [
+      "i",
+      "other"
+    ],
+    "query_class": "index+other_tail",
+    "expected_kind": "measure_limit",
+    "op_count": 4
+  },
+  {
+    "method": "bst_insertLeaf",
+    "family": "5_fundamental_limits",
+    "class_name": "TNode",
+    "method_name": "insertLeaf",
+    "params": [
+      "v"
+    ],
+    "query_class": "write_branch_reject",
+    "expected_kind": "core_reject",
+    "op_count": 4
+  },
+  {
+    "method": "bst_setByKey",
+    "family": "5_fundamental_limits",
+    "class_name": "TNode",
+    "method_name": "setByKey",
+    "params": [
+      "k",
+      "v"
+    ],
+    "query_class": "bst_2way_rec",
+    "expected_kind": "hard",
+    "op_count": 2
+  },
+  {
+    "method": "sll_moveHeadToTail_withLen2",
+    "family": "5_fundamental_limits",
+    "class_name": "Node",
+    "method_name": "moveHeadToTail",
+    "params": [],
+    "query_class": "alias_reject",
+    "expected_kind": "core_reject",
+    "op_count": 3
+  },
+  {
+    "method": "sll_moveHeadToTail_ge3",
+    "family": "5_fundamental_limits",
+    "class_name": "Node",
+    "method_name": "moveHeadToTail",
+    "params": [],
+    "query_class": "tail",
+    "expected_kind": "precond",
+    "op_count": 3
+  },
+  {
+    "method": "sll_reverse",
+    "family": "5_fundamental_limits",
+    "class_name": "Node",
+    "method_name": "reverse",
+    "params": [],
+    "query_class": "varlen_reject",
+    "expected_kind": "core_reject",
+    "op_count": 3
+  }
+]

@@ -1,0 +1,634 @@
+[
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "setAt",
+    "heldout": {
+      "default": {
+        "agree": 57,
+        "total": 132,
+        "failures": [
+          "head, length 2, args [1,-104]: Cannot read properties of null (reading 'next')",
+          "interior, length 2, args [1,-106]: Cannot read properties of null (reading 'next')",
+          "shared, length 2, args [1,-108]: Cannot read properties of null (reading 'next')",
+          "head, length 3, args [1,-110]: Cannot set properties of null (setting 'val')",
+          "interior, length 3, args [1,-113]: Cannot set properties of null (setting 'val')"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "prepend",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "insertAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 54,
+        "total": 108,
+        "failures": [
+          "head, length 6, args [3,221]: got head=[-40,5,33,221,60,-13,19]",
+          "head, length 6, args [4,222]: got head=[8,-2,5,222,0,0,-40]",
+          "interior, length 6, args [3,226]: got head=[0,-40,5,226,33,60,-13]",
+          "interior, length 6, args [4,227]: got head=[71,8,-2,227,5,0,0]",
+          "shared, length 6, args [3,231]: got head=[0,0,-40,231,5,33,60]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "popFront",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "removeAt",
+    "heldout": {
+      "default": {
+        "agree": 48,
+        "total": 87,
+        "failures": [
+          "head, length 6, args [4]: got head=[5,0,0,5,33]",
+          "interior, length 6, args [4]: got head=[5,33,60,19,71]",
+          "shared, length 6, args [4]: got head=[19,71,8,5,0]",
+          "head, length 7, args [4]: got head=[5,0,0,5,33,60]",
+          "head, length 7, args [5]: got head=[-13,19,71,-2,5,0]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "concat",
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "swapAdjacentAt",
+    "heldout": {
+      "default": {
+        "agree": 39,
+        "total": 69,
+        "failures": [
+          "head, length 7, args [4]: got head=[71,8,-2,0,5,0,-40]",
+          "interior, length 7, args [4]: got head=[0,0,-40,33,5,60,-13]",
+          "shared, length 7, args [4]: got head=[33,60,-13,71,19,8,-2]",
+          "head, length 9, args [4]: got head=[71,8,-2,0,5,0,-40,5,33]",
+          "head, length 9, args [5]: got head=[5,33,60,19,-13,71,8,-2,5]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "splitAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 54,
+        "total": 108,
+        "failures": [
+          "head, length 6, args [3]: got head=[-40,5,33]",
+          "head, length 6, args [4]: got head=[8,-2,5]",
+          "interior, length 6, args [3]: got head=[0,-40,5]",
+          "interior, length 6, args [4]: got head=[71,8,-2]",
+          "shared, length 6, args [3]: got head=[0,0,-40]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "setAt",
+    "heldout": {
+      "default": {
+        "agree": 57,
+        "total": 132,
+        "failures": [
+          "head, length 2, args [1,-104]: Cannot read properties of null (reading 'next')",
+          "interior, length 2, args [1,-106]: Cannot read properties of null (reading 'next')",
+          "shared, length 2, args [1,-108]: Cannot read properties of null (reading 'next')",
+          "head, length 3, args [1,-110]: Cannot set properties of null (setting 'val')",
+          "interior, length 3, args [1,-113]: Cannot set properties of null (setting 'val')"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "prepend",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "insertAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 54,
+        "total": 108,
+        "failures": [
+          "head, length 6, args [3,221]: got head=[-40,5,33,221,60,-13,19]",
+          "head, length 6, args [4,222]: got head=[8,-2,5,222,0,0,-40]",
+          "interior, length 6, args [3,226]: got head=[0,-40,5,226,33,60,-13]",
+          "interior, length 6, args [4,227]: got head=[71,8,-2,227,5,0,0]",
+          "shared, length 6, args [3,231]: got head=[0,0,-40,231,5,33,60]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "popFront",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "removeAt",
+    "heldout": {
+      "default": {
+        "agree": 48,
+        "total": 87,
+        "failures": [
+          "head, length 6, args [4]: got head=[5,0,0,5,33]",
+          "interior, length 6, args [4]: got head=[5,33,60,19,71]",
+          "shared, length 6, args [4]: got head=[19,71,8,5,0]",
+          "head, length 7, args [4]: got head=[5,0,0,5,33,60]",
+          "head, length 7, args [5]: got head=[-13,19,71,-2,5,0]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "swapAdjacentAt",
+    "heldout": {
+      "default": {
+        "agree": 39,
+        "total": 69,
+        "failures": [
+          "head, length 7, args [4]: got head=[71,8,-2,0,5,0,-40]",
+          "interior, length 7, args [4]: got head=[0,0,-40,33,5,60,-13]",
+          "shared, length 7, args [4]: got head=[33,60,-13,71,19,8,-2]",
+          "head, length 9, args [4]: got head=[71,8,-2,0,5,0,-40,5,33]",
+          "head, length 9, args [5]: got head=[5,33,60,19,-13,71,8,-2,5]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "splitAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 54,
+        "total": 108,
+        "failures": [
+          "head, length 6, args [3]: got head=[-40,5,33]",
+          "head, length 6, args [4]: got head=[8,-2,5]",
+          "interior, length 6, args [3]: got head=[0,-40,5]",
+          "interior, length 6, args [4]: got head=[71,8,-2]",
+          "shared, length 6, args [3]: got head=[0,0,-40]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "concat",
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "setAt",
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "prepend",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "insertAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "popFront",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "removeAt",
+    "heldout": {
+      "default": {
+        "agree": 87,
+        "total": 87,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "swapAdjacentAt",
+    "heldout": {
+      "default": {
+        "agree": 69,
+        "total": 69,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "splitAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "setAt",
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "prepend",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "insertAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "popFront",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "removeAt",
+    "heldout": {
+      "default": {
+        "agree": 87,
+        "total": 87,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "concat",
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "splitAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "swapAdjacentAt",
+    "heldout": {
+      "default": {
+        "agree": 69,
+        "total": 69,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "concat",
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "append",
+    "heldout": {
+      "default": {
+        "agree": 9,
+        "total": 24,
+        "failures": [
+          "head, length 4, args [309]: got head=[-40,5,33,309]",
+          "interior, length 4, args [0]: got head=[8,-2,5,0]",
+          "shared, length 4, args [311]: got head=[33,60,-13,311]",
+          "head, length 6, args [312]: got head=[5,0,0,312]",
+          "interior, length 6, args [313]: got head=[-13,19,71,313]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "popBack",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "append",
+    "heldout": {
+      "default": {
+        "agree": 9,
+        "total": 24,
+        "failures": [
+          "head, length 4, args [309]: got head=[-40,5,33,309]",
+          "interior, length 4, args [0]: got head=[8,-2,5,0]",
+          "shared, length 4, args [311]: got head=[33,60,-13,311]",
+          "head, length 6, args [312]: got head=[5,0,0,312]",
+          "interior, length 6, args [313]: got head=[-13,19,71,313]"
+        ]
+      }
+    }
+  },
+  {
+    "side": "MOLD-std",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "popBack",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "append",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "popBack",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "append",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "popBack",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  }
+]

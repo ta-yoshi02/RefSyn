@@ -1,0 +1,8840 @@
+[
+ {
+  "name": "setAt-env",
+  "method": "setAt",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0",
+    "arg1"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     0,
+     46
+    ],
+    {
+     "pair": [
+      [
+       46,
+       27,
+       53,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      46,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     2,
+     60
+    ],
+    {
+     "pair": [
+      [
+       46,
+       27,
+       60,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      46,
+      27,
+      60,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     3,
+     18
+    ],
+    {
+     "pair": [
+      [
+       46,
+       27,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "append-env",
+  "method": "append",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39
+     ],
+     [
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      }
+     ],
+     27
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      }
+     ],
+     53
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      }
+     ],
+     89
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "prepend-returnRef",
+  "method": "prepend",
+  "problemKind": "returnRef",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int"
+   ],
+   "returnType": "Ref[Object[DLNode]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      }
+     ],
+     53
+    ],
+    {
+     "ref": 2
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      }
+     ],
+     [
+      53,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      }
+     ],
+     89
+    ],
+    {
+     "ref": 3
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      89,
+      53,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     46
+    ],
+    {
+     "ref": 4
+    }
+   ]
+  ]
+ },
+ {
+  "name": "prepend-env",
+  "method": "prepend",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      }
+     ],
+     53
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         }
+        ],
+        [
+         {
+          "ref": 2
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      }
+     ],
+     [
+      53,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      }
+     ],
+     89
+    ],
+    {
+     "pair": [
+      [
+       53,
+       39,
+       27,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         }
+        ],
+        [
+         {
+          "ref": 3
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      89,
+      53,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     46
+    ],
+    {
+     "pair": [
+      [
+       89,
+       53,
+       39,
+       27,
+       46
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         }
+        ],
+        [
+         {
+          "ref": 4
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "insertAfterAt-env",
+  "method": "insertAfterAt",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0",
+    "arg1"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      }
+     ],
+     0,
+     89
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 3
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 0
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      89,
+      27,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     2,
+     46
+    ],
+    {
+     "pair": [
+      [
+       39,
+       89,
+       27,
+       53,
+       46
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 3
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      89,
+      27,
+      46,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      }
+     ],
+     1,
+     71
+    ],
+    {
+     "pair": [
+      [
+       39,
+       89,
+       27,
+       46,
+       53,
+       71
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "popBack-env",
+  "method": "popBack",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "popFront-returnRef",
+  "method": "popFront",
+  "problemKind": "returnRef",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]"
+   ],
+   "returnType": "Ref[Object[DLNode]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ]
+    ],
+    {
+     "ref": 1
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      27,
+      53,
+      89,
+      39
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "ref": 1
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      53,
+      89,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "ref": 1
+    }
+   ]
+  ]
+ },
+ {
+  "name": "popFront-env",
+  "method": "popFront",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      27,
+      53,
+      89,
+      39
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       27,
+       53,
+       89,
+       39
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      53,
+      89,
+      39,
+      27
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ]
+    ],
+    {
+     "pair": [
+      [
+       53,
+       89,
+       39,
+       27
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "removeAt-env",
+  "method": "removeAt",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     2
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      89,
+      46,
+      60,
+      18,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 1
+      }
+     ],
+     3
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       89,
+       46,
+       60,
+       18,
+       53
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      89,
+      60,
+      18,
+      53,
+      46
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      }
+     ],
+     1
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       89,
+       60,
+       18,
+       53,
+       46
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 2
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "concat-env",
+  "method": "concat",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Ref[Object[DLNode]]"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      }
+     ],
+     {
+      "ref": 1
+     }
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      }
+     ],
+     {
+      "ref": 4
+     }
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": -1
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      }
+     ],
+     {
+      "ref": 6
+     }
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "swapAdjacentAt-env",
+  "method": "swapAdjacentAt",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     1
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      53,
+      27,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     3
+    ],
+    {
+     "pair": [
+      [
+       39,
+       53,
+       27,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      53,
+      27,
+      46,
+      89,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     2
+    ],
+    {
+     "pair": [
+      [
+       39,
+       53,
+       27,
+       46,
+       89,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "splitAfterAt-returnRef",
+  "method": "splitAfterAt",
+  "problemKind": "returnRef",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int"
+   ],
+   "returnType": "Ref[Object[DLNode]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     2
+    ],
+    {
+     "ref": 3
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      89,
+      46,
+      60,
+      18,
+      39,
+      27,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     1
+    ],
+    {
+     "ref": 2
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      }
+     ],
+     0
+    ],
+    {
+     "ref": 1
+    }
+   ]
+  ]
+ },
+ {
+  "name": "splitAfterAt-env",
+  "method": "splitAfterAt",
+  "problemKind": "env",
+  "category": "classes",
+  "classes": [
+   {
+    "name": "DLNode",
+    "fields": {
+     "val": "Ref[Int]",
+     "next": "Ref[Object[DLNode]]",
+     "prev": "Ref[Object[DLNode]]"
+    }
+   }
+  ],
+  "signature": {
+   "inputNames": [
+    "thisRef",
+    "nodeHeap",
+    "valHeap",
+    "nextHeap",
+    "prevHeap",
+    "arg0"
+   ],
+   "inputTypes": [
+    "Ref[Object[DLNode]]",
+    "List[Object[DLNode]]",
+    "List[Int]",
+    "List[Ref[Object[DLNode]]]",
+    "List[Ref[Object[DLNode]]]",
+    "Int"
+   ],
+   "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]"
+  },
+  "autoClassFieldComponents": true,
+  "exposeClassComponents": false,
+  "strictFieldAccess": true,
+  "components": [
+   {
+    "name": "isNull",
+    "kind": "libraryRef",
+    "ref": "isNull"
+   },
+   {
+    "name": "equal",
+    "kind": "libraryRef",
+    "ref": "equal"
+   },
+   {
+    "name": "and",
+    "kind": "libraryRef",
+    "ref": "and"
+   },
+   {
+    "name": "or",
+    "kind": "libraryRef",
+    "ref": "or"
+   },
+   {
+    "name": "not",
+    "kind": "libraryRef",
+    "ref": "not"
+   },
+   {
+    "name": "isZero",
+    "kind": "libraryRef",
+    "ref": "isZero"
+   },
+   {
+    "name": "isNonNeg",
+    "kind": "libraryRef",
+    "ref": "isNonNeg"
+   },
+   {
+    "name": "zero",
+    "kind": "libraryRef",
+    "ref": "zero"
+   },
+   {
+    "name": "inc",
+    "kind": "libraryRef",
+    "ref": "inc"
+   },
+   {
+    "name": "dec",
+    "kind": "libraryRef",
+    "ref": "dec"
+   },
+   {
+    "name": "head",
+    "kind": "libraryRef",
+    "ref": "head"
+   },
+   {
+    "name": "tail",
+    "kind": "libraryRef",
+    "ref": "tail"
+   },
+   {
+    "name": "cons",
+    "kind": "libraryRef",
+    "ref": "cons"
+   },
+   {
+    "name": "nil",
+    "kind": "libraryRef",
+    "ref": "nil"
+   },
+   {
+    "name": "concat",
+    "kind": "libraryRef",
+    "ref": "concat"
+   },
+   {
+    "name": "insert",
+    "kind": "libraryRef",
+    "ref": "insert"
+   },
+   {
+    "name": "length",
+    "kind": "libraryRef",
+    "ref": "length"
+   },
+   {
+    "name": "nthNextRef",
+    "kind": "js",
+    "inputTypes": [
+     "Ref[Object[DLNode]]",
+     "List[Object[DLNode]]",
+     "List[Ref[Object[DLNode]]]",
+     "Int"
+    ],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [
+     "s",
+     "nodes",
+     "h",
+     "k"
+    ],
+    "bodyJs": "const nx = (h, i) => (i >= 0 && i < h.length && h[i] && typeof h[i].ref === 'number' ? h[i].ref : null); if (k < 0) return 'error'; let c = s.ref; if (c === -1) return { ref: -1 }; if (c >= nodes.length) return 'error'; for (let r = k; r > 0; r -= 1) { if (c === -1) return { ref: -1 }; const n = nx(h, c); if (n === null) return 'error'; c = n; } return { ref: c };"
+   },
+   {
+    "name": "nullRef",
+    "kind": "js",
+    "inputTypes": [],
+    "returnType": "Ref[Object[DLNode]]",
+    "args": [],
+    "bodyJs": "return { ref: -1 };"
+   },
+   {
+    "name": "tripleHeap",
+    "kind": "js",
+    "inputTypes": [
+     "List[Int]",
+     "List[Ref[Object[DLNode]]]",
+     "List[Ref[Object[DLNode]]]"
+    ],
+    "returnType": "Pair[List[Int],Pair[List[Ref[Object[DLNode]]],List[Ref[Object[DLNode]]]]]",
+    "args": [
+     "vals",
+     "nexts",
+     "prevs"
+    ],
+    "bodyJs": "return { pair: [vals, { pair: [nexts, prevs] }] };"
+   },
+   {
+    "name": "storeAtRef",
+    "kind": "libraryRef",
+    "ref": "storeAtRef"
+   },
+   {
+    "name": "freshRefFromHeap",
+    "kind": "libraryRef",
+    "ref": "freshRefFromHeap"
+   }
+  ],
+  "examples": [
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     2
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": 3
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 2
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": 5
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": 4
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      89,
+      46,
+      60,
+      18,
+      39,
+      27,
+      53
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": 5
+      }
+     ],
+     1
+    ],
+    {
+     "pair": [
+      [
+       89,
+       46,
+       60,
+       18,
+       39,
+       27,
+       53
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 5
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 0
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    [
+     {
+      "ref": 0
+     },
+     [
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 0
+         },
+         "next": {
+          "ref": 1
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 1
+         },
+         "next": {
+          "ref": 2
+         },
+         "prev": {
+          "ref": 0
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 2
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 3
+         },
+         "next": {
+          "ref": 4
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 4
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 3
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 5
+         },
+         "next": {
+          "ref": 6
+         },
+         "prev": {
+          "ref": -1
+         }
+        }
+       }
+      },
+      {
+       "object": {
+        "className": "DLNode",
+        "fields": {
+         "val": {
+          "ref": 6
+         },
+         "next": {
+          "ref": -1
+         },
+         "prev": {
+          "ref": 5
+         }
+        }
+       }
+      }
+     ],
+     [
+      39,
+      27,
+      53,
+      89,
+      46,
+      60,
+      18
+     ],
+     [
+      {
+       "ref": 1
+      },
+      {
+       "ref": 2
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 4
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 6
+      },
+      {
+       "ref": -1
+      }
+     ],
+     [
+      {
+       "ref": -1
+      },
+      {
+       "ref": 0
+      },
+      {
+       "ref": 1
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 3
+      },
+      {
+       "ref": -1
+      },
+      {
+       "ref": 5
+      }
+     ],
+     0
+    ],
+    {
+     "pair": [
+      [
+       39,
+       27,
+       53,
+       89,
+       46,
+       60,
+       18
+      ],
+      {
+       "pair": [
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": 2
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 4
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 6
+         },
+         {
+          "ref": -1
+         }
+        ],
+        [
+         {
+          "ref": -1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 1
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 3
+         },
+         {
+          "ref": -1
+         },
+         {
+          "ref": 5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ }
+]

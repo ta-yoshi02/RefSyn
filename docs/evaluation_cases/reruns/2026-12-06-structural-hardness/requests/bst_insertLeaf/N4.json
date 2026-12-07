@@ -1,0 +1,378 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "insertLeaf",
+      "methodParamNames": [
+        "v"
+      ],
+      "arguments": [
+        50
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "TNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "Lv",
+          "label": "50",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "Lv"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t1",
+          "label": "left",
+          "to": "X"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "insertLeaf",
+      "methodParamNames": [
+        "v"
+      ],
+      "arguments": [
+        350
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "TNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "Lv",
+          "label": "350",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "Lv"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t2",
+          "label": "right",
+          "to": "X"
+        }
+      ]
+    },
+    {
+      "callLabel": "c2",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "insertLeaf",
+      "methodParamNames": [
+        "v"
+      ],
+      "arguments": [
+        250
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "TNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "Lv",
+          "label": "250",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "Lv"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t1",
+          "label": "right",
+          "to": "X"
+        }
+      ]
+    },
+    {
+      "callLabel": "c3",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "insertLeaf",
+      "methodParamNames": [
+        "v"
+      ],
+      "arguments": [
+        150
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "TNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "Lv",
+          "label": "150",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "Lv"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t1",
+          "label": "left",
+          "to": "X"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "TNode",
+        "source": "class TNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "left": null,
+          "right": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 200,
+              "left": {
+                "ref": "t1"
+              },
+              "right": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 100,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 300,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 200,
+          "t1-val": 100,
+          "t2-val": 300
+        },
+        "arguments": [
+          50
+        ]
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 200,
+              "left": {
+                "ref": "t1"
+              },
+              "right": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 100,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 300,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 200,
+          "t1-val": 100,
+          "t2-val": 300
+        },
+        "arguments": [
+          350
+        ]
+      },
+      {
+        "callLabel": "c2",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 400,
+              "left": {
+                "ref": "t1"
+              },
+              "right": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 200,
+              "left": {
+                "ref": "t3"
+              },
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 600,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t3",
+            "className": "TNode",
+            "fields": {
+              "val": 100,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 400,
+          "t1-val": 200,
+          "t2-val": 600,
+          "t3-val": 100
+        },
+        "arguments": [
+          250
+        ]
+      },
+      {
+        "callLabel": "c3",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 500,
+              "left": {
+                "ref": "t1"
+              },
+              "right": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 250,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 750,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 500,
+          "t1-val": 250,
+          "t2-val": 750
+        },
+        "arguments": [
+          150
+        ]
+      }
+    ]
+  }
+}

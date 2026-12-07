@@ -1,0 +1,272 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "rotateRightLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t3"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t4"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "left",
+          "oldTo": "t3",
+          "newTo": "t0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "right",
+          "oldTo": "t4",
+          "newTo": "t1"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t2"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "rotateRightLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t3"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t4"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "left",
+          "oldTo": "t3",
+          "newTo": "t0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "right",
+          "oldTo": "t4",
+          "newTo": "t1"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t2"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "TNode",
+        "source": "class TNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "left": null,
+          "right": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 201,
+              "left": null,
+              "right": {
+                "ref": "t1"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 503,
+              "left": {
+                "ref": "t2"
+              },
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 353,
+              "left": {
+                "ref": "t3"
+              },
+              "right": {
+                "ref": "t4"
+              }
+            }
+          },
+          {
+            "id": "t3",
+            "className": "TNode",
+            "fields": {
+              "val": 281,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t4",
+            "className": "TNode",
+            "fields": {
+              "val": 419,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 201,
+          "t1-val": 503,
+          "t2-val": 353,
+          "t3-val": 281,
+          "t4-val": 419
+        },
+        "arguments": []
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 307,
+              "left": {
+                "ref": "t5"
+              },
+              "right": {
+                "ref": "t1"
+              }
+            }
+          },
+          {
+            "id": "t5",
+            "className": "TNode",
+            "fields": {
+              "val": 151,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 607,
+              "left": {
+                "ref": "t2"
+              },
+              "right": {
+                "ref": "t6"
+              }
+            }
+          },
+          {
+            "id": "t6",
+            "className": "TNode",
+            "fields": {
+              "val": 709,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 457,
+              "left": {
+                "ref": "t3"
+              },
+              "right": {
+                "ref": "t4"
+              }
+            }
+          },
+          {
+            "id": "t3",
+            "className": "TNode",
+            "fields": {
+              "val": 389,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t4",
+            "className": "TNode",
+            "fields": {
+              "val": 521,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 307,
+          "t5-val": 151,
+          "t1-val": 607,
+          "t6-val": 709,
+          "t2-val": 457,
+          "t3-val": 389,
+          "t4-val": 521
+        },
+        "arguments": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "setByKey",
+      "methodParamNames": [
+        "k",
+        "v"
+      ],
+      "arguments": [
+        150,
+        999
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "Lv",
+          "label": "999",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t4",
+          "label": "val",
+          "oldTo": "t4-val",
+          "newTo": "Lv"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TNode",
+      "methodName": "setByKey",
+      "methodParamNames": [
+        "k",
+        "v"
+      ],
+      "arguments": [
+        600,
+        888
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "Lv",
+          "label": "888",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t3",
+          "label": "val",
+          "oldTo": "t3-val",
+          "newTo": "Lv"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "TNode",
+        "source": "class TNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "left": null,
+          "right": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 200,
+              "left": {
+                "ref": "t1"
+              },
+              "right": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 100,
+              "left": {
+                "ref": "t3"
+              },
+              "right": {
+                "ref": "t4"
+              }
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 300,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t3",
+            "className": "TNode",
+            "fields": {
+              "val": 50,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t4",
+            "className": "TNode",
+            "fields": {
+              "val": 150,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 200,
+          "t1-val": 100,
+          "t2-val": 300,
+          "t3-val": 50,
+          "t4-val": 150
+        },
+        "arguments": [
+          150,
+          999
+        ]
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TNode",
+            "fields": {
+              "val": 500,
+              "left": {
+                "ref": "t1"
+              },
+              "right": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TNode",
+            "fields": {
+              "val": 250,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TNode",
+            "fields": {
+              "val": 750,
+              "left": {
+                "ref": "t3"
+              },
+              "right": {
+                "ref": "t4"
+              }
+            }
+          },
+          {
+            "id": "t3",
+            "className": "TNode",
+            "fields": {
+              "val": 600,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t4",
+            "className": "TNode",
+            "fields": {
+              "val": 900,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 500,
+          "t1-val": 250,
+          "t2-val": 750,
+          "t3-val": 600,
+          "t4-val": 900
+        },
+        "arguments": [
+          600,
+          888
+        ]
+      }
+    ]
+  }
+}

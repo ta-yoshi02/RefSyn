@@ -1,0 +1,360 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "n0",
+      "receiverClassName": "Node",
+      "methodName": "spliceAfterAt",
+      "methodParamNames": [
+        "i",
+        "other"
+      ],
+      "arguments": [
+        0,
+        {
+          "ref": "m0"
+        }
+      ],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "n0",
+          "label": "next",
+          "oldTo": "n1",
+          "newTo": "m0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "m1",
+          "label": "next",
+          "to": "n1"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "n0",
+      "receiverClassName": "Node",
+      "methodName": "spliceAfterAt",
+      "methodParamNames": [
+        "i",
+        "other"
+      ],
+      "arguments": [
+        0,
+        {
+          "ref": "m0"
+        }
+      ],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "n0",
+          "label": "next",
+          "oldTo": "n1",
+          "newTo": "m0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "m3",
+          "label": "next",
+          "to": "n1"
+        }
+      ]
+    },
+    {
+      "callLabel": "c2",
+      "contextSensitiveID": "main",
+      "receiverObject": "n0",
+      "receiverClassName": "Node",
+      "methodName": "spliceAfterAt",
+      "methodParamNames": [
+        "i",
+        "other"
+      ],
+      "arguments": [
+        2,
+        {
+          "ref": "m0"
+        }
+      ],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "n2",
+          "label": "next",
+          "oldTo": "n3",
+          "newTo": "m0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "m2",
+          "label": "next",
+          "to": "n3"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "Node",
+        "source": "class Node {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "next": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "n0",
+            "className": "Node",
+            "fields": {
+              "val": 107,
+              "next": {
+                "ref": "n1"
+              }
+            }
+          },
+          {
+            "id": "n1",
+            "className": "Node",
+            "fields": {
+              "val": 253,
+              "next": {
+                "ref": "n2"
+              }
+            }
+          },
+          {
+            "id": "n2",
+            "className": "Node",
+            "fields": {
+              "val": 419,
+              "next": null
+            }
+          },
+          {
+            "id": "m0",
+            "className": "Node",
+            "fields": {
+              "val": 811,
+              "next": {
+                "ref": "m1"
+              }
+            }
+          },
+          {
+            "id": "m1",
+            "className": "Node",
+            "fields": {
+              "val": 823,
+              "next": null
+            }
+          }
+        ],
+        "values": {
+          "n0-val": 107,
+          "n1-val": 253,
+          "n2-val": 419,
+          "m0-val": 811,
+          "m1-val": 823
+        },
+        "arguments": [
+          0,
+          {
+            "ref": "m0"
+          }
+        ]
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "n0",
+            "className": "Node",
+            "fields": {
+              "val": 191,
+              "next": {
+                "ref": "n1"
+              }
+            }
+          },
+          {
+            "id": "n1",
+            "className": "Node",
+            "fields": {
+              "val": 307,
+              "next": null
+            }
+          },
+          {
+            "id": "m0",
+            "className": "Node",
+            "fields": {
+              "val": 709,
+              "next": {
+                "ref": "m1"
+              }
+            }
+          },
+          {
+            "id": "m1",
+            "className": "Node",
+            "fields": {
+              "val": 719,
+              "next": {
+                "ref": "m2"
+              }
+            }
+          },
+          {
+            "id": "m2",
+            "className": "Node",
+            "fields": {
+              "val": 727,
+              "next": {
+                "ref": "m3"
+              }
+            }
+          },
+          {
+            "id": "m3",
+            "className": "Node",
+            "fields": {
+              "val": 733,
+              "next": null
+            }
+          }
+        ],
+        "values": {
+          "n0-val": 191,
+          "n1-val": 307,
+          "m0-val": 709,
+          "m1-val": 719,
+          "m2-val": 727,
+          "m3-val": 733
+        },
+        "arguments": [
+          0,
+          {
+            "ref": "m0"
+          }
+        ]
+      },
+      {
+        "callLabel": "c2",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "n0",
+            "className": "Node",
+            "fields": {
+              "val": 113,
+              "next": {
+                "ref": "n1"
+              }
+            }
+          },
+          {
+            "id": "n1",
+            "className": "Node",
+            "fields": {
+              "val": 227,
+              "next": {
+                "ref": "n2"
+              }
+            }
+          },
+          {
+            "id": "n2",
+            "className": "Node",
+            "fields": {
+              "val": 353,
+              "next": {
+                "ref": "n3"
+              }
+            }
+          },
+          {
+            "id": "n3",
+            "className": "Node",
+            "fields": {
+              "val": 467,
+              "next": {
+                "ref": "n4"
+              }
+            }
+          },
+          {
+            "id": "n4",
+            "className": "Node",
+            "fields": {
+              "val": 613,
+              "next": null
+            }
+          },
+          {
+            "id": "m0",
+            "className": "Node",
+            "fields": {
+              "val": 907,
+              "next": {
+                "ref": "m1"
+              }
+            }
+          },
+          {
+            "id": "m1",
+            "className": "Node",
+            "fields": {
+              "val": 911,
+              "next": {
+                "ref": "m2"
+              }
+            }
+          },
+          {
+            "id": "m2",
+            "className": "Node",
+            "fields": {
+              "val": 919,
+              "next": null
+            }
+          }
+        ],
+        "values": {
+          "n0-val": 113,
+          "n1-val": 227,
+          "n2-val": 353,
+          "n3-val": 467,
+          "n4-val": 613,
+          "m0-val": 907,
+          "m1-val": 911,
+          "m2-val": 919
+        },
+        "arguments": [
+          2,
+          {
+            "ref": "m0"
+          }
+        ]
+      }
+    ]
+  }
+}

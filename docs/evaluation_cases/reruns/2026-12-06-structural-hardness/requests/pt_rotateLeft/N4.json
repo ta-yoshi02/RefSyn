@@ -1,0 +1,528 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "PTNode",
+      "methodName": "rotateLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t2"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "parent",
+          "oldTo": "t1",
+          "newTo": "t0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t0",
+          "label": "parent",
+          "to": "t1"
+        },
+        {
+          "editType": "deleteEdge",
+          "from": "t1",
+          "label": "parent",
+          "to": "t0"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t1"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "PTNode",
+      "methodName": "rotateLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t2"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "parent",
+          "oldTo": "t1",
+          "newTo": "t0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t0",
+          "label": "parent",
+          "to": "t1"
+        },
+        {
+          "editType": "deleteEdge",
+          "from": "t1",
+          "label": "parent",
+          "to": "t0"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t1"
+        }
+      ]
+    },
+    {
+      "callLabel": "c2",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "PTNode",
+      "methodName": "rotateLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t2"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "parent",
+          "oldTo": "t1",
+          "newTo": "t0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t0",
+          "label": "parent",
+          "to": "t1"
+        },
+        {
+          "editType": "deleteEdge",
+          "from": "t1",
+          "label": "parent",
+          "to": "t0"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t1"
+        }
+      ]
+    },
+    {
+      "callLabel": "c3",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "PTNode",
+      "methodName": "rotateLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t2"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t2",
+          "label": "parent",
+          "oldTo": "t1",
+          "newTo": "t0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "t0",
+          "label": "parent",
+          "to": "t1"
+        },
+        {
+          "editType": "deleteEdge",
+          "from": "t1",
+          "label": "parent",
+          "to": "t0"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t1"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "PTNode",
+        "source": "class PTNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "left": null,
+          "right": null,
+          "parent": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "PTNode",
+            "fields": {
+              "val": 107,
+              "left": null,
+              "right": {
+                "ref": "t1"
+              },
+              "parent": null
+            }
+          },
+          {
+            "id": "t1",
+            "className": "PTNode",
+            "fields": {
+              "val": 253,
+              "left": {
+                "ref": "t2"
+              },
+              "right": null,
+              "parent": {
+                "ref": "t0"
+              }
+            }
+          },
+          {
+            "id": "t2",
+            "className": "PTNode",
+            "fields": {
+              "val": 181,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t1"
+              }
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 107,
+          "t1-val": 253,
+          "t2-val": 181
+        },
+        "arguments": []
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "PTNode",
+            "fields": {
+              "val": 211,
+              "left": {
+                "ref": "t3"
+              },
+              "right": {
+                "ref": "t1"
+              },
+              "parent": null
+            }
+          },
+          {
+            "id": "t3",
+            "className": "PTNode",
+            "fields": {
+              "val": 113,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t0"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "PTNode",
+            "fields": {
+              "val": 317,
+              "left": {
+                "ref": "t2"
+              },
+              "right": {
+                "ref": "t4"
+              },
+              "parent": {
+                "ref": "t0"
+              }
+            }
+          },
+          {
+            "id": "t2",
+            "className": "PTNode",
+            "fields": {
+              "val": 263,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t1"
+              }
+            }
+          },
+          {
+            "id": "t4",
+            "className": "PTNode",
+            "fields": {
+              "val": 419,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t1"
+              }
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 211,
+          "t3-val": 113,
+          "t1-val": 317,
+          "t2-val": 263,
+          "t4-val": 419
+        },
+        "arguments": []
+      },
+      {
+        "callLabel": "c2",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "PTNode",
+            "fields": {
+              "val": 503,
+              "left": {
+                "ref": "t3"
+              },
+              "right": {
+                "ref": "t1"
+              },
+              "parent": null
+            }
+          },
+          {
+            "id": "t3",
+            "className": "PTNode",
+            "fields": {
+              "val": 251,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t0"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "PTNode",
+            "fields": {
+              "val": 809,
+              "left": {
+                "ref": "t2"
+              },
+              "right": {
+                "ref": "t4"
+              },
+              "parent": {
+                "ref": "t0"
+              }
+            }
+          },
+          {
+            "id": "t2",
+            "className": "PTNode",
+            "fields": {
+              "val": 607,
+              "left": {
+                "ref": "t5"
+              },
+              "right": null,
+              "parent": {
+                "ref": "t1"
+              }
+            }
+          },
+          {
+            "id": "t5",
+            "className": "PTNode",
+            "fields": {
+              "val": 557,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t4",
+            "className": "PTNode",
+            "fields": {
+              "val": 907,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t1"
+              }
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 503,
+          "t3-val": 251,
+          "t1-val": 809,
+          "t2-val": 607,
+          "t5-val": 557,
+          "t4-val": 907
+        },
+        "arguments": []
+      },
+      {
+        "callLabel": "c3",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "PTNode",
+            "fields": {
+              "val": 101,
+              "left": null,
+              "right": {
+                "ref": "t1"
+              },
+              "parent": null
+            }
+          },
+          {
+            "id": "t1",
+            "className": "PTNode",
+            "fields": {
+              "val": 409,
+              "left": {
+                "ref": "t2"
+              },
+              "right": {
+                "ref": "t4"
+              },
+              "parent": {
+                "ref": "t0"
+              }
+            }
+          },
+          {
+            "id": "t2",
+            "className": "PTNode",
+            "fields": {
+              "val": 229,
+              "left": null,
+              "right": {
+                "ref": "t5"
+              },
+              "parent": {
+                "ref": "t1"
+              }
+            }
+          },
+          {
+            "id": "t5",
+            "className": "PTNode",
+            "fields": {
+              "val": 331,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t2"
+              }
+            }
+          },
+          {
+            "id": "t4",
+            "className": "PTNode",
+            "fields": {
+              "val": 811,
+              "left": null,
+              "right": null,
+              "parent": {
+                "ref": "t1"
+              }
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 101,
+          "t1-val": 409,
+          "t2-val": 229,
+          "t5-val": 331,
+          "t4-val": 811
+        },
+        "arguments": []
+      }
+    ]
+  }
+}

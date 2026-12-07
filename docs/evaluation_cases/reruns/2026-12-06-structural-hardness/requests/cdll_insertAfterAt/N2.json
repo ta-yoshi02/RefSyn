@@ -1,0 +1,272 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "cd0",
+      "receiverClassName": "CDLNode",
+      "methodName": "insertAfterAt",
+      "methodParamNames": [
+        "i",
+        "v"
+      ],
+      "arguments": [
+        2,
+        151
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "CDLNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "L",
+          "label": "151",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "L"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "prev",
+          "to": "cd2"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "next",
+          "to": "cd0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "cd2",
+          "label": "next",
+          "oldTo": "cd0",
+          "newTo": "X"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "cd0",
+          "label": "prev",
+          "oldTo": "cd2",
+          "newTo": "X"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "cd0",
+      "receiverClassName": "CDLNode",
+      "methodName": "insertAfterAt",
+      "methodParamNames": [
+        "i",
+        "v"
+      ],
+      "arguments": [
+        0,
+        353
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "CDLNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "L",
+          "label": "353",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "L"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "prev",
+          "to": "cd0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "next",
+          "to": "cd1"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "cd0",
+          "label": "next",
+          "oldTo": "cd1",
+          "newTo": "X"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "cd1",
+          "label": "prev",
+          "oldTo": "cd0",
+          "newTo": "X"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "CDLNode",
+        "source": "class CDLNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "prev": null,
+          "next": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "cd0",
+            "className": "CDLNode",
+            "fields": {
+              "val": 107,
+              "prev": {
+                "ref": "cd2"
+              },
+              "next": {
+                "ref": "cd1"
+              }
+            }
+          },
+          {
+            "id": "cd1",
+            "className": "CDLNode",
+            "fields": {
+              "val": 253,
+              "prev": {
+                "ref": "cd0"
+              },
+              "next": {
+                "ref": "cd2"
+              }
+            }
+          },
+          {
+            "id": "cd2",
+            "className": "CDLNode",
+            "fields": {
+              "val": 419,
+              "prev": {
+                "ref": "cd1"
+              },
+              "next": {
+                "ref": "cd0"
+              }
+            }
+          }
+        ],
+        "values": {
+          "cd0-val": 107,
+          "cd1-val": 253,
+          "cd2-val": 419
+        },
+        "arguments": [
+          2,
+          151
+        ]
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "cd0",
+            "className": "CDLNode",
+            "fields": {
+              "val": 191,
+              "prev": {
+                "ref": "cd3"
+              },
+              "next": {
+                "ref": "cd1"
+              }
+            }
+          },
+          {
+            "id": "cd1",
+            "className": "CDLNode",
+            "fields": {
+              "val": 307,
+              "prev": {
+                "ref": "cd0"
+              },
+              "next": {
+                "ref": "cd2"
+              }
+            }
+          },
+          {
+            "id": "cd2",
+            "className": "CDLNode",
+            "fields": {
+              "val": 503,
+              "prev": {
+                "ref": "cd1"
+              },
+              "next": {
+                "ref": "cd3"
+              }
+            }
+          },
+          {
+            "id": "cd3",
+            "className": "CDLNode",
+            "fields": {
+              "val": 709,
+              "prev": {
+                "ref": "cd2"
+              },
+              "next": {
+                "ref": "cd0"
+              }
+            }
+          }
+        ],
+        "values": {
+          "cd0-val": 191,
+          "cd1-val": 307,
+          "cd2-val": 503,
+          "cd3-val": 709
+        },
+        "arguments": [
+          0,
+          353
+        ]
+      }
+    ]
+  }
+}

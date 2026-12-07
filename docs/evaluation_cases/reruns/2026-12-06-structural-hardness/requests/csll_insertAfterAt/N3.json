@@ -1,0 +1,340 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "c0",
+      "receiverClassName": "CNode",
+      "methodName": "insertAfterAt",
+      "methodParamNames": [
+        "i",
+        "v"
+      ],
+      "arguments": [
+        2,
+        151
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "CNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "L",
+          "label": "151",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "L"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "next",
+          "to": "c0"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "c2",
+          "label": "next",
+          "oldTo": "c0",
+          "newTo": "X"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "c0",
+      "receiverClassName": "CNode",
+      "methodName": "insertAfterAt",
+      "methodParamNames": [
+        "i",
+        "v"
+      ],
+      "arguments": [
+        0,
+        353
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "CNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "L",
+          "label": "353",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "L"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "next",
+          "to": "c1"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "c0",
+          "label": "next",
+          "oldTo": "c1",
+          "newTo": "X"
+        }
+      ]
+    },
+    {
+      "callLabel": "c2",
+      "contextSensitiveID": "main",
+      "receiverObject": "c0",
+      "receiverClassName": "CNode",
+      "methodName": "insertAfterAt",
+      "methodParamNames": [
+        "i",
+        "v"
+      ],
+      "arguments": [
+        1,
+        773
+      ],
+      "operations": [
+        {
+          "editType": "addNode",
+          "id": "X",
+          "label": "CNode",
+          "isLiteral": false
+        },
+        {
+          "editType": "addNode",
+          "id": "L",
+          "label": "773",
+          "isLiteral": true,
+          "type": "number"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "val",
+          "to": "L"
+        },
+        {
+          "editType": "addEdge",
+          "from": "X",
+          "label": "next",
+          "to": "c2"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "c1",
+          "label": "next",
+          "oldTo": "c2",
+          "newTo": "X"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "CNode",
+        "source": "class CNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "next": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "c0",
+            "className": "CNode",
+            "fields": {
+              "val": 107,
+              "next": {
+                "ref": "c1"
+              }
+            }
+          },
+          {
+            "id": "c1",
+            "className": "CNode",
+            "fields": {
+              "val": 253,
+              "next": {
+                "ref": "c2"
+              }
+            }
+          },
+          {
+            "id": "c2",
+            "className": "CNode",
+            "fields": {
+              "val": 419,
+              "next": {
+                "ref": "c0"
+              }
+            }
+          }
+        ],
+        "values": {
+          "c0-val": 107,
+          "c1-val": 253,
+          "c2-val": 419
+        },
+        "arguments": [
+          2,
+          151
+        ]
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "c0",
+            "className": "CNode",
+            "fields": {
+              "val": 191,
+              "next": {
+                "ref": "c1"
+              }
+            }
+          },
+          {
+            "id": "c1",
+            "className": "CNode",
+            "fields": {
+              "val": 307,
+              "next": {
+                "ref": "c2"
+              }
+            }
+          },
+          {
+            "id": "c2",
+            "className": "CNode",
+            "fields": {
+              "val": 503,
+              "next": {
+                "ref": "c3"
+              }
+            }
+          },
+          {
+            "id": "c3",
+            "className": "CNode",
+            "fields": {
+              "val": 709,
+              "next": {
+                "ref": "c0"
+              }
+            }
+          }
+        ],
+        "values": {
+          "c0-val": 191,
+          "c1-val": 307,
+          "c2-val": 503,
+          "c3-val": 709
+        },
+        "arguments": [
+          0,
+          353
+        ]
+      },
+      {
+        "callLabel": "c2",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "c0",
+            "className": "CNode",
+            "fields": {
+              "val": 113,
+              "next": {
+                "ref": "c1"
+              }
+            }
+          },
+          {
+            "id": "c1",
+            "className": "CNode",
+            "fields": {
+              "val": 227,
+              "next": {
+                "ref": "c2"
+              }
+            }
+          },
+          {
+            "id": "c2",
+            "className": "CNode",
+            "fields": {
+              "val": 353,
+              "next": {
+                "ref": "c3"
+              }
+            }
+          },
+          {
+            "id": "c3",
+            "className": "CNode",
+            "fields": {
+              "val": 467,
+              "next": {
+                "ref": "c4"
+              }
+            }
+          },
+          {
+            "id": "c4",
+            "className": "CNode",
+            "fields": {
+              "val": 613,
+              "next": {
+                "ref": "c0"
+              }
+            }
+          }
+        ],
+        "values": {
+          "c0-val": 113,
+          "c1-val": 227,
+          "c2-val": 353,
+          "c3-val": 467,
+          "c4-val": 613
+        },
+        "arguments": [
+          1,
+          773
+        ]
+      }
+    ]
+  }
+}
