@@ -45,3 +45,14 @@
 
 - 汎用リスト部品 5 個を加えた設定（`results.jsonl` 全 80 実行）では、すべての実演がリスト先頭から始まるため、先頭要素取り出し `head(@nextHeap)`（コスト 2）とフィールド読取り `nextOf(@thisRef, @nodeHeap, @nextHeap)`（コスト 4）の出力ベクトルが全実演で一致し、観測的等価性により `nextOf(@thisRef)` が探索から除外された。
 - その結果、最小部品集合で成功した `setAt`・`concat`・`popFront` まで失敗し、全状態変換 PBE は 8 構成すべてで事後状態合成 **0 / 10** となった。`setAt-env`（`strict-no-nth:WR`, 必要段数 7）を 180 秒（3 分）まで延長しても 593 万積評価（2.48 GB）・レベル 11 に達したまま未解決であった（`explosion_diagnostics.json`）。
+
+---
+
+## 5. 失敗原因の個別診断（`diagnose_failure_causes.mjs` / `failure_causes_diagnostics.json`）
+
+1. **汎用リスト部品による衝突が時間切れになる理由（検証 A）**：
+   `setAt`・`append`・`popBack`・`concat`・`removeAt`・`splitAfterAt` の 6 課題すべてで、`head(@nextHeap)`（コスト 2）と `nextOf(@thisRef, @nodeHeap, @nextHeap)`（コスト 4）の 3 実演上の値ベクトルが一致していた。`setAt-env` の再帰引数を `head(@nextHeap)` に置き換えると、基底の `ex0`（`arg0=0`）のみ通過し、`ex1`（`arg0=2`）・`ex2`（`arg0=3`）では 2 段目の再帰呼び出しで停止性尺度違反の `error` となり、過適合解にならず探索が時間切れまで空転することを確認した。
+2. **`popBack` がレベル 15〜16 でも未発見となる真因（検証 B）**：
+   `popBack-env` の基底例 `ex2`（長さ 2）では、削除後の `nextHeap` と `prevHeap` が偶然どちらも全要素 `null` で一致する。そのため、正解の基底式（コスト 13）より安いコスト 10 の過適合式 `tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@nextHeap, @thisRef, nullRef()))` が `ex2` に一致し、`AscendRecGoalSearch` がその枝を先取りして固定するため再帰評価に失敗し続ける。実際に `nextHeap'` と `prevHeap'` が異なる長さ 2 の基底例を 1 件追加すると、同一設定で **1.92 秒・レベル 13（コスト 27）** で一般解を合成した。
+3. **`splitAfterAt` の時間境界（検証 C）**：
+   同一の 3 実演・最小部品集合・`["next"]` 尺度単体で制限時間を 30 秒へ延ばすと、`splitAfterAt-env` は **レベル 13（約 170 万積評価）・24.1 秒（コスト 23）** で一般解を合成した（1 尺度 15 秒上限では時間切れ）。

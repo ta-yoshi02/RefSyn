@@ -1,0 +1,115 @@
+{
+  "A_headShadowing": {
+    "shadowingChecks": [
+      {
+        "task": "setAt-env",
+        "identicalOnAll3Demos": true,
+        "values": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "task": "append-env",
+        "identicalOnAll3Demos": true,
+        "values": [
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "task": "popBack-env",
+        "identicalOnAll3Demos": true,
+        "values": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "task": "concat-env",
+        "identicalOnAll3Demos": true,
+        "values": [
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "task": "removeAt-env",
+        "identicalOnAll3Demos": true,
+        "values": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "task": "splitAfterAt-env",
+        "identicalOnAll3Demos": true,
+        "values": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "setAtWithHeadTrainResults": [
+      {
+        "exampleIdx": 0,
+        "arg0": 0,
+        "actualTag": "pair",
+        "matchesExpected": true
+      },
+      {
+        "exampleIdx": 1,
+        "arg0": 2,
+        "actualTag": "error",
+        "matchesExpected": false
+      },
+      {
+        "exampleIdx": 2,
+        "arg0": 3,
+        "actualTag": "error",
+        "matchesExpected": false
+      }
+    ]
+  },
+  "B_popBackBaseOverfit": {
+    "popOverfitCheck": [
+      {
+        "exampleIdx": 0,
+        "isBaseCase": false,
+        "cost10OverfitMatches": false
+      },
+      {
+        "exampleIdx": 1,
+        "isBaseCase": false,
+        "cost10OverfitMatches": false
+      },
+      {
+        "exampleIdx": 2,
+        "isBaseCase": true,
+        "cost10OverfitMatches": true
+      }
+    ],
+    "disambiguatedWithExtraBaseDemo": {
+      "success": true,
+      "ms": 1924,
+      "cost": 27,
+      "level": 13,
+      "term": "if isNull(nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef())) else popBack-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap)"
+    }
+  },
+  "C_splitAfterAt30s": {
+    "success": true,
+    "status": "success",
+    "ms": 24058,
+    "maxLevel": 13,
+    "totalProductsEvaluated": 1703027,
+    "cost": 23,
+    "term": "if isZero(@arg0) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef())) else splitAfterAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0))"
+  }
+}
