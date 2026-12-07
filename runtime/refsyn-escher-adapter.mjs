@@ -11,6 +11,7 @@ import { equalTermValue, greaterThan, valueError } from "../external/escher-ts/d
 const defaultMaxCost = 20;
 const defaultTimeoutMs = 2000;
 const defaultSearchSizeFactor = 3;
+// Default recursiveArgCostMode is "passthrough" in escher-ts (set ESCHER_TS_RECURSIVE_ARG_COST=standard to use standard cost).
 
 const getProcessEnv = () => {
   if (typeof process === "undefined" || process === null) {
@@ -38,6 +39,17 @@ const parseEnvNullableInt = (name, fallback) => {
   }
   const parsed = Number.parseInt(raw, 10);
   return Number.isFinite(parsed) ? parsed : fallback;
+};
+
+const parseEnvRecursiveArgCostMode = (name) => {
+  const raw = getProcessEnv()?.[name]?.trim().toLowerCase();
+  if (raw === "standard" || raw === "std") {
+    return "standard";
+  }
+  if (raw === "passthrough") {
+    return "passthrough";
+  }
+  return undefined;
 };
 
 const isRefType = (type) =>
@@ -827,6 +839,14 @@ export const runRefsynTasks = (rawTasks, options = {}) => {
   const searchSizeFactor =
     options.searchSizeFactor ??
     parseEnvInt("ESCHER_TS_SEARCH_SIZE_FACTOR", defaultSearchSizeFactor);
+  const recursiveArgCostMode =
+    options.recursiveArgCostMode ?? parseEnvRecursiveArgCostMode("ESCHER_TS_RECURSIVE_ARG_COST");
+  const synthOptions = {
+    maxCost,
+    timeoutMs,
+    searchSizeFactor,
+    ...(recursiveArgCostMode !== undefined ? { recursiveArgCostMode } : {}),
+  };
 
   return rawTasks.map((rawTask) => {
     const taskName = rawTask.name ?? "synthesized";
@@ -836,11 +856,7 @@ export const runRefsynTasks = (rawTasks, options = {}) => {
       assertDistinctFieldComponents(rawTask);
       const spec = parseJsonSynthesisSpec(JSON.stringify(rawTask));
       const job = withoutHeapEquality(prepareJsonSynthesisJob(spec));
-      const result = synthesizeWithMeasures(rawTask, job, {
-        maxCost,
-        timeoutMs,
-        searchSizeFactor,
-      });
+      const result = synthesizeWithMeasures(rawTask, job, synthOptions);
 
       if (result === null) {
         return {

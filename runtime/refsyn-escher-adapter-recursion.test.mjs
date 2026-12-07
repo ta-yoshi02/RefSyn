@@ -243,3 +243,49 @@ test('a measure whose search overflows the stack is skipped, not fatal to the ho
   // Whether a term is found within the budget is not the point; the stack overflow must not escape.
   assert.doesNotMatch(outcome.error ?? '', /call stack/);
 });
+
+test('default passthrough generalizes index traversal across multi-pointer heaps and honors standard override', () => {
+  const name = 'atIdx_h0';
+  const demo = (length, target) => {
+    const nexts = Array.from({ length }, (_, i) => (i + 1 < length ? i + 1 : null));
+    const prevs = Array.from({ length }, (_, i) => (i > 0 ? i - 1 : null));
+    return [[
+      ref(0),
+      nexts.map((nx, i) => ({ object: { className: 'Node', fields: { next: ref(nx), prev: ref(prevs[i]), val: ref(i) } } })),
+      nexts.map(ref),
+      prevs.map(ref),
+      nexts.map((_, i) => 100 + 7 * i),
+      target,
+    ], ref(target)];
+  };
+  const spec = genericTask({
+    name,
+    returnType: 'Ref[Object[Node]]',
+    fields: { next: 'Ref[Object[Node]]', prev: 'Ref[Object[Node]]', val: 'Ref[Int]' },
+    pointerFields: ['next', 'prev'],
+    valueFields: ['val'],
+    args: [{ name: 'i', type: 'Int' }],
+    components: ['isZero', 'dec'],
+    examples: [demo(2, 0), demo(4, 2), demo(5, 1), demo(6, 3)],
+  });
+
+  const [ptOutcome] = runRefsynTasks([spec], { quiet: true, maxCost: 10, timeoutMs: 2000 });
+  assert.equal(ptOutcome.success, true, ptOutcome.error);
+  assert.match(ptOutcome.rendered, /atIdx_h0\(/);
+  const method = install(ptOutcome.compiled_js);
+  for (let length = 1; length <= 20; length += 1) {
+    const nodes = makeList(length);
+    for (let k = 1; k < length; k += 1) nodes[k].prev = nodes[k - 1];
+    for (let i = 0; i < length; i += 1) {
+      assert.equal(nodes[0][method](i), nodes[i]);
+    }
+  }
+
+  const [stdOutcome] = runRefsynTasks([spec], {
+    quiet: true,
+    maxCost: 10,
+    timeoutMs: 2000,
+    recursiveArgCostMode: 'standard',
+  });
+  assert.equal(stdOutcome.success, false);
+});

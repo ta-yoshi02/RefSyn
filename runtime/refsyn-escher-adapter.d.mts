@@ -27,6 +27,7 @@ export interface RefsynRunOptions {
   readonly maxCost?: number;
   readonly timeoutMs?: number | null;
   readonly searchSizeFactor?: number;
+  readonly recursiveArgCostMode?: "passthrough" | "standard";
 }
 
 export interface RefsynRunOutcome {
