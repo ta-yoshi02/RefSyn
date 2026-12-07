@@ -1,0 +1,196 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TreeNode",
+      "methodName": "rotateLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t2"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t0"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t1"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "t0",
+      "receiverClassName": "TreeNode",
+      "methodName": "rotateLeft",
+      "methodParamNames": [],
+      "arguments": [],
+      "operations": [
+        {
+          "editType": "editEdgeReference",
+          "from": "t0",
+          "label": "right",
+          "oldTo": "t1",
+          "newTo": "t2"
+        },
+        {
+          "editType": "editEdgeReference",
+          "from": "t1",
+          "label": "left",
+          "oldTo": "t2",
+          "newTo": "t0"
+        },
+        {
+          "editType": "addVariable",
+          "label": "return",
+          "to": "t1"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "TreeNode",
+        "source": "class TreeNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "left": null,
+          "right": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TreeNode",
+            "fields": {
+              "val": 107,
+              "left": null,
+              "right": {
+                "ref": "t1"
+              }
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TreeNode",
+            "fields": {
+              "val": 253,
+              "left": {
+                "ref": "t2"
+              },
+              "right": null
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TreeNode",
+            "fields": {
+              "val": 181,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 107,
+          "t1-val": 253,
+          "t2-val": 181
+        },
+        "arguments": []
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "t0",
+            "className": "TreeNode",
+            "fields": {
+              "val": 211,
+              "left": {
+                "ref": "t3"
+              },
+              "right": {
+                "ref": "t1"
+              }
+            }
+          },
+          {
+            "id": "t3",
+            "className": "TreeNode",
+            "fields": {
+              "val": 113,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t1",
+            "className": "TreeNode",
+            "fields": {
+              "val": 317,
+              "left": {
+                "ref": "t2"
+              },
+              "right": {
+                "ref": "t4"
+              }
+            }
+          },
+          {
+            "id": "t2",
+            "className": "TreeNode",
+            "fields": {
+              "val": 263,
+              "left": null,
+              "right": null
+            }
+          },
+          {
+            "id": "t4",
+            "className": "TreeNode",
+            "fields": {
+              "val": 419,
+              "left": null,
+              "right": null
+            }
+          }
+        ],
+        "values": {
+          "t0-val": 211,
+          "t3-val": 113,
+          "t1-val": 317,
+          "t2-val": 263,
+          "t4-val": 419
+        },
+        "arguments": []
+      }
+    ]
+  }
+}

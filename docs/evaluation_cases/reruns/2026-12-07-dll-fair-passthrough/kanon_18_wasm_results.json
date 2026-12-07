@@ -1,0 +1,241 @@
+{
+  "maxCost": 20,
+  "timeoutMs": 2000,
+  "searchSizeFactor": 3,
+  "results": [
+    {
+      "slug": "mold_cdll_insertAfterAt",
+      "ms": 8082,
+      "holes": 3,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 3,
+        "total": 3,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_cdll_insertBeforeAt",
+      "ms": 8197,
+      "holes": 3,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 3,
+        "total": 3,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_cdll_removeAt",
+      "ms": 294,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 3,
+        "total": 3,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_append",
+      "ms": 1651,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_concat",
+      "ms": 4013,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_insertAfterAt",
+      "ms": 4647,
+      "holes": 3,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_popBack",
+      "ms": 77,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_popFront",
+      "ms": 5,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_prepend",
+      "ms": 2,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_removeAt",
+      "ms": 386,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 87,
+        "total": 87,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_setAt",
+      "ms": 1413,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_splitAfterAt",
+      "ms": 4077,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_dll_swapAdjacentAt",
+      "ms": 4602,
+      "holes": 4,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 69,
+        "total": 69,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_ptree_insertLeftmost",
+      "ms": 12191,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 3,
+        "total": 3,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_tree_detachLeftmost",
+      "ms": 22,
+      "holes": 1,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 3,
+        "total": 3,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_tree_graftLeftmost",
+      "ms": 2037,
+      "holes": 2,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 2,
+        "total": 2,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_tree_rotateLeft",
+      "ms": 21,
+      "holes": 3,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 3,
+        "total": 3,
+        "failures": []
+      },
+      "passAll": true
+    },
+    {
+      "slug": "mold_tree_rotateLeftRight",
+      "ms": 625,
+      "holes": 5,
+      "validation": "passed",
+      "hasNth": false,
+      "heldout": {
+        "agree": 3,
+        "total": 3,
+        "failures": []
+      },
+      "passAll": true
+    }
+  ]
+}

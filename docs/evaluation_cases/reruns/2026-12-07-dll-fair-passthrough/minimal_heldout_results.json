@@ -1,0 +1,2280 @@
+[
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 1125.5,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 1121,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 113297,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 4,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 175,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2002.1,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 2002,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 1093823,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2001.3,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 2001,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 363083,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2003.9,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 2004,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 142346,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2003.4,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 2002,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 399831,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 1,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 19,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "setAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2068.7,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": false,
+        "ms": 2069,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 1340228,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2002,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 2002,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 273330,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2002.6,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 2003,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 270977,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "concat",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2090.5,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": false,
+        "ms": 2091,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 396353,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2156.5,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 2003,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 266507,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 154,
+        "maxReachedLevel": 10,
+        "totalProductsEvaluated": 84787,
+        "cost": 28,
+        "level": 10,
+        "term": "if isZero(@arg0) then nextOf(@thisRef, @nodeHeap, @nextHeap) else if isZero(dec(@arg0)) then nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 808.7,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 807,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 113297,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 2,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 175,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "setAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15002.8,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": false,
+        "ms": 15003,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 4177141,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15013.2,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 15013,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 944655,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15004.6,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 15003,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 2109369,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 2,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 19,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15001.7,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 15002,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 4234607,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15004.6,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 15005,
+        "maxReachedLevel": 16,
+        "totalProductsEvaluated": 583926,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15003.3,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 15003,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 1647828,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "setAt",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 5496.6,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": true,
+        "ms": 5497,
+        "maxReachedLevel": 9,
+        "totalProductsEvaluated": 310301,
+        "cost": 17,
+        "level": 7,
+        "term": "if isZero(@arg0) then tripleHeap(storeAtRef(@valHeap, @thisRef, @arg1), @nextHeap, @prevHeap) else setAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0), @arg1)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8003.6,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 8004,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 793837,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8009.6,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 8001,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 633394,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 8,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 76,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "concat",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15014,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": false,
+        "ms": 15014,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 458817,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15005.4,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 15005,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 1626504,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8004,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 8004,
+        "maxReachedLevel": 9,
+        "totalProductsEvaluated": 393080,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 6002.8,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 6003,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 396453,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:W",
+    "compSet": "strict-no-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15142,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 15003,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 1605207,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 139,
+        "maxReachedLevel": 10,
+        "totalProductsEvaluated": 84787,
+        "cost": 28,
+        "level": 10,
+        "term": "if isZero(@arg0) then nextOf(@thisRef, @nodeHeap, @nextHeap) else if isZero(dec(@arg0)) then nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap) else nextOf(nextOf(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @nextHeap), @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 5583.2,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 5569,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 371113,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 14,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 576,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "concat",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 5445.2,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": true,
+        "ms": 5445,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 311718,
+        "cost": 21,
+        "level": 10,
+        "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, @arg0), storeAtRef(@prevHeap, @arg0, @thisRef)) else concat-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8002.3,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 8002,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 480950,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8004.9,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 8005,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 492227,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 12207.9,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 8003,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 494859,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 4205,
+        "maxReachedLevel": 10,
+        "totalProductsEvaluated": 359609,
+        "cost": 13,
+        "level": 6,
+        "term": "if isZero(@arg0) then nextOf(@thisRef, @nodeHeap, @nextHeap) else nextOf(splitAfterAt-returnRef(@thisRef, @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0)), @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 4491.5,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 4482,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 405342,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 9,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 576,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "setAt",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 31302.6,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": true,
+        "ms": 31303,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 2473512,
+        "cost": 17,
+        "level": 7,
+        "term": "if isZero(@arg0) then tripleHeap(storeAtRef(@valHeap, @thisRef, @arg1), @nextHeap, @prevHeap) else setAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0), @arg1)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 45002,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 45002,
+        "maxReachedLevel": 16,
+        "totalProductsEvaluated": 2385912,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60042,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 60042,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 4957967,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "concat",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 31455.1,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": true,
+        "ms": 31455,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 1233602,
+        "cost": 21,
+        "level": 10,
+        "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, @arg0), storeAtRef(@prevHeap, @arg0, @thisRef)) else concat-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60006,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 60003,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 4680809,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 3,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 76,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "setAt",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 1425.1,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": true,
+        "ms": 1425,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 1359756,
+        "cost": 11,
+        "level": 11,
+        "term": "tripleHeap(storeAtRef(@valHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), @arg1), @nextHeap, @prevHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2004.6,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 2005,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 398770,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2004.3,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 2003,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 414619,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 2,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 19,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60002.9,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 60003,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 5113560,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 870.1,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 868,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 115437,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 2,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 175,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2002.7,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 2003,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 1393761,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2003.2,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 2003,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 146117,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2004.1,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 2004,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 283592,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "concat",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2003.5,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": false,
+        "ms": 2003,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 421907,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2004.4,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 2004,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 282382,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "a",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 2020.9,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 2003,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 284379,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 18,
+        "maxReachedLevel": 6,
+        "totalProductsEvaluated": 2179,
+        "cost": 6,
+        "level": 6,
+        "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "setAt",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 2108.4,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": true,
+        "ms": 2108,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 1359756,
+        "cost": 11,
+        "level": 11,
+        "term": "tripleHeap(storeAtRef(@valHeap, nthNextRef(@thisRef, @nodeHeap, @nextHeap, @arg0), @arg1), @nextHeap, @prevHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60004.5,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 60004,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 3092761,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15004.8,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 15005,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 958113,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 874.6,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 871,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 115437,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 3,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 175,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15004.4,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 15003,
+        "maxReachedLevel": 14,
+        "totalProductsEvaluated": 994705,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 2,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 19,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15003.6,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 15004,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 4107330,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15005.6,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 15006,
+        "maxReachedLevel": 16,
+        "totalProductsEvaluated": 597170,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15025.2,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 15025,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 769178,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "concat",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15002.1,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": false,
+        "ms": 15002,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 987923,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15008.5,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 15009,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 1775276,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:W",
+    "compSet": "with-nth",
+    "variant": "W",
+    "budget": "b",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 15026.6,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 15012,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 758152,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 15,
+        "maxReachedLevel": 6,
+        "totalProductsEvaluated": 2179,
+        "cost": 6,
+        "level": 6,
+        "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "setAt",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 5507.3,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": true,
+        "ms": 5507,
+        "maxReachedLevel": 9,
+        "totalProductsEvaluated": 277670,
+        "cost": 17,
+        "level": 7,
+        "term": "if isZero(@arg0) then tripleHeap(storeAtRef(@valHeap, @thisRef, @arg1), @nextHeap, @prevHeap) else setAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0), @arg1)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8002.7,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 8003,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 788781,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8007.4,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 8004,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 718464,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 4,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 76,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60004.4,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 60004,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 2988320,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 6047.3,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 6047,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 395970,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8002.9,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 8003,
+        "maxReachedLevel": 9,
+        "totalProductsEvaluated": 396611,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 6043.4,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 6032,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 384278,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 11,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 576,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "concat",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 5813.7,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": true,
+        "ms": 5814,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 266495,
+        "cost": 21,
+        "level": 10,
+        "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, @arg0), storeAtRef(@prevHeap, @arg0, @thisRef)) else concat-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8002.6,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 8003,
+        "maxReachedLevel": 10,
+        "totalProductsEvaluated": 349784,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8003.7,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 8004,
+        "maxReachedLevel": 10,
+        "totalProductsEvaluated": 341121,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "a",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 8305.4,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 8003,
+        "maxReachedLevel": 10,
+        "totalProductsEvaluated": 342942,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 302,
+        "maxReachedLevel": 6,
+        "totalProductsEvaluated": 11084,
+        "cost": 6,
+        "level": 6,
+        "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "strict-no-nth:WR",
+    "compSet": "strict-no-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 69125.6,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 60045,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 2731590,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 9081,
+        "maxReachedLevel": 10,
+        "totalProductsEvaluated": 406149,
+        "cost": 13,
+        "level": 6,
+        "term": "if isZero(@arg0) then nextOf(@thisRef, @nodeHeap, @nextHeap) else nextOf(splitAfterAt-returnRef(@thisRef, @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0)), @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "popFront",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 7775.8,
+    "rows": [
+      {
+        "problem": "popFront-env",
+        "success": true,
+        "ms": 7760,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 393046,
+        "cost": 13,
+        "level": 13,
+        "term": "tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, nullRef()), storeAtRef(@prevHeap, nextOf(@thisRef, @nodeHeap, @nextHeap), nullRef()))"
+      },
+      {
+        "problem": "popFront-returnRef",
+        "success": true,
+        "ms": 16,
+        "maxReachedLevel": 4,
+        "totalProductsEvaluated": 576,
+        "cost": 4,
+        "level": 4,
+        "term": "nextOf(@thisRef, @nodeHeap, @nextHeap)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "setAt",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 31997.5,
+    "rows": [
+      {
+        "problem": "setAt-env",
+        "success": true,
+        "ms": 31997,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 1494305,
+        "cost": 17,
+        "level": 7,
+        "term": "if isZero(@arg0) then tripleHeap(storeAtRef(@valHeap, @thisRef, @arg1), @nextHeap, @prevHeap) else setAt-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, dec(@arg0), @arg1)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "popBack",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 45010,
+    "rows": [
+      {
+        "problem": "popBack-env",
+        "success": false,
+        "ms": 45010,
+        "maxReachedLevel": 15,
+        "totalProductsEvaluated": 1320824,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "append",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60087.9,
+    "rows": [
+      {
+        "problem": "append-env",
+        "success": false,
+        "ms": 60088,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 3323766,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "prepend",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60013,
+    "rows": [
+      {
+        "problem": "prepend-env",
+        "success": false,
+        "ms": 60004,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 3054892,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "prepend-returnRef",
+        "success": true,
+        "ms": 9,
+        "maxReachedLevel": 2,
+        "totalProductsEvaluated": 76,
+        "cost": 2,
+        "level": 2,
+        "term": "freshRefFromHeap(@nodeHeap)"
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "concat",
+    "trainOk": true,
+    "genOk": true,
+    "ms": 32638.6,
+    "rows": [
+      {
+        "problem": "concat-env",
+        "success": true,
+        "ms": 32639,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 932966,
+        "cost": 21,
+        "level": 10,
+        "term": "if isNull(nextOf(@thisRef, @nodeHeap, @nextHeap)) then tripleHeap(@valHeap, storeAtRef(@nextHeap, @thisRef, @arg0), storeAtRef(@prevHeap, @arg0, @thisRef)) else concat-env(nextOf(@thisRef, @nodeHeap, @nextHeap), @nodeHeap, @valHeap, @nextHeap, @prevHeap, @arg0)"
+      }
+    ],
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      },
+      "roots-first": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "insertAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60004.1,
+    "rows": [
+      {
+        "problem": "insertAfterAt-env",
+        "success": false,
+        "ms": 60004,
+        "maxReachedLevel": 11,
+        "totalProductsEvaluated": 2498997,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "removeAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60004.4,
+    "rows": [
+      {
+        "problem": "removeAt-env",
+        "success": false,
+        "ms": 60004,
+        "maxReachedLevel": 12,
+        "totalProductsEvaluated": 1658109,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "swapAdjacentAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60004.5,
+    "rows": [
+      {
+        "problem": "swapAdjacentAt-env",
+        "success": false,
+        "ms": 60005,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 2564764,
+        "cost": null,
+        "level": null,
+        "term": null
+      }
+    ],
+    "heldout": null
+  },
+  {
+    "side": "with-nth:WR",
+    "compSet": "with-nth",
+    "variant": "WR",
+    "budget": "b",
+    "method": "splitAfterAt",
+    "trainOk": false,
+    "genOk": false,
+    "ms": 60169.9,
+    "rows": [
+      {
+        "problem": "splitAfterAt-env",
+        "success": false,
+        "ms": 60012,
+        "maxReachedLevel": 13,
+        "totalProductsEvaluated": 2864746,
+        "cost": null,
+        "level": null,
+        "term": null
+      },
+      {
+        "problem": "splitAfterAt-returnRef",
+        "success": true,
+        "ms": 158,
+        "maxReachedLevel": 6,
+        "totalProductsEvaluated": 11084,
+        "cost": 6,
+        "level": 6,
+        "term": "nthNextRef(@thisRef, @nodeHeap, @nextHeap, inc(@arg0))"
+      }
+    ],
+    "heldout": null
+  }
+]

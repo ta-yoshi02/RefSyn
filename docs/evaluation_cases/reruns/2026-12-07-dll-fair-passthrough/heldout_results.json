@@ -1,0 +1,282 @@
+[
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "setAt",
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "prepend",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "append",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "popBack",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "popFront",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "removeAt",
+    "heldout": {
+      "default": {
+        "agree": 87,
+        "total": 87,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "concat",
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "insertAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "splitAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "a",
+    "method": "swapAdjacentAt",
+    "heldout": {
+      "default": {
+        "agree": 69,
+        "total": 69,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "setAt",
+    "heldout": {
+      "default": {
+        "agree": 132,
+        "total": 132,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "prepend",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "append",
+    "heldout": {
+      "default": {
+        "agree": 24,
+        "total": 24,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "popBack",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "popFront",
+    "heldout": {
+      "default": {
+        "agree": 21,
+        "total": 21,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "removeAt",
+    "heldout": {
+      "default": {
+        "agree": 87,
+        "total": 87,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "insertAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "swapAdjacentAt",
+    "heldout": {
+      "default": {
+        "agree": 69,
+        "total": 69,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "splitAfterAt",
+    "heldout": {
+      "default": {
+        "agree": 108,
+        "total": 108,
+        "failures": []
+      }
+    }
+  },
+  {
+    "side": "MOLD-pt",
+    "compSet": null,
+    "variant": null,
+    "budget": "b",
+    "method": "concat",
+    "heldout": {
+      "default": {
+        "agree": 72,
+        "total": 72,
+        "failures": []
+      }
+    }
+  }
+]

@@ -1,0 +1,400 @@
+{
+  "method_calls": [
+    {
+      "callLabel": "c0",
+      "contextSensitiveID": "main",
+      "receiverObject": "d0",
+      "receiverClassName": "DLNode",
+      "methodName": "concat",
+      "methodParamNames": [
+        "other"
+      ],
+      "arguments": [
+        {
+          "ref": "e0"
+        }
+      ],
+      "operations": [
+        {
+          "editType": "addEdge",
+          "from": "d1",
+          "label": "next",
+          "to": "e0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "e0",
+          "label": "prev",
+          "to": "d1"
+        }
+      ]
+    },
+    {
+      "callLabel": "c1",
+      "contextSensitiveID": "main",
+      "receiverObject": "d0",
+      "receiverClassName": "DLNode",
+      "methodName": "concat",
+      "methodParamNames": [
+        "other"
+      ],
+      "arguments": [
+        {
+          "ref": "e0"
+        }
+      ],
+      "operations": [
+        {
+          "editType": "addEdge",
+          "from": "d0",
+          "label": "next",
+          "to": "e0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "e0",
+          "label": "prev",
+          "to": "d0"
+        }
+      ]
+    },
+    {
+      "callLabel": "c2",
+      "contextSensitiveID": "main",
+      "receiverObject": "d0",
+      "receiverClassName": "DLNode",
+      "methodName": "concat",
+      "methodParamNames": [
+        "other"
+      ],
+      "arguments": [
+        {
+          "ref": "e0"
+        }
+      ],
+      "operations": [
+        {
+          "editType": "addEdge",
+          "from": "d2",
+          "label": "next",
+          "to": "e0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "e0",
+          "label": "prev",
+          "to": "d2"
+        }
+      ]
+    },
+    {
+      "callLabel": "c3",
+      "contextSensitiveID": "main",
+      "receiverObject": "d0",
+      "receiverClassName": "DLNode",
+      "methodName": "concat",
+      "methodParamNames": [
+        "other"
+      ],
+      "arguments": [
+        {
+          "ref": "e0"
+        }
+      ],
+      "operations": [
+        {
+          "editType": "addEdge",
+          "from": "d3",
+          "label": "next",
+          "to": "e0"
+        },
+        {
+          "editType": "addEdge",
+          "from": "e0",
+          "label": "prev",
+          "to": "d3"
+        }
+      ]
+    }
+  ],
+  "vis_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "validation": {
+    "version": 3,
+    "classes": [
+      {
+        "name": "DLNode",
+        "source": "class DLNode {}",
+        "instance": {
+          "val": {
+            "undefined": true
+          },
+          "prev": null,
+          "next": null
+        }
+      }
+    ],
+    "cases": [
+      {
+        "callLabel": "c0",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "d0",
+            "className": "DLNode",
+            "fields": {
+              "val": 107,
+              "prev": null,
+              "next": {
+                "ref": "d1"
+              }
+            }
+          },
+          {
+            "id": "d1",
+            "className": "DLNode",
+            "fields": {
+              "val": 253,
+              "prev": {
+                "ref": "d0"
+              },
+              "next": null
+            }
+          },
+          {
+            "id": "e0",
+            "className": "DLNode",
+            "fields": {
+              "val": 419,
+              "prev": null,
+              "next": {
+                "ref": "e1"
+              }
+            }
+          },
+          {
+            "id": "e1",
+            "className": "DLNode",
+            "fields": {
+              "val": 611,
+              "prev": {
+                "ref": "e0"
+              },
+              "next": null
+            }
+          }
+        ],
+        "values": {
+          "d0-val": 107,
+          "d1-val": 253,
+          "e0-val": 419,
+          "e1-val": 611
+        },
+        "arguments": [
+          {
+            "ref": "e0"
+          }
+        ]
+      },
+      {
+        "callLabel": "c1",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "d0",
+            "className": "DLNode",
+            "fields": {
+              "val": 191,
+              "prev": null,
+              "next": null
+            }
+          },
+          {
+            "id": "e0",
+            "className": "DLNode",
+            "fields": {
+              "val": 307,
+              "prev": null,
+              "next": {
+                "ref": "e1"
+              }
+            }
+          },
+          {
+            "id": "e1",
+            "className": "DLNode",
+            "fields": {
+              "val": 503,
+              "prev": {
+                "ref": "e0"
+              },
+              "next": null
+            }
+          }
+        ],
+        "values": {
+          "d0-val": 191,
+          "e0-val": 307,
+          "e1-val": 503
+        },
+        "arguments": [
+          {
+            "ref": "e0"
+          }
+        ]
+      },
+      {
+        "callLabel": "c2",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "d0",
+            "className": "DLNode",
+            "fields": {
+              "val": 113,
+              "prev": null,
+              "next": {
+                "ref": "d1"
+              }
+            }
+          },
+          {
+            "id": "d1",
+            "className": "DLNode",
+            "fields": {
+              "val": 227,
+              "prev": {
+                "ref": "d0"
+              },
+              "next": {
+                "ref": "d2"
+              }
+            }
+          },
+          {
+            "id": "d2",
+            "className": "DLNode",
+            "fields": {
+              "val": 353,
+              "prev": {
+                "ref": "d1"
+              },
+              "next": null
+            }
+          },
+          {
+            "id": "e0",
+            "className": "DLNode",
+            "fields": {
+              "val": 467,
+              "prev": null,
+              "next": null
+            }
+          }
+        ],
+        "values": {
+          "d0-val": 113,
+          "d1-val": 227,
+          "d2-val": 353,
+          "e0-val": 467
+        },
+        "arguments": [
+          {
+            "ref": "e0"
+          }
+        ]
+      },
+      {
+        "callLabel": "c3",
+        "contextSensitiveID": "main",
+        "objects": [
+          {
+            "id": "d0",
+            "className": "DLNode",
+            "fields": {
+              "val": 131,
+              "prev": null,
+              "next": {
+                "ref": "d1"
+              }
+            }
+          },
+          {
+            "id": "d1",
+            "className": "DLNode",
+            "fields": {
+              "val": 277,
+              "prev": {
+                "ref": "d0"
+              },
+              "next": {
+                "ref": "d2"
+              }
+            }
+          },
+          {
+            "id": "d2",
+            "className": "DLNode",
+            "fields": {
+              "val": 389,
+              "prev": {
+                "ref": "d1"
+              },
+              "next": {
+                "ref": "d3"
+              }
+            }
+          },
+          {
+            "id": "d3",
+            "className": "DLNode",
+            "fields": {
+              "val": 509,
+              "prev": {
+                "ref": "d2"
+              },
+              "next": null
+            }
+          },
+          {
+            "id": "e0",
+            "className": "DLNode",
+            "fields": {
+              "val": 641,
+              "prev": null,
+              "next": {
+                "ref": "e1"
+              }
+            }
+          },
+          {
+            "id": "e1",
+            "className": "DLNode",
+            "fields": {
+              "val": 797,
+              "prev": {
+                "ref": "e0"
+              },
+              "next": null
+            }
+          }
+        ],
+        "values": {
+          "d0-val": 131,
+          "d1-val": 277,
+          "d2-val": 389,
+          "d3-val": 509,
+          "e0-val": 641,
+          "e1-val": 797
+        },
+        "arguments": [
+          {
+            "ref": "e0"
+          }
+        ]
+      }
+    ]
+  }
+}
