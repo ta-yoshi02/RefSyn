@@ -63,6 +63,8 @@ jobs:
         run: cargo clippy --all-targets --all-features -- -D warnings
 
       - name: Rust tests
+        env:
+          ESCHER_TS_TIMEOUT_MS: 6000
         run: cargo test
 
       # Differential tests of escher-ts evaluation against the translated JS, and the
