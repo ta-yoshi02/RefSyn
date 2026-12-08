@@ -1,6 +1,6 @@
 // Single whole-state PBE trial for 1 DLL method using the minimal heap-update component set
 // (excluding unused general list primitives head/tail/cons/nil/concat) and passthrough default.
-// Usage: node run_minimal_baseline.mjs <strict-no-nth|with-nth> <W|WR> <a|b> <method>
+// Usage: node run_minimal_baseline.mjs <strict-no-nth|with-nth> <W|WR> <a|b|c> <method>
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -18,6 +18,7 @@ const UNUSED_LIST_COMPS = new Set(["head", "tail", "cons", "nil", "concat"]);
 const BUDGETS = {
   a: { maxCost: 20, timeoutMs: 2000, searchSizeFactor: 3 },
   b: { maxCost: 32, timeoutMs: 15000, searchSizeFactor: 3 },
+  c: { maxCost: 20, timeoutMs: 4000, searchSizeFactor: 3 },
 };
 
 const taskFile =

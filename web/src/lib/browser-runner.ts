@@ -56,7 +56,7 @@ export interface SynthesisRequest {
 
 const defaultOptions = {
   maxCost: 20,
-  timeoutMs: 2000,
+  timeoutMs: 4000,
   searchSizeFactor: 3,
 } satisfies Required<Pick<BrowserSynthesisOptions, "maxCost" | "timeoutMs" | "searchSizeFactor">>;
 

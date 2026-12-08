@@ -37,7 +37,7 @@ app.innerHTML = `
           </label>
           <label class="field compact">
             <span>Timeout ms</span>
-            <input id="timeout-ms" type="number" value="2000" min="1" />
+            <input id="timeout-ms" type="number" value="4000" min="1" />
           </label>
           <label class="field compact">
             <span>Search size factor</span>

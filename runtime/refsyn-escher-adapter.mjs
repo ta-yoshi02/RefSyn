@@ -9,7 +9,7 @@ import { showType } from "../external/escher-ts/dist/types/type.js";
 import { equalTermValue, greaterThan, valueError } from "../external/escher-ts/dist/types/value.js";
 
 const defaultMaxCost = 20;
-const defaultTimeoutMs = 2000;
+const defaultTimeoutMs = 4000;
 const defaultSearchSizeFactor = 3;
 // Default recursiveArgCostMode is "passthrough" in escher-ts (set ESCHER_TS_RECURSIVE_ARG_COST=standard to use standard cost).
 

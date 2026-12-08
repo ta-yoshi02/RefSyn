@@ -1,0 +1,95 @@
+[
+  {
+    "method": "append",
+    "validation": "passed",
+    "composed_method_code": "append(v) {\n    const created0 = new DLNode();\n    const hole0 = this.append_h0(v, created0);\n    const hole1 = this.append_h1(v, created0, hole0);\n    created0.val = hole0;\n    created0.prev = hole1;\n    hole1.next = created0;\n}",
+    "helpers": [
+      "append_h0(v, created0) { return v; }",
+      "append_h1(v, created0, hole0) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, v, created0, hole0) => (((__refsynSelf).next === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: append_h1 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2); })((__refsynSelf).next, v, created0, hole0)); return __refsynRec(this, v, created0, hole0); }"
+    ]
+  },
+  {
+    "method": "concat",
+    "validation": "passed",
+    "composed_method_code": "concat(other) {\n    const hole0 = this.concat_h0(other);\n    const hole1 = this.concat_h1(other, hole0);\n    hole0.next = hole1;\n    hole1.prev = hole0;\n}",
+    "helpers": [
+      "concat_h0(other) { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf, other) => (((__refsynSelf).next === null)) ? (__refsynSelf) : (((__refsynNext, __refsynArg0) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: concat_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext, __refsynArg0); })((__refsynSelf).next, other)); return __refsynRec(this, other); }",
+      "concat_h1(other, hole0) { return other; }"
+    ]
+  },
+  {
+    "method": "insertAfterAt",
+    "validation": "passed",
+    "composed_method_code": "insertAfterAt(i, v) {\n    const created0 = new DLNode();\n    const hole0 = this.insertAfterAt_h0(i, v, created0);\n    const hole1 = this.insertAfterAt_h1(i, v, created0, hole0);\n    const hole2 = this.insertAfterAt_h2(i, v, created0, hole0, hole1);\n    created0.val = hole0;\n    created0.prev = hole1;\n    created0.next = hole2;\n    hole1.next = created0;\n    hole2.prev = created0;\n}",
+    "helpers": [
+      "insertAfterAt_h0(i, v, created0) { return v; }",
+      "insertAfterAt_h1(i, v, created0, hole0) { const __refsynRec = (__refsynSelf, i, v, created0, hole0) => ((i === 0)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && Math.abs(__refsynArg1) <= Math.abs(v) && Math.abs(__refsynArg3) <= Math.abs(hole0) && (Math.abs(__refsynArg0) < Math.abs(i) || Math.abs(__refsynArg1) < Math.abs(v) || Math.abs(__refsynArg3) < Math.abs(hole0)))) { throw new RangeError(\"refsyn: insertAfterAt_h1 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1, __refsynArg2, __refsynArg3); })(__refsynSelf, (i - 1), v, created0, hole0)).next); return __refsynRec(this, i, v, created0, hole0); }",
+      "insertAfterAt_h2(i, v, created0, hole0, hole1) { return (hole1).next; }"
+    ]
+  },
+  {
+    "method": "popBack",
+    "validation": "passed",
+    "composed_method_code": "popBack() {\n    const hole0 = this.popBack_h0();\n    const hole1 = this.popBack_h1(hole0);\n    hole0.next = null;\n    hole1.prev = null;\n}",
+    "helpers": [
+      "popBack_h0() { const __refsynCount = (__refsynObj) => { const __refsynSeen = new Set(); const __refsynStack = [__refsynObj]; while (__refsynStack.length > 0) { const __refsynCur = __refsynStack.pop(); if (__refsynCur === null || typeof __refsynCur !== \"object\" || __refsynSeen.has(__refsynCur)) { continue; } __refsynSeen.add(__refsynCur); __refsynStack.push((__refsynCur).next); } return __refsynSeen.size; }; const __refsynRec = (__refsynSelf) => ((((__refsynSelf).next).next === null)) ? (__refsynSelf) : (((__refsynNext) => { if (!(__refsynCount(__refsynNext) < __refsynCount(__refsynSelf))) { throw new RangeError(\"refsyn: popBack_h0 recursion does not shrink its receiver\"); } return __refsynRec(__refsynNext); })((__refsynSelf).next)); return __refsynRec(this); }",
+      "popBack_h1(hole0) { return (hole0).next; }"
+    ]
+  },
+  {
+    "method": "popFront",
+    "validation": "passed",
+    "composed_method_code": "popFront() {\n    const hole0 = this.popFront_h0();\n    const hole1 = this.popFront_h1(hole0);\n    hole0.next = null;\n    hole1.prev = null;\n    return hole1;\n}",
+    "helpers": [
+      "popFront_h0() { return this; }",
+      "popFront_h1(hole0) { return (this).next; }"
+    ]
+  },
+  {
+    "method": "prepend",
+    "validation": "passed",
+    "composed_method_code": "prepend(v) {\n    const created0 = new DLNode();\n    const hole0 = this.prepend_h0(v, created0);\n    const hole1 = this.prepend_h1(v, created0, hole0);\n    created0.val = hole0;\n    created0.next = hole1;\n    hole1.prev = created0;\n    return created0;\n}",
+    "helpers": [
+      "prepend_h0(v, created0) { return v; }",
+      "prepend_h1(v, created0, hole0) { return this; }"
+    ]
+  },
+  {
+    "method": "removeAt",
+    "validation": "passed",
+    "composed_method_code": "removeAt(i) {\n    const hole0 = this.removeAt_h0(i);\n    const hole1 = this.removeAt_h1(i, hole0);\n    hole0.next = hole1;\n    hole1.prev = hole0;\n}",
+    "helpers": [
+      "removeAt_h0(i) { const __refsynRec = (__refsynSelf, i) => (((i - 1) === 0)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && (Math.abs(__refsynArg0) < Math.abs(i)))) { throw new RangeError(\"refsyn: removeAt_h0 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0); })(__refsynSelf, (i - 1))).next); return __refsynRec(this, i); }",
+      "removeAt_h1(i, hole0) { return ((hole0).next).next; }"
+    ]
+  },
+  {
+    "method": "setAt",
+    "validation": "passed",
+    "composed_method_code": "setAt(i, v) {\n    const hole0 = this.setAt_h0(i, v);\n    const hole1 = this.setAt_h1(i, v, hole0);\n    hole0.val = hole1;\n}",
+    "helpers": [
+      "setAt_h0(i, v) { const __refsynRec = (__refsynSelf, i, v) => ((i === 0)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0, __refsynArg1) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && Math.abs(__refsynArg1) <= Math.abs(v) && (Math.abs(__refsynArg0) < Math.abs(i) || Math.abs(__refsynArg1) < Math.abs(v)))) { throw new RangeError(\"refsyn: setAt_h0 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0, __refsynArg1); })(__refsynSelf, (i - 1), v)).next); return __refsynRec(this, i, v); }",
+      "setAt_h1(i, v, hole0) { return v; }"
+    ]
+  },
+  {
+    "method": "splitAfterAt",
+    "validation": "passed",
+    "composed_method_code": "splitAfterAt(i) {\n    const hole0 = this.splitAfterAt_h0(i);\n    const hole1 = this.splitAfterAt_h1(i, hole0);\n    hole0.next = null;\n    hole1.prev = null;\n    return hole1;\n}",
+    "helpers": [
+      "splitAfterAt_h0(i) { const __refsynRec = (__refsynSelf, i) => ((i === 0)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && (Math.abs(__refsynArg0) < Math.abs(i)))) { throw new RangeError(\"refsyn: splitAfterAt_h0 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0); })(__refsynSelf, (i - 1))).next); return __refsynRec(this, i); }",
+      "splitAfterAt_h1(i, hole0) { return (hole0).next; }"
+    ]
+  },
+  {
+    "method": "swapAdjacentAt",
+    "validation": "passed",
+    "composed_method_code": "swapAdjacentAt(i) {\n    const hole0 = this.swapAdjacentAt_h0(i);\n    const hole1 = this.swapAdjacentAt_h1(i, hole0);\n    const hole2 = this.swapAdjacentAt_h2(i, hole0, hole1);\n    const hole3 = this.swapAdjacentAt_h3(i, hole0, hole1, hole2);\n    hole0.next = hole1;\n    hole2.prev = hole1;\n    hole2.next = hole3;\n    hole1.prev = hole0;\n    hole1.next = hole2;\n    hole3.prev = hole2;\n}",
+    "helpers": [
+      "swapAdjacentAt_h0(i) { const __refsynRec = (__refsynSelf, i) => (((i - 1) === 0)) ? (__refsynSelf) : ((((__refsynNext, __refsynArg0) => { if (!(Math.abs(__refsynArg0) <= Math.abs(i) && (Math.abs(__refsynArg0) < Math.abs(i)))) { throw new RangeError(\"refsyn: swapAdjacentAt_h0 recursion does not shrink its arguments\"); } return __refsynRec(__refsynNext, __refsynArg0); })(__refsynSelf, (i - 1))).next); return __refsynRec(this, i); }",
+      "swapAdjacentAt_h1(i, hole0) { return ((hole0).next).next; }",
+      "swapAdjacentAt_h2(i, hole0, hole1) { return (hole0).next; }",
+      "swapAdjacentAt_h3(i, hole0, hole1, hole2) { return (hole1).next; }"
+    ]
+  }
+]
