@@ -85,13 +85,15 @@ const sameValue = (expected: Json, actual: TermValue): boolean => {
 
 const evaluateOnExamples = (task: RawTask, term: Term) => {
   const job = jobOf(task);
+  const signature = {
+    name: job.functionName,
+    argNames: job.inputNames,
+    inputTypes: job.inputTypes,
+    returnType: job.returnType,
+  };
+  const fn = recursiveImpl(signature, job.env, () => true, term, { enforceDecreasingMeasure: false });
   return job.examples.map(([inputs], index) => {
-    const env = new Map(job.inputNames.map((name, i) => [name, inputs[i]!]));
-    const actual = executeTerm((name) => {
-      const value = env.get(name);
-      if (value === undefined) throw new Error(`${name} is not an input of ${task.name}`);
-      return value;
-    }, job.env, term);
+    const actual = fn.executeEfficient(inputs);
     const expected = task.examples[index]![1];
     return { example: index, expected, actual, ok: sameValue(expected, actual) };
   });

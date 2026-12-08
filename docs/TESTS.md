@@ -173,15 +173,9 @@ each demonstration's PBE input before the earlier holes.
 - `tests/whole_method_validation_tests.rs` checks native adoption and rejection through the handler,
   including the five saved evaluation cases with typed pre-states built from their recorded
   `precondGraph`, and runs the adopted code on inputs that were never demonstrated. Each of the
-  three `adopted_*_matches_the_reference_on_unseen_inputs` tests (append, prepend, popBack)
-  synthesizes its method afresh, then `tests/js/list-method-differential.cjs` compares it with
-  the independent method in that case's `target_program.js`, using identical initial states and
-  arguments. With the library components of `library_components` (no traversal component), the
-  adopted `setAt` and `insert` list their demonstrated indices instead of recursing, so
-  `adopted_set_at_differs_from_the_reference_outside_its_demonstrations` and
-  `adopted_insert_differs_from_the_reference_outside_its_demonstrations` check that the
-  comparator rejects them. The calls below are those of a method that agrees with the
-  reference:
+  five `adopted_*_matches_the_reference_on_unseen_inputs` tests synthesizes its method afresh,
+  then `tests/js/list-method-differential.cjs` compares it with the independent method in that
+  case's `target_program.js`, using identical initial states and arguments:
 
   | Method | Compared calls |
   | --- | ---: |
@@ -207,7 +201,7 @@ each demonstration's PBE input before the earlier holes.
   follow-up checks, including sequential calls, are retained. These finite input checks are not
   a proof on all lists or all integers, and do not reuse the historical 49-input saved-code run.
 
-  Run just the three agreeing methods with:
+  Run just these five tests with:
 
   ```sh
   cargo test --locked --test whole_method_validation_tests matches_the_reference_on_unseen_inputs
@@ -215,8 +209,8 @@ each demonstration's PBE input before the earlier holes.
 
   Add `-- --nocapture` to see the per-method comparison counts alongside the synthesis diagnostics.
 - `adopted_methods_match_the_reference_after_each_seeded_random_call` freshly synthesizes
-  append, prepend and popBack (setAt and insert differ from the reference, above) and mixes them
-  in 288 persistent-state sequences of 50 calls (14,400 calls). Every call is compared, using seeds 1–24, initial lengths 1, 2, 8 and 32, and the
+  the five methods and mixes them in 288 persistent-state sequences of 50 calls (14,400
+  calls). Every call is compared, using seeds 1–24, initial lengths 1, 2, 8 and 32, and the
   three layouts above. Receivers and valid arguments change with the current reference
   state. Returned heads from `prepend` at offset zero become the next root receiver;
   original aliases and all allocated objects remain observable.
@@ -258,15 +252,11 @@ each demonstration's PBE input before the earlier holes.
   each, the hole outputs are the inserted value, the node inserted after and its old successor
   read from each pre-state (whichever hole number holds which), escher-ts synthesizes every
   hole, whole-method validation passes on all three demonstrations and the adopted method
-  differs from `reference.mjs` on the same 2 of its 15 inputs as the recorded order (it lists
-  the indices; see the next item). The recorded append (its second
+  agrees with `reference.mjs` on its 15 inputs. The recorded append (its second
   demonstration writes `next` before `val`) is run the same way, without the hole check.
   About 1 s for both.
-- The 2026-10-14 recordings of insert, setAt, append, prepend and popBack are adopted.
-  append, prepend and popBack agree with their references on 15, 15 and 12 inputs. insert and
-  setAt each differ on 2 of 15 inputs (lists of length 5 and 8, or 3 and 8): without a traversal
-  component, escher-ts lists the three demonstrated indices instead of finding the recursion,
-  and `expected.json` records those differences. The four-demonstration
+- The 2026-10-14 recordings of insert, setAt, append, prepend and popBack are adopted and
+  agree with their references on 15, 15, 15, 15 and 12 inputs. The four-demonstration
   rotateRight recording passes validation and differs from a right rotation on 8 of 12
   inputs, the known result of that rerun; passing means those differences were found again.
 - `tests/js/compare-with-reference.test.mjs` checks that the comparison accepts an equivalent
