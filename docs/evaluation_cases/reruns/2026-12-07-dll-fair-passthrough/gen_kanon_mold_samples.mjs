@@ -278,23 +278,28 @@ const renderJs = (entry, req) => {
     const call = req.method_calls[idx];
     const vc = req.validation.cases[idx];
     const prefix = `s${idx + 1}`;
+    // Nodes created by an earlier sequential demo carry Kanon temp ids such as `__main1t1`;
+    // renumber such a call's objects as n1, n2, ... in list order so the sample reads naturally.
+    const hasTempIds = vc.objects.some((obj) => String(obj.id).startsWith("__"));
+    const names = new Map(vc.objects.map((obj, k) => [obj.id, hasTempIds ? `n${k + 1}` : obj.id]));
+    const name = (id) => varSafe(prefix, names.get(id) ?? id);
     lines.push("");
     for (const obj of vc.objects) {
-      lines.push(`let ${varSafe(prefix, obj.id)} = new ${entry.targetClass}(${obj.fields.val});`);
+      lines.push(`let ${name(obj.id)} = new ${entry.targetClass}(${obj.fields.val});`);
     }
     for (const obj of vc.objects) {
       for (const f of cls.fields) {
         if (f === "val") continue;
         const v = obj.fields[f];
         if (v && typeof v === "object" && "ref" in v) {
-          lines.push(`${varSafe(prefix, obj.id)}.${f} = ${varSafe(prefix, v.ref)};`);
+          lines.push(`${name(obj.id)}.${f} = ${name(v.ref)};`);
         }
       }
     }
     const renderedArgs = call.arguments.map((a) =>
-      a && typeof a === "object" && "ref" in a ? varSafe(prefix, a.ref) : JSON.stringify(a),
+      a && typeof a === "object" && "ref" in a ? name(a.ref) : JSON.stringify(a),
     );
-    lines.push(`${varSafe(prefix, call.receiverObject)}.${entry.methodName}(${renderedArgs.join(", ")});`);
+    lines.push(`${name(call.receiverObject)}.${entry.methodName}(${renderedArgs.join(", ")});`);
   }
   return lines.join("\n") + "\n";
 };
