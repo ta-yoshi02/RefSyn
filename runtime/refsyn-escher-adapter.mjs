@@ -105,9 +105,10 @@ const fieldAccess = (baseExpr, field) =>
 const visit = (what) =>
   `if (__refsynSeen.has(__refsynCur)) { throw new RangeError("refsyn: ${what} met a cycle"); } __refsynSeen.add(__refsynCur);`;
 
-// Recursion measure: the number of objects reachable from the receiver along the chosen pointer
-// fields. A recursive call must strictly lower it with every heap argument unchanged, so the order
-// does not depend on reference ids. null reaches nothing.
+// Recursion measure: the number of objects reachable from one reference input (the receiver or an
+// explicit reference argument) along the chosen pointer fields. A recursive call must strictly lower
+// it with every heap argument unchanged, so the order does not depend on reference ids. null reaches
+// nothing.
 const reachableCountCompare = (receiverIndex, classHeapIndex, invariantArgIndices, fields) => {
   const count = (ref, heap) => {
     if (ref?.tag !== "ref" || heap?.tag !== "list") {
@@ -466,7 +467,7 @@ const compileRecursiveCall = (args, ctx) => {
     code:
       `((${[names.next, ...newArgs].join(", ")}) => { if (!(${recursionCheckJs(ctx, newArgs)})) ` +
       `{ throw new RangeError("refsyn: ${ctx.jsMethodName} recursion does not shrink its ${
-        ctx.recursion.measure === SCALAR_ARGS ? "arguments" : "receiver"
+        ctx.recursion.measure === SCALAR_ARGS ? "arguments" : Array.isArray(ctx.recursion.measure) ? "receiver" : "reference argument"
       }"); } ` +
       `return ${names.rec}(${[names.next, ...newArgs].join(", ")}); })(${[receiver.code, ...callArgs].join(", ")})`,
     kind: ctx.returnKind,
@@ -477,6 +478,10 @@ const compileRecursiveCall = (args, ctx) => {
 // current one (whose arguments are the local function's parameters).
 const recursionCheckJs = (ctx, newArgs) => {
   const { names, measure } = ctx.recursion;
+  if (measure !== SCALAR_ARGS && !Array.isArray(measure)) {
+    const i = measure.explicitIndex;
+    return `${names.count}(${newArgs[i]}) < ${names.count}(${ctx.explicitArgs[i].paramName})`;
+  }
   if (measure !== SCALAR_ARGS) {
     return `${names.count}(${names.next}) < ${names.count}(${names.self})`;
   }
@@ -705,8 +710,8 @@ const compileExpr = (term, ctx) => {
   }
 };
 
-// `measure` is the recursion measure the term was synthesized with: a list of pointer fields, or
-// SCALAR_ARGS. A recursive term is refused without one.
+// `measure` is the recursion measure the term was synthesized with: a list of pointer fields (from the
+// receiver), { explicitIndex, fields } (from that explicit argument), or SCALAR_ARGS. A recursive term is refused without one.
 const compileRefsynMethod = (rawTask, job, term, measure = null) => {
   const ctx = createCompileContext(rawTask, job);
   const params = ctx.explicitArgs.map((arg) => arg.paramName);
@@ -737,7 +742,7 @@ const compileRefsynMethod = (rawTask, job, term, measure = null) => {
   ctx.recursion = { names, measure };
   ctx.selfCode = names.self;
   const expr = compileExpr(term, ctx);
-  const count = measure === SCALAR_ARGS ? "" : `const ${names.count} = ${reachableCountJs(measure)}; `;
+  const count = measure === SCALAR_ARGS ? "" : `const ${names.count} = ${reachableCountJs(Array.isArray(measure) ? measure : measure.fields)}; `;
   return (
     `${ctx.jsMethodName}(${params.join(", ")}) { ${count}` +
     `const ${names.rec} = (${[names.self, ...params].join(", ")}) => ${expr.code}; ` +
@@ -747,8 +752,8 @@ const compileRefsynMethod = (rawTask, job, term, measure = null) => {
 
 const SCALAR_ARGS = "scalar-args";
 
-// Tries each recursion measure — every non-empty set of pointer fields, then the integer and boolean
-// explicit arguments — and keeps the cheapest result (then the lowest level, then the first measure).
+// Tries each recursion measure — every non-empty set of pointer fields from the receiver, then from
+// each explicit reference argument, then the integer and boolean explicit arguments — and keeps the cheapest result (then the lowest level, then the first measure).
 // Each measure gets the full time budget.
 const synthesizeWithMeasures = (rawTask, job, options) => {
   const meta = rawTask.refsynMeta ?? {};
@@ -764,6 +769,18 @@ const synthesizeWithMeasures = (rawTask, job, options) => {
     for (const fields of nonEmptySubsets(meta.pointerFields ?? [])) {
       measures.push({ measure: fields, compare: reachableCountCompare(receiverIndex, classHeapIndex, invariant, fields) });
     }
+  }
+  // The same measure on each explicit reference argument (e.g. walking `other` up to its root).
+  if (classHeapIndex >= 0) {
+    (meta.explicitArgs ?? []).forEach((arg, explicitIndex) => {
+      const argIndex = job.inputNames.indexOf(arg.name);
+      if (!arg.taskType.startsWith("Ref[") || argIndex < 0 || invariant.includes(argIndex)) {
+        return;
+      }
+      for (const fields of nonEmptySubsets(meta.pointerFields ?? [])) {
+        measures.push({ measure: { explicitIndex, fields }, compare: reachableCountCompare(argIndex, classHeapIndex, invariant, fields) });
+      }
+    });
   }
   if (scalarArgIndices.length > 0) {
     measures.push({ measure: SCALAR_ARGS, compare: scalarArgsCompare(scalarArgIndices, invariant) });

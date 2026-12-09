@@ -289,3 +289,46 @@ test('default passthrough generalizes index traversal across multi-pointer heaps
   });
   assert.equal(stdOutcome.success, false);
 });
+
+// ---------- recursion on an explicit reference argument ----------
+// The receiver is a lone node; `other` heads a separate list and the helper returns its last node, so
+// only the count reachable from `other` can shrink (as when union-find walks `other` up to its root).
+const lastOfOtherTask = () => {
+  const demo = (length) => {
+    const nexts = [null, ...Array.from({ length }, (_, i) => (i + 1 < length ? i + 2 : null))];
+    return [[
+      ref(0),
+      nexts.map((nx, i) => ({ object: { className: 'Node', fields: { next: ref(nx), val: ref(i) } } })),
+      nexts.map(ref), nexts.map((_, i) => 10 * i), ref(1),
+    ], ref(length)];
+  };
+  return genericTask({
+    name: 'lastOf_h0', returnType: 'Ref[Object[Node]]', fields: { next: 'Ref[Object[Node]]', val: 'Ref[Int]' },
+    pointerFields: ['next'], valueFields: ['val'], args: [{ name: 'other', type: 'Ref[Object[Node]]' }],
+    components: ['isNull'], examples: [1, 3, 4].map(demo),
+  });
+};
+
+test('a helper may recurse on an explicit reference argument whose reachable count shrinks', () => {
+  const [outcome] = runRefsynTasks([lastOfOtherTask()]);
+  assert.equal(outcome.success, true, outcome.error);
+  assert.match(outcome.rendered, /lastOf_h0\(@thisRef, @nodeHeap, @nextHeap, @valHeap, nextOf\(@other/);
+  const method = install(outcome.compiled_js);
+  const lone = new Node(-1);
+  for (let length = 1; length <= 30; length += 1) {
+    const nodes = makeList(length);
+    assert.equal(lone[method](nodes[0]), nodes[length - 1]);
+  }
+});
+
+test('a helper recursing on a reference argument stops on a cycle that the measure does not shrink', () => {
+  const spec = lastOfOtherTask();
+  const job = prepareJsonSynthesisJob(parseJsonSynthesisSpec(JSON.stringify(spec)));
+  const heaps = job.inputNames.slice(1, -1).map(v);
+  const body = iff(c('isNull', nextOf(v('other'))), v('other'), c('lastOf_h0', v('thisRef'), ...heaps, nextOf(v('other'))));
+  const method = install(compileRefsynMethod(spec, job, body, { explicitIndex: 0, fields: ['next'] }));
+  const nodes = makeList(4);
+  assert.equal(new Node(-1)[method](nodes[0]), nodes[3]);
+  nodes[3].next = nodes[0];
+  assert.throws(() => new Node(-1)[method](nodes[0]), /recursion does not shrink its reference argument/);
+});
